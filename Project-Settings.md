@@ -1,5 +1,3 @@
-# Project Settings (UNITY)
-
 Kerätään tänne kaikki tarpeellinen tieto joka liittyy UNITY Project Settings asetuksiin.
 
 ## Player
