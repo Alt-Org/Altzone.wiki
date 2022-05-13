@@ -1,0 +1,8 @@
+Altzone hakemisto pitää sisällään kaiken sen yleisen jota käytetään useammassa kuin yhdessä paikassa tai joka ei liity tiettyy ominaisuuteen.
+
+Esimerkkejä:  
+* fontit
+* logo ja muu vastaava grafiikka
+* pelin yleinen toiminnallisuus
+  1. Bootloader
+  2. Config
