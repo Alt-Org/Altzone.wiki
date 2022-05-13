@@ -1,6 +1,6 @@
 **Tervetuloa [Altzone](https://github.com/Alt-Org/Altzone) wikiin!**
 
-Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden ja kenttäsuunnittelijoin näkökulmasta.
+Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden ja kenttäsuunnittelijoiden näkökulmasta.
 
 Koodi, prefab ja levelit ja niiden yhteistoiminta. Miten niitä säädetään, mitä ne tekee ja miksi ne on olemassa jne.
 
