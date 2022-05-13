@@ -1,4 +1,4 @@
-Altzone hakemisto pitää sisällään kaiken sen yleisen jota käytetään useammassa kuin yhdessä paikassa tai joka ei liity tiettyyn ominaisuuteen.
+[Altzone hakemisto](https://github.com/Alt-Org/Altzone/tree/main/Assets/Altzone) pitää sisällään kaiken sen yleisen jota käytetään useammassa kuin yhdessä paikassa tai joka ei liity tiettyyn ominaisuuteen.
 
 Esimerkkejä:  
 * fontit
