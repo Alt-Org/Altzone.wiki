@@ -1,4 +1,4 @@
-Altzone hakemisto pitää sisällään kaiken sen yleisen jota käytetään useammassa kuin yhdessä paikassa tai joka ei liity tiettyy ominaisuuteen.
+Altzone hakemisto pitää sisällään kaiken sen yleisen jota käytetään useammassa kuin yhdessä paikassa tai joka ei liity tiettyyn ominaisuuteen.
 
 Esimerkkejä:  
 * fontit
