@@ -5,6 +5,6 @@ Toiminnalliset vaatimukset pelimekaniikan osalta löytyvät pääosin [GDD:stä]
 
 Tällä sivulla luetellaan enemmänkin vaatimuksia ja niiden toteutuksia UNITY Editorin ja siinä testauksen näkökulmasta.
 
-## Pelaaja jää näkyviin (muissa instanseissa) vaikka hän poistuu pelistä
+### Pelaaja jää näkyviin (muissa instanseissa) vaikka hän poistuu pelistä
 
 Pelaaja voi poistua pelistä tarkoituksella tai esim. verkkovirheen takia. Peli ei saa päättyä muilta pelaajilta tähän vaan heidän on voitava jatkaa peliä tavalla tai toisella.
