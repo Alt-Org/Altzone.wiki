@@ -15,9 +15,12 @@ Pelaajalla ja kilvellä on kummallakin 5 eri muotoa. Jokaiselle muodolle on oma 
 
 Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 
-1. Normaali (normal) - pelaaja voi liikkua ja molemmat colliderit ovat aktiivisia
-2. Jäätynyt (frozen) - pelaaja ei voi liikkua ja molemmat colliderit ovat aktiivisia
-3. Haamu (ghosted) - pelaaja voi liikkua ja molemmat colliderit ovat pois päältä
+| Tilan nimi | Liikkuminen | Pääcollider | Kilpicollider | Selitys |
+| ---------- |:-----------:|:-----------:|:-------------:| ------- |
+| Haamu (ghosted)        | Kyllä | -- | -- | Pelaajan alkutila |
+| Normaali (normal)      | Kyllä | on | on | Pelaajan normaali pelitila |
+| Jäätynyt (frozen)      | -- | on | on | Pelaaja on jäätynyt aina kun pallo kulkee pelaajan pelialueella |
+| Lamaantunut (stunned)  | -- | on | on | Pelaaja on lamaantunut 3 sek kun pallo osuu täysin kääntyneeseen kilpeen |
 
 ### Pelaaja jää näkyviin (muissa instanseissa) vaikka hän poistuu pelistä
 
