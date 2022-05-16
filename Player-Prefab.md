@@ -9,7 +9,7 @@ Tällä sivulla luetellaan enemmänkin vaatimuksia ja niiden toteutuksia UNITY E
 
 ![](https://github.com/Alt-Org/Altzone-Examples/blob/main/Doc/player_and_shield_variations.gif).
 
-Pelaajalla ja kilvellä on kummallakin 5 eri muotoa. Jokaiselle muodolle on oma collider sekä pelaajalle että kilvelle.
+Pelaajalla ja kilvellä on kummallakin 5 eri muotoa jotka toimivat pareittain kuvan mukaan. Jokaiselle muodolle on oma collider sekä pelaajalle että kilvelle.
 
 #### Pelaajan moodi pelissä
 
