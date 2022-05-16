@@ -11,15 +11,15 @@ Tällä sivulla luetellaan enemmänkin vaatimuksia ja niiden toteutuksia UNITY E
 
 Pelaajalla ja kilvellä on kummallakin 5 eri muotoa jotka toimivat pareittain kuvan mukaan. Jokaiselle muodolle on oma collider sekä pelaajalle että kilvelle.
 
-#### Pelaajan moodi pelissä
+#### Pelaajan tila (mode) pelissä
 
 Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 
 | Tilan nimi | Liikkuminen | Pääcollider | Kilpicollider | Selitys |
 | ---------- |:-----------:|:-----------:|:-------------:| ------- |
-| Haamu (ghosted)        | Kyllä | -- | -- | Pelaajan alkutila |
-| Normaali (normal)      | Kyllä | on | on | Pelaajan normaali pelitila |
-| Jäätynyt (frozen)      | -- | on | on | Pelaaja on jäätynyt aina kun pallo kulkee pelaajan pelialueella |
+| Haamu (ghosted)        | Kyllä | -- | -- | Pelaajan alkutila ennen kuin pallo laitetaan peliin tai jos pallo osuu kilpeen |
+| Normaali (normal)      | Kyllä | on | on | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
+| Jäätynyt (frozen)      | -- | on | on | Pelaaja on jäätynyt aina kun pallo saapuu pelaajan pelialueelle |
 | Lamaantunut (stunned)  | -- | on | on | Pelaaja on lamaantunut 3 sek kun pallo osuu täysin kääntyneeseen kilpeen |
 
 ### Pelaaja jää näkyviin (muissa instanseissa) vaikka hän poistuu pelistä
