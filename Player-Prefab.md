@@ -5,6 +5,20 @@ Toiminnalliset vaatimukset pelimekaniikan osalta löytyvät pääosin [GDD:stä]
 
 Tällä sivulla luetellaan enemmänkin vaatimuksia ja niiden toteutuksia UNITY Editorin ja siinä testauksen näkökulmasta.
 
+### Vaatimuksia pelaajan ja kilven rakenteelle
+
+![](https://github.com/Alt-Org/Altzone-Examples/blob/main/Doc/player_and_shield_variations.gif).
+
+Pelaajalla ja kilvellä on kummallakin 5 eri muotoa. Jokaiselle muodolle on oma collider sekä pelaajalle että kilvelle.
+
+#### Pelaajan moodi pelissä
+
+Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
+
+1. Normaali (normal) - pelaaja voi liikkua ja molemmat colliderit ovat aktiivisia
+2. Jäätynyt (frozen) - pelaaja ei voi liikkua ja molemmat colliderit ovat aktiivisia
+3. Haamu (ghosted) - pelaaja voi liikkua ja molemmat colliderit ovat pois päältä
+
 ### Pelaaja jää näkyviin (muissa instanseissa) vaikka hän poistuu pelistä
 
 Pelaaja voi poistua pelistä tarkoituksella tai esim. verkkovirheen takia. Peli ei saa päättyä muilta pelaajilta tähän vaan heidän on voitava jatkaa peliä tavalla tai toisella.
