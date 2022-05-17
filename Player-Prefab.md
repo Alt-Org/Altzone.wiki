@@ -20,6 +20,14 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Haamu (ghosted)        | Kyllä | -- | -- | Pelaajan alkutila ennen kuin pallo laitetaan peliin tai jos pallo osuu kilpeen |
 | Normaali (normal)      | Kyllä | on | on | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
 | Jäätynyt (frozen)      | -- | on | on | Pelaaja on jäätynyt aina kun pallo saapuu pelaajan pelialueelle |
+
+Erikoistilat voivat olla "päällekkäisiä" normaalitilojen kanssa.
+
+Pelaaja voi jäätyneenä ollessan lamaantua.  
+Kun lamaannus loppuu niin pelaaja palaa takaisin jäätyneeseen tilaan jos pallo on vielä pelaajan puolella, muuten normaalitilaan. On myös mahdollista että pallo osuu uudestaan lamaantuneeseen pelaajaan ennen kuin tämä ehtii toipua lamaannuksesta.
+
+| Erikoistila | Liikkuminen | Pääcollider | Kilpicollider | Selitys |
+| ---------- |:-----------:|:-----------:|:-------------:| ------- |
 | Lamaantunut (stunned)  | -- | on | on | Pelaaja on lamaantunut 3 sek kun pallo osuu täysin kääntyneeseen kilpeen |
 
 ### Pelaaja jää näkyviin (muissa instanseissa) vaikka hän poistuu pelistä
