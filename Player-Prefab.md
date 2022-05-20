@@ -18,8 +18,10 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Päätila | Liikkuminen | Pääcollider | Kilpicollider | Selitys |
 |:------- |:-----------:|:-----------:|:-------------:|:------- |
 | Haamu (ghosted)        | Kyllä | -- | -- | Pelaajan alkutila ennen kuin pallo laitetaan peliin tai jos pallo osuu kilpeen |
-| Normaali (normal)      | Kyllä | on | on | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
-| Jäätynyt (frozen)      | -- | on | on | Pelaaja on jäätynyt aina kun pallo saapuu pelaajan pelialueelle |
+| Normaali (normal)      | Kyllä | on | (1) | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
+| Jäätynyt (frozen)      | -- | on | (1) | Pelaaja on jäätynyt aina kun pallo saapuu pelaajan pelialueelle |
+
+(1) Collider tila riipppuu pelaajan etäisyydestä tiimin toiseen pelaajaan. Jos tiimissä on yksi pelaaja niin Kilpicollider voidaan "pakottaa" päälle testausta varten [[RuntimeGameConfig]] asetuksista.
 
 Erikoistilat voivat olla "päällekkäisiä" normaalitilojen kanssa.
 
