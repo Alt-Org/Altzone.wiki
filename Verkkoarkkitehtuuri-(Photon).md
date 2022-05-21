@@ -9,7 +9,7 @@ Leveleiden lataus on kätevintä hoitaa käyttämällä:
 * `PhotonNetwork.LoadLevel("battle")`
 * `PhotonNetwork.LoadLevel("game over")`
 
-Huoneen ja pelaajien tiedot välitetään `Photon Custom Properties` välityksellä.
+Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc.photonengine.com/en-us/pun/current/gameplay/synchronization-and-state#custom_properties) välityksellä.
 
 #### Huoneen tiedot
 
@@ -26,7 +26,7 @@ Huoneen ja pelaajien tiedot välitetään `Photon Custom Properties` välityksel
 | "pp" | int | Pelaajan pelipaikan tunnus
 | "mk" | int | Pelaajan pelihahmon tunnus
 
-#### Pelin lopputuloksen tiedot
+#### Pelin lopputuloksen tiedot (huoneessa)
 
 | Avain | Tyyppi | Selitys |
 |:----- |:------ |:------- |
