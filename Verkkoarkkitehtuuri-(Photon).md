@@ -2,14 +2,16 @@ Tässä kuvataan lyhyesti Photon verkkoarkkitehtuuri.
 
 ### Lobby
 
-Lobbyssä (level) luodaan huone peliä varten ja loput pelaajat liityvät siihen. Kun kaikki on valmista niin peli käynnistetään. Kun peli päättyy niin pelaajat siirtyvät katsomaan lopputuloksen.
+Lobbyssä (level) luodaan huone peliä varten ja loput pelaajat liityvät siihen.  
+Kun kaikki on valmista niin peli käynnistetään.  
+Kun peli päättyy niin pelaajat siirtyvät katsomaan lopputuloksen.
 
 Leveleiden lataus on kätevintä hoitaa käyttämällä:
 * `PhotonNetwork.AutomaticallySyncScene = true`
 * `PhotonNetwork.LoadLevel("battle")`
 * `PhotonNetwork.LoadLevel("game over")`
 
-Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc.photonengine.com/en-us/pun/current/gameplay/synchronization-and-state#custom_properties) välityksellä.
+Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc.photonengine.com/en-us/pun/current/gameplay/synchronization-and-state#custom_properties) välityksellä. Avaimien nimet ja muut tähän liittyvät vakiot löytyvät [PhotonBattle](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Battle/PhotonBattle.cs) luokasta.
 
 #### Huoneen tiedot
 
@@ -36,7 +38,8 @@ Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc
 
 ### Battle
 
-Battle (levelissä) tapahtuu varsinainen pelaaminen.
+Battle (levelissä) tapahtuu varsinainen pelaaminen.  
+Kun peli päättyy niin lopputulos päivitetään pelaajat siirtyvät katsomaan sen.
 
 ### Game Over
 
