@@ -5,3 +5,16 @@ Käyttöliittymä ja Window Manager on tehty itse ja löytyy [Prg.Scripts.Common
 Käyttöliittymän alustus on tällä hetkellä määrittelemätön ja voi aiheuttaa hankaluuksia sen osalta missä järjestyksessä eri asiat alustetaan tai käynnistetään tai ovat käytettävissä.  
 Syynä tähän on se että UNITY itse ei ota tähän kantaa kovin vahvasti muuta kuin yksittäisten komponenttien osalta ja ainoa tietämäni UNITYn tarjoama resepti ratkaista komponettien välinen suoritusjärjestys on käyttää [Script Execution Order settings](https://docs.unity3d.com/Manual/class-MonoManager.html) asetuksia. Me emme käytä tätä!  
 Ja ainoa poikkeus on itse `Window Manager` joka on merkitty oletusarvon "yläpuolelle".
+
+## Käyttöliittymän käynnistys
+
+```
+(1) [WindowManager.Awake] Awake
+(2) [DefaultWindow.OnEnable] OnEnable WindowDef: 'GameOverBattle'
+(3) [WindowManager.CreateWindow] CreateWindow [window-55-game-over-battle] WindowDef: 'GameOverBattle'
+(4) [GameOverController.OnEnable] GameOverBattle(Clone)
+(5) [GameOverView.Reset] GameOverBattle(Clone)
+(6) [WindowManager.Show] Show WindowDef: 'GameOverBattle'
+(7) [NaviButton.Start] ContinueButton
+(8) [NaviButton.Start] RestartButton
+```
