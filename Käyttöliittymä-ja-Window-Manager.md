@@ -8,6 +8,7 @@ Ja ainoa poikkeus on itse `Window Manager` joka on merkitty oletusarvon "yläpuo
 
 ## Käyttöliittymän käynnistys
 
+Esimerkki.
 ```
 (1) [WindowManager.Awake] Awake
 (2) [DefaultWindow.OnEnable] OnEnable WindowDef: 'GameOverBattle'
@@ -18,3 +19,17 @@ Ja ainoa poikkeus on itse `Window Manager` joka on merkitty oletusarvon "yläpuo
 (7) [NaviButton.Start] ContinueButton
 (8) [NaviButton.Start] RestartButton
 ```
+
+1. WindowManager käynnistyy
+2. DefaultWindow käynnistyy - tämä on vastuussa levelin ensimmäisen ikkunan avaamisesta
+3. WindowManager luo ikkunan prefabista (koska sitä ei ole oelmassa)
+4. Prefabissa oleva Controller käynnistyy - huomaa että ikkunan alustus on vielä täysin tekemättä
+5. Controller pyytää View Reset - huomaa että ikkunan alustus on vielä täysin tekemättä
+6. WindowManager "näyttää" ikkunan
+7. Ensimmäinen Button komponentti käynnistyy
+8. Toinen Button komponentti käynnistyy
+
+Huomioita.  
+Kohta 4. tapahtuu kun prefab on instantioitu ja ikkunan alustuslogiikka lähtee heti käyntiin - vaikka ikkunaa itse asiassa ei ole vielä kertaakaan "näytetty".  
+Kohta 6. Nyt vasta ikkuna oikeasti "näytetään".  
+Kohta 7. Ikkunassa olevat komponentit alkavat alustaa itseään - harmillisen paljon myöhässä!  
