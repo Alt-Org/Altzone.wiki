@@ -5,13 +5,13 @@ Toiminnalliset vaatimukset pelimekaniikan osalta löytyvät pääosin [GDD:stä]
 
 Tällä sivulla luetellaan enemmänkin vaatimuksia ja niiden toteutuksia UNITY Editorin ja siinä testauksen näkökulmasta.
 
-### Vaatimuksia pelaajan ja kilven rakenteelle
+## Vaatimuksia pelaajan ja kilven rakenteelle
 
 ![](https://github.com/Alt-Org/Altzone-Examples/blob/main/Doc/player_and_shield_variations.gif).
 
 Pelaajalla ja kilvellä on kummallakin 5 eri muotoa jotka toimivat pareittain kuvan mukaan. Jokaiselle muodolle on oma collider sekä pelaajalle että kilvelle.
 
-#### Pelaajan tila (mode) pelissä
+### Pelaajan tila (mode) pelissä
 
 Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 
@@ -34,10 +34,10 @@ Kun lamaannus loppuu niin pelaaja palaa takaisin jäätyneeseen tilaan jos pallo
 
 (1) Collider tila riipppuu päätilasta, erikoistila ei vaikuta tähän lainkaan.
 
-### Pelaaja jää näkyviin (muissa instanseissa) vaikka hän poistuu pelistä
+## Pelaaja jää näkyviin (muissa instanseissa) vaikka hän poistuu pelistä
 
 Pelaaja voi poistua pelistä tarkoituksella tai esim. verkkovirheen takia. Peli ei saa päättyä muilta pelaajilta tähän vaan heidän on voitava jatkaa peliä tavalla tai toisella.
 
-### Pelin aloitus ja pallon uudelleen aloitus
+## Pelin aloitus ja pallon uudelleen aloitus
 
 Pelin aloitusta ja pallon uudelleen aloitusta on voitava testata yhdellä, kahdella ja useammalla pelaajalla paikallisesti ja verkossa.
