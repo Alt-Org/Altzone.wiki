@@ -1,0 +1,1 @@
+Käyttöliittymä ja Window Manager on tehty itse ja löytyy [Prg.Scripts.Common.Unity.Window](https://github.com/Alt-Org/Altzone/tree/main/Assets/Prg/Scripts/Common/Unity/Window) `namepsace`n alta.
