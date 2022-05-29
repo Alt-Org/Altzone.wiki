@@ -1,7 +1,5 @@
 **Tervetuloa [Altzone](https://github.com/Alt-Org/Altzone) wikiin!**
 
-Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden ja kenttäsuunnittelijoiden näkökulmasta.
-
 | Nimi | Defenssi | Speed | Resistance | Attack | Defence |
 |:----------- |:--- |:---:|:---:|:---:|:---:|
 | Koulukiusaaja | **Des** ensitisation | 1 | **9** | 8 | 3 |
@@ -11,6 +9,8 @@ Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareid
 | Hodariläski | **Ret** roflection | 2 | 7 | 2 | 9 |
 | Älykkö | **Ego** tism | 4 | 2 | 7 | 7 |
 | Tytöt | **Con** fluence | 7 | 7 | 1 | 5 |
+
+Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden ja kenttäsuunnittelijoiden näkökulmasta.
 
 Koodi, prefab ja levelit ja niiden yhteistoiminta. Miten niitä säädetään, mitä ne tekee ja miksi ne on olemassa jne.
 
