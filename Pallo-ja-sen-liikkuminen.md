@@ -1,0 +1,1 @@
+Pallo ja pallon liikkumisen synkronointi verkon yli ovat tämän pelin haastavin osuus!
