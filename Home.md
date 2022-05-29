@@ -1,5 +1,7 @@
 **Tervetuloa [Altzone](https://github.com/Alt-Org/Altzone) wikiin!**
 
+
+Taulukko [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreadsheets/d/1GBlkKJia89lFvEspTzrq_IJ3XXfCTRDQmB4NrZs-Npo/edit#gid=0)
 | Nimi | Defenssi | Speed | Resistance | Attack | Defence |
 |:----------- |:--- |:---:|:---:|:---:|:---:|
 | Koulukiusaaja | **Des** ensitisation | 1 | **9** | 8 | 3 |
