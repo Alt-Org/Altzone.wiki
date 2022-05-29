@@ -2,6 +2,16 @@
 
 Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden ja kenttäsuunnittelijoiden näkökulmasta.
 
+| Nimi | Defenssi | Speed | Resistance | Attack | Defence |
+|:----------- |:--- |:---:|:---:|:---:|:---:|
+| Koulukiusaaja | **Des** ensitisation | 1 | **9** | 8 | 3 |
+| Vitsiniekka | **Def** lection | **9** | 3 | 4 | 4 |
+| Pappi | **Int** rojection | 5 | 5 | 5 | 5 |
+| Taiteilija | **Pro** jection | 3 | 2 | **9** | 6 |
+| Hodariläski | **Ret** roflection | 2 | 7 | 2 | 9 |
+| Älykkö | **Ego** tism | 4 | 2 | 7 | 7 |
+| Tytöt | **Con** fluence | 7 | 7 | 1 | 5 |
+
 Koodi, prefab ja levelit ja niiden yhteistoiminta. Miten niitä säädetään, mitä ne tekee ja miksi ne on olemassa jne.
 
 Koodin on suositeltavaa laittaa linkki tänne WIKI sivulle, jos asiat liittyvät elimellisesti toisiinsa.  
