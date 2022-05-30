@@ -4,9 +4,24 @@ UNITY komponentttien (`MonoBehaviour`) näkökulmasta koitamme pitää arkkiteht
 
 Tämä rajapinta on vastuussa "komentojen" vastaanottamisesta, paikallisen tilan ylläpitämisestä ja tilan päivittämisestä verkon yli muille instansseille.
 
+Komentaa "omaa" IPlayerActor toteutusta joko välittömästi tai verkon yli kierrätettynä viestin laadusta riippuen.
+
+#### PlayerDriverState
+
+PlayerDriverState luokka pitää sisällään sen osan logiikasta joka on "liian monimutkainen" IPlayerDriver rajapinnan käsiteltäväksi.  
+Tämä luokka ohjaa takaisin päin vain omaa driver toteutusta.
+
+Avustaa driver toteutusta pelihahmon alustamisessa kuntoon kun peli alkaa.
+
+Avustaa driver toteutusta kilpi- ja päätörmäysten hallinnassa.
+
 ### IPlayerActor
 
-Tämä rajapinta on vastuussa paikallisen tilan visualisoinnista.
+Tämä rajapinta on vastuussa paikallisen tilan visualisoinnista. IPlayerDriver toteutus on vastuussa käskyjen antamisesta ja mahdolisista tilakyselyistä.
+
+### IPlayerActorCollision
+
+Tämä rajapinta on vastuussa collider eventtien käsittelemisestä. Tyypillisesti IPlayerActor toteutus käsittelee collider eventit ja lähettää ne tänne.
 
 ### Test Driven Development (TDD)
 
