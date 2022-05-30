@@ -23,3 +23,9 @@ Kun pallo lähtee liikkeelle peliin **ensimmäistä** kertaa niin pallon nopeus 
 linkovoima = `joukkueen yhteenlaskettu Attack` * `joukkueen jäsenten välinen etäisyys`
 
 lähtönopeus = `lähettävän joukkueen linkovoima` - `vastaanottavan joukkueen linkovoima`
+
+Seuraavilla kerroilla pallon nopeus on `lähettävän joukkueen linkovoima`.
+
+Pallon suunta on aina kohti keskiviiva lähtien joukkueen takimmaisesta pelaajasta ja kulkien joukkueen etummaisen pelaajan kautta.
+
+Pallo lähtee liikkeelle joukkueen etummaisen pelaajan keskipisteestä.
