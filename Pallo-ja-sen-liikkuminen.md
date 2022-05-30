@@ -42,4 +42,4 @@ Pienin linkovoima olisi teoriassa nolla mutta käytännössä noin `(1 + 1) = ` 
 Keskimääräinen linkovoima olisi `(5 + 5) * 6 =` **60**.
 
 Pallon pienin liikkumisnopeus on **1** ja suurin **9**.  
-Linkovoima voisi vaihdella maksimissaan välillä **2 - 180** ja tyypillisesti ehkä noin **4 - 90**.
+Linkovoima voisi vaihdella maksimissaan välillä **2 - 180** ja keskimäärin ehkä noin **4 - 90** mutta jopa `(9 + 9) * 6 =` **108**.
