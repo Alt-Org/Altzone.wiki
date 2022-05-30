@@ -36,7 +36,7 @@ Mm. tiimin toimintaanliittyviä asioita voi mahdollisesti testata helpommin tai 
 #### Online testaus
 
 Tässä voidaan testata yhden tai tyypillisesti useamman pelaajan toimintaa joko toisiaan vastaan tai tiiminä.  
-Levelissä ei voi olla staattisia pelihahmoja (ainakaan vielä) mutta tämä mahdollistaisia bottien kanssa testaamisen.
+Levelissä ei voi olla staattisia pelihahmoja (ainakaan vielä) mutta tämä mahdollistaisi bottien kanssa testaamisen.
 
 ### Avoimia asioita
 
