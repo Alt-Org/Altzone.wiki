@@ -15,3 +15,11 @@ Pallon asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
 (1) Kaava: `todellinenNopeus = Mathf.Clamp(pyydettyNopeus, ballMinMoveSpeed, ballMaxMoveSpeed) * ballMoveSpeedMultiplier`
 
 (2) Pallon liike synkronoidaan `Vector2.MoveTowards` API kutsulla johon voidaan soveltaa "liikkeen pehmennystä".
+
+### Pallon liikkeellelähtö
+
+Kun pallo lähtee liikkeelle peliin **ensimmäistä** kertaa niin pallon nopeus saadaan kaavalla:
+
+linkovoima = `joukkueen yhteenlaskettu Attack` * `joukkueen jäsenten välinen etäisyys`
+
+lähtönopeus = `lähettävän joukkueen linkovoima` - `vastaanottavan joukkueen linkovoima`
