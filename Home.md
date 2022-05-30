@@ -1,7 +1,7 @@
 **Tervetuloa [Altzone](https://github.com/Alt-Org/Altzone) wikiin!**
 
 
-Taulukko [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreadsheets/d/1GBlkKJia89lFvEspTzrq_IJ3XXfCTRDQmB4NrZs-Npo/edit#gid=0)
+_Taulukko_ [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreadsheets/d/1GBlkKJia89lFvEspTzrq_IJ3XXfCTRDQmB4NrZs-Npo/edit#gid=0)
 | Nimi | Defenssi | Speed | Resistance | Attack | Defence |
 |:----------- |:--- |:---:|:---:|:---:|:---:|
 | Koulukiusaaja | **Des** ensitisation | 1 | **9** | 8 | 3 |
@@ -12,11 +12,11 @@ Taulukko [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreads
 | Älykkö | **Ego** tism | 4 | 2 | 7 | 7 |
 | Tytöt | **Con** fluence | 7 | 7 | 1 | 5 |
 
-Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden ja kenttäsuunnittelijoiden näkökulmasta.
+**Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden ja kenttäsuunnittelijoiden näkökulmasta**.
 
 Koodi, prefab ja levelit ja niiden yhteistoiminta. Miten niitä säädetään, mitä ne tekee ja miksi ne on olemassa jne.
 
-Koodin on suositeltavaa laittaa linkki tänne WIKI sivulle, jos asiat liittyvät elimellisesti toisiinsa.  
+Koodin on suositeltavaa laittaa linkki sille WIKI sivulle, johon asiat liittyvät (jollain tavalla) toisiinsa.  
 Esimerkiksi `doc comments` osioon:
 ```
 /// <remarks>
