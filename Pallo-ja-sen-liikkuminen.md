@@ -29,3 +29,14 @@ Seuraavilla kerroilla pallon nopeus on `lähettävän joukkueen linkovoima`.
 Pallon suunta on aina kohti keskiviiva lähtien joukkueen takimmaisesta pelaajasta ja kulkien joukkueen etummaisen pelaajan kautta.
 
 Pallo lähtee liikkeelle joukkueen etummaisen pelaajan keskipisteestä.
+
+#### Pohdintaa
+
+Kentänpuoliskon maksimikoko on K=8 ja L=9 ilman että pelaajan liikkumista on rajoitettu.  
+Jos pelaajat voivat liikkua toistensa päälle niin pelaajien maksimietäisyys voi olla ~12 ja minimietäisyys ~0. Keskimääräinen etäisyys olisi 6.
+
+Pelihahmon pienin Attack on 1 ja suurin on 9.  
+Siten joukkueen suurin linkovoima olisi `(9 + 9) * 12 =` **216** ja pienin teoriassa nolla mutta käytännössä noin `(1 + 1) = ` **2**.  
+Keskimääräinen linkovoima olisi `(5 + 5) * 6 =` **60**.
+
+Pallon pienin liikkumisnopeus on **1** ja suurin **9**.
