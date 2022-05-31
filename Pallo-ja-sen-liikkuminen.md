@@ -18,15 +18,19 @@ Pallon asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
 
 ### Pallon liikkeellelähtö
 
-Kun pallo lähtee liikkeelle peliin **ensimmäistä** kertaa niin pallon nopeus saadaan kaavalla:
+Linkovoimaa käytetään pallon nopeuden laskemiseen.
 
 linkovoima = `joukkueen yhteenlaskettu Attack` * `joukkueen jäsenten välinen etäisyys`
 
+Kun pallo lähtee liikkeelle peliin **ensimmäistä** kertaa niin pallon nopeus saadaan kaavalla:
+
 lähtönopeus = `lähettävän joukkueen linkovoima` - `vastaanottavan joukkueen linkovoima`
 
-Seuraavilla kerroilla pallon nopeus on `lähettävän joukkueen linkovoima`.
+**Seuraavilla** kerroilla pallon nopeus on lasketaan vain lähettävän joukkueen tiedoista.
 
-Pallon suunta on aina kohti keskiviiva lähtien joukkueen takimmaisesta pelaajasta ja kulkien joukkueen etummaisen pelaajan kautta.
+lähtönopeus = `lähettävän joukkueen linkovoima`
+
+Pallon suunta on aina kohti keskiviivaa lähtien joukkueen takimmaisesta pelaajasta ja kulkien joukkueen etummaisen pelaajan kautta.
 
 Pallo lähtee liikkeelle joukkueen etummaisen pelaajan keskipisteestä.
 
