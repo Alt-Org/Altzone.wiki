@@ -44,3 +44,7 @@ Kun peli päättyy niin lopputulos päivitetään pelaajat siirtyvät katsomaan 
 ### Game Over
 
 Game Over (levelissä) näytetään pelin lopputulos.
+
+### Verkkoviiveen testaus
+
+[test_PhotonLagSimulationGui](https://github.com/Alt-Org/Altzone/tree/test_PhotonLagSimulationGui) haara sisältää [PhotonLagSimulationGui.cs](https://doc.photonengine.com/en-us/pun/current/troubleshooting/photon-lag-simulation-gui) ja testi levelin lagin simuloimiseen ja testaukseen.
