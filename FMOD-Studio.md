@@ -4,3 +4,8 @@ FMOD Studio on ohjelmisto jolla voi tehdä musiikkia esimerkiksi peleille.
 
 [Unity Integration 2.02](https://fmod.com/resources/documentation-unity?version=2.02&page=welcome.html) ohje. Huomaa että linkki on FMOD versio sidonnainen.  
 FMOD version voi tarkistaa UNITY Editorssa valikosta `FMOD`->`Setup Wizard`.
+
+### FMOD Version 2.02.07 - May 26, 2022
+
+Nyt käytössä on FMOD Version 2.02.07.  
+UNITY import ei ole 100% kattava vaan siitä on jätetty pois tarpeettomaksi katsomiani asioita.  Nämä ovat lähinnä sellasia alustoja joita emme tue tällä hetkellä.
