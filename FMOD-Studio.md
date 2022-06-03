@@ -14,3 +14,5 @@ Ilmeisesti FMOD käynnistyy ja toimii lähes ongelmitta, alussa tulee muutama va
 *A meta data file (.meta) exists but its folder 'Assets/Plugins/FMOD/Cache' can't be found, and has been created. Empty directories cannot be stored in version control.*  
 *A meta data file (.meta) exists but its folder 'Assets/StreamingAssets/FMOD' can't be found, and has been created. Empty directories cannot be stored in version control*  
 Lisäksi saattaa tulla virhe: *ArgumentException: An item with the same key has already been added. Key: tvOS* jonka voi myös ohittaa.
+
+Jos tulee virhe: *[FMOD] RuntimeBankModel::openFile : Failed to open file 'C:/Work/github/altzone/Altzone_a/Assets/StreamingAssets/Master.strings.bank'*  niin käynnistä UNITY uudestaan!
