@@ -2,6 +2,10 @@ Pikaohje projektin uusille tulokkaille...
 
 Tämä sivu sisältää listan asioista joiden läpikäymisestä voi olla hyötyä kun alkaa tutustua tähän projektiin ja etsii tietoja miten toimia.
 
+[[123-Pikaohje#ohjeita-ja-linkkejä-koodareille]]  
+[[123-Pikaohje#ohjeita-ja-linkkejä-graafikoille-ja-muille]]  
+[[123-Pikaohje#linkkejä-projektin-resursseihin]]
+
 ### Projektin määritelmä
 
 PROJEKTI on sarja ainutlaatuisia, monimutkaisia ja toisiinsa kytkeytyviä toimintoja, joilla on yksi tavoite tai päämäärä ja:
