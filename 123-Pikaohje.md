@@ -32,6 +32,8 @@ Arkkitehtuurikuvausta ei ole. [Examples Photon implementation](https://docs.goog
 Vaatimusmäärittelyjä ei ole.  
 [ALT zone - Peli Tekninen kuvaus](https://docs.google.com/document/d/1PZTU47ZveIxwEg3NViD_c1X_8wdSGCuZAmse-f6vqfk/edit#heading=h.qwkde55scz73) sisältää joitakin hyvin yleisiä pointteja.
 
+Dokumentointiohjetta ei ole. Tärkeiden asioiden kirjaaminen juuri tähän Wikiin on suositeltavaa.
+
 [GDD](https://docs.google.com/document/d/1RXXiOBJcNjPKxR5r0DbW24In67UErUZX4qc8tm7NxCw/edit#) on, mutta näyttää siltä että sen ylätunnistetta tai sisällysluotteloa ei juuri koskaan päivitetä.
 
 #### Itse koodaaminen
@@ -40,6 +42,9 @@ Itse koodaaminen tapahtuu jo [Altzone](https://github.com/Alt-Org/Altzone) tai [
 
 Uuden koodin tekemisessä pyritään minimoimaan riippuvuudet ja pääsääntönä on että yksi selkeä kokonaisuus on omassa hakemistossaan jonka voi koska tahansa poistaa ilman että muut osat pelistä lakkaavat toimimasta.  
 Koodin osalta tämä on aika suoraviivaista sillä kääntäjä pitää huolen ettei poista mitään käytössä olevaa.  UNITY assettien osalta tilanne taas on haastava koska näiden riippuvaisuuksien hallintaan ei ole kätevää keskitettyä tapaa vaan se on jokaisen oman harkinnan varassa että kaikki on oikeassa paikassa.
+
+Kaikkein tärkein periaate on kirjoittaa **ymmärrettävää**, **ylläpidettävää** ja **itse itsensä dokumentoivaa** koodia.  
+Koitetaan pääsääntöisesti suosia [coding without comments](https://www.google.com/search?q=coding+without+comments&oq=coding+without+comments&aqs=chrome..69i57j0i22i30l3.5648j0j1&sourceid=chrome&ie=UTF-8). *Tästä on kyllä paljon polemiikkia ja eri koulukuntia*.
 
 ### Ohjeita ja linkkejä graafikoille ja muille
 
