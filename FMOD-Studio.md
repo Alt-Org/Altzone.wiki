@@ -8,4 +8,13 @@ FMOD version voi tarkistaa UNITY Editorssa valikosta `FMOD`->`Setup Wizard`.
 ### FMOD Version 2.02.07 - May 26, 2022
 
 Nyt käytössä on FMOD Version 2.02.07.  
-Sen pitäisi käynnistyä ja toimia ongelmitta ilman mitään muista tiedostoja kuin mitä versionhallintaan on laitettu.
+Sen pitäisi käynnistyä ja toimia ongelmitta ilman mitään muita tiedostoja kuin mitä versionhallintaan on laitettu.
+
+### FMOD for Unity riippuvuus
+
+`FMOD for Unity` plugin on voitava poistaa kokonaan (koodia muuttamatta) ilman että peli kärsii muuten kuin että ääniä ei tule.  
+Siis pelin on toimittava kun FMOD for Unity plugin on poistettu.
+
+Yleensä tämä hoidetaan koodissa siten että käytetään sopivaa `#define` määrittelyä ottamaan mukaan valinnainen (kolmannen osapuolen) toiminnallisuus. Esimerkiksi `USE_FMOD`, jos se ei ole jo tämän kirjaston käytössä.
+
+Leveissä tämä tarkoittaa että kaikki musiikin soittamiseen liittyvä on ladattava epäsuorasti jos käytetään UNITY GameObject tai Prefab komponentteja.
