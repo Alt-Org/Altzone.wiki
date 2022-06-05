@@ -46,6 +46,10 @@ Koodin osalta tämä on aika suoraviivaista sillä kääntäjä pitää huolen e
 
 *odottaa päivitystä*
 
+### Trello
+
+Käytämme [Trelloa](https://trello.com/b/sGplEDog/alt-project-management) projektin johtamisen ja työnteon tukena. *Varsinaista prosessia eikä ohjetta Trellon käyttämiseen ei ole laadittu mutta [tässä on yksi mahdollisuus](https://docs.google.com/document/d/1I5QThvtUemuIkocLRr855CxUQ0MZJXE7rlphOrT4Sf4/edit#heading=h.vn25ynvq55cd) ja ainakin sen lukeminen voi auttaa paremmin ymmärtämään miten asiat voidana hoitaa*
+
 ### Linkkejä projektin resursseihin
 
 GitHub
