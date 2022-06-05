@@ -1,4 +1,4 @@
-**Tervetuloa [Altzone](https://github.com/Alt-Org/Altzone) wikiin!**
+**Tervetuloa [Altzone](https://github.com/Alt-Org/Altzone) wikiin!** Huomasithan uuden **[[123 Pikaohje]]** sivun?
 
 
 _Taulukko_ [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreadsheets/d/1GBlkKJia89lFvEspTzrq_IJ3XXfCTRDQmB4NrZs-Npo/edit#gid=0)
