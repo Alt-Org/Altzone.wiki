@@ -33,8 +33,6 @@ Vaatimusmäärittelyjä ei ole.
 
 [GDD](https://docs.google.com/document/d/1RXXiOBJcNjPKxR5r0DbW24In67UErUZX4qc8tm7NxCw/edit#) on, mutta näyttää siltä että sen ylätunnistetta tai sisällysluotteloa ei juuri koskaan päivitetä.
 
-[Trello ohje](https://docs.google.com/document/d/1I5QThvtUemuIkocLRr855CxUQ0MZJXE7rlphOrT4Sf4/edit#heading=h.vn25ynvq55cd) on olemassa mutta sitä käsittääkseni ei noudateta, ainakana kovin tarkasti.
-
 #### Itse koodaaminen
 
 Itse koodaaminen tapahtuu jo [Altzone](https://github.com/Alt-Org/Altzone) tai [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) repoissa tapauksesta. Halutessaan voi myös tehdä isomman kokonaisuuden omaan branchiin ja mergetä se päähaaraan kun näin sovitaan tai siltä tuntuu.
@@ -48,7 +46,7 @@ Koodin osalta tämä on aika suoraviivaista sillä kääntäjä pitää huolen e
 
 ### Trello
 
-Käytämme [Trelloa](https://trello.com/b/sGplEDog/alt-project-management) projektin johtamisen ja työnteon tukena. *Varsinaista prosessia eikä ohjetta Trellon käyttämiseen ei ole laadittu mutta [tässä on yksi mahdollisuus](https://docs.google.com/document/d/1I5QThvtUemuIkocLRr855CxUQ0MZJXE7rlphOrT4Sf4/edit#heading=h.vn25ynvq55cd) ja ainakin sen lukeminen voi auttaa paremmin ymmärtämään miten asiat voidana hoitaa*
+Käytämme [Trelloa](https://trello.com/b/sGplEDog/alt-project-management) projektin johtamisen ja työnteon tukena. *Varsinaista prosessia eikä ohjetta Trellon käyttämiseen ei ole laadittu mutta [tässä on yksi mahdollisuus](https://docs.google.com/document/d/1I5QThvtUemuIkocLRr855CxUQ0MZJXE7rlphOrT4Sf4/edit#heading=h.vn25ynvq55cd) ja ainakin sen lukeminen voi auttaa paremmin ymmärtämään miten asiat voidaan hoitaa*
 
 ### Linkkejä projektin resursseihin
 
