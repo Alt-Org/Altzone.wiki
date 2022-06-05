@@ -20,7 +20,7 @@ Varsinaista UNITY ohjetta ei kai ole, Examples Wikin [Development environment](h
 
 Examples Wikin [C# Code Style](https://github.com/Alt-Org/Altzone-Examples/wiki/C%23-Code-Style) on jotain C# tyylin liittyviä ohjeita.
 
-Varsinaista versionhallinta (Git, GitHub) ohjetta ei kai ole.
+Varsinaista versionhallinta (Git, GitHub) ohjetta ei kai ole. *Jotain [pientä](https://github.com/Alt-Org/Altzone-Examples/wiki/Git-Policy) kuitenkin*
 
 Arkkitehtuurikuvausta ei ole. [Examples Photon implementation](https://docs.google.com/document/d/1vF_BVJgU3YkrG6frxbeAaztZfXH5WyrSojQY-kmqSDg/edit#heading=h.5z85afb667rz) löytyy, mutta voi olla jo vähän vanhentunut.
 
