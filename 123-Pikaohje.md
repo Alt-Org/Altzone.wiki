@@ -43,7 +43,17 @@ Koodin osalta tämä on aika suoraviivaista sillä kääntäjä pitää huolen e
 
 ### Ohjeita ja linkkejä graafikoille ja muille
 
-*odottaa päivitystä*
+#### Ohjeita grafiikan tekemisestä yleensä
+
+*linkki ohjeeseen odottaa päivitystä*
+
+#### UNITY "in engine" grafiikat
+
+*linkki ohjeeseen miten erilaiset graafiset assetit tuodaan peliin, mm. "UNITY import settings"*
+
+#### Pelin äänimaailma
+
+*linkki ohjeeseen odottaa päivitystä, varsinkin FMOD spesifiset jutut*
 
 ### Trello
 
