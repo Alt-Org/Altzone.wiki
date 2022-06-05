@@ -35,7 +35,8 @@ Vaatimusmäärittelyjä ei ole.
 
 Itse koodaaminen tapahtuu jo [Altzone](https://github.com/Alt-Org/Altzone) tai [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) repoissa tapauksesta. Halutessaan voi myös tehdä isomman kokonaisuuden omaan branchiin ja mergetä se päähaaraan kun näin sovitaan tai siltä tuntuu.
 
-Uuden koodin tekemisessä pyritään minimoimaan riippuvuudet ja pääsääntönä on että yksi selkeä kokonaisuus on omassa hakemistossaan jonka voi koska tahansa poistaa ilman että muu osa pelistä lakkaa toimimasta.
+Uuden koodin tekemisessä pyritään minimoimaan riippuvuudet ja pääsääntönä on että yksi selkeä kokonaisuus on omassa hakemistossaan jonka voi koska tahansa poistaa ilman että muut osat pelistä lakkaavat toimimasta.  
+Koodin osalta tämä on aika suoraviivaista sillä kääntäjä pitää huolen ettei poista mitään käytössä olevaa.  UNITY assettien osalta tilanne taas on haastava koska näiden riippuvaisuuksien hallintaan ei ole kätevää keskitettyä tapaa vaan se on jokaisen oman harkinnan varassa että kaikki on oikeassa paikassa.
 
 ### Ohjeita ja linkkejä graafikoille ja muille
 
@@ -43,7 +44,19 @@ Uuden koodin tekemisessä pyritään minimoimaan riippuvuudet ja pääsääntön
 
 ### Linkkejä projektin resursseihin
 
-*TBD*
+GitHub
+* [Psyche's Royale Gaming ry](https://github.com/Alt-Org) GitHub sivut
+* [Altzone](https://github.com/Alt-Org/Altzone) pelin varsinainen repo
+* [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) peli development repo
+* [GitHub Pages](https://pages.github.com/) projektin GitHub sivut (joita ei juuri ylläpidetä)
+
+Google dokumentit
+* [ALT Files](https://drive.google.com/drive/folders/1a98UajsDh9eseAyq0BYvhBlzpWzXhENd)
+* [Koodiosasto](https://drive.google.com/drive/folders/1ahUhtgUgMFhmb5LDexn1kmUMesMks98g)
+
+Itse peli
+* Android puhelimessa toimiva [viimeisin versio](https://play.google.com/store/apps/details?id=eu.altgame.altzone). *Pelin laataaminen omaan laitteeseen vähän vaihtelee riippuen miten ja mihin kanavaan jakelupaketti on konfiguroitu Google Play kaupassa*
+* Selaimessa toimiva [viimeisin versio](https://altgame.eu/demo/Dropbox/tekstit/altgame/BuildWebGL/) pelistä. *UNITY ei takaa toimivuutta mobiililaitteilla (mutta kuulemma toimii)*
 
 ### Yleisiä ohjeita
 
