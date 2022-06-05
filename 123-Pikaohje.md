@@ -4,7 +4,8 @@ Tämä sivu sisältää listan asioista joiden läpikäymisestä voi olla hyöty
 
 [[123-Pikaohje#ohjeita-ja-linkkejä-koodareille]]  
 [[123-Pikaohje#ohjeita-ja-linkkejä-graafikoille-ja-muille]]  
-[[123-Pikaohje#linkkejä-projektin-resursseihin]]
+[[123-Pikaohje#linkkejä-projektin-resursseihin]]  
+[[123-Pikaohje#trello]]
 
 ### Projektin määritelmä
 
