@@ -22,9 +22,10 @@ Examples Wikin [C# Code Style](https://github.com/Alt-Org/Altzone-Examples/wiki/
 
 Varsinaista versionhallinta (Git, GitHub) ohjetta ei kai ole.
 
-Arkkitehtuurikuvausta ei ole.
+Arkkitehtuurikuvausta ei ole. [Examples Photon implementation](https://docs.google.com/document/d/1vF_BVJgU3YkrG6frxbeAaztZfXH5WyrSojQY-kmqSDg/edit#heading=h.5z85afb667rz) löytyy, mutta voi olla jo vähän vanhentunut.
 
-Vaatimusmäärittelyjä ei ole.
+Vaatimusmäärittelyjä ei ole.  
+[ALT zone - Peli Tekninen kuvaus](https://docs.google.com/document/d/1PZTU47ZveIxwEg3NViD_c1X_8wdSGCuZAmse-f6vqfk/edit#heading=h.qwkde55scz73) sisältää joitakin hyvin yleisiä pointteja.
 
 [GDD](https://docs.google.com/document/d/1RXXiOBJcNjPKxR5r0DbW24In67UErUZX4qc8tm7NxCw/edit#) on, mutta näyttää siltä että sen ylätunnistetta tai sisällysluotteloa ei juuri koskaan päivitetä.
 
@@ -38,7 +39,7 @@ Uuden koodin tekemisessä pyritään minimoimaan riippuvuudet ja pääsääntön
 
 ### Ohjeita ja linkkejä graafikoille ja muille
 
-Tässä ei ole ohjeita ohjeita graafikoille ja muille koska en tiedä tästä alueesta mitään eritystä.
+*odottaa päivitystä*
 
 ### Linkkejä projektin resursseihin
 
