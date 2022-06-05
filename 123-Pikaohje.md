@@ -1,1 +1,56 @@
 Pikaohje projektin uusille tulokkaille...
+
+Tämä sivu sisältää listan asioista joiden läpikäymisestä voi olla hyötyä kun alkaa tutustua tähän projektiin ja etsii tietoja miten toimia.
+
+### Projektin määritelmä
+
+PROJEKTI on sarja ainutlaatuisia, monimutkaisia ja toisiinsa kytkeytyviä toimintoja, joilla on yksi tavoite tai päämäärä ja:
+1. jotka pitää toteuttaa määrätyssä ajassa, 
+2. määrätyllä budjetilla (resursseilla) ja 
+3. määrättyjen spesifikaatioiden mukaan.
+ 
+Yksi tapa toimia projektissa on myös kolmivaiheinen:
+1. suunnitellaan mitä tehdään,
+2. tehdään mitä on suunniteltu ja
+3. tarkistetaan että tehty työ vastaa suunnitelmaa.
+
+### Ohjeita ja linkkejä koodareille
+
+Varsinaista UNITY ohjetta ei kai ole, Examples Wikin [Development environment](https://github.com/Alt-Org/Altzone-Examples/wiki/Environment-and-workflow) sivulla koitetaan pitää tietoa käytettävästä UNITY versiosta.
+
+Examples Wikin [C# Code Style](https://github.com/Alt-Org/Altzone-Examples/wiki/C%23-Code-Style) on jotain C# tyylin liittyviä ohjeita.
+
+Varsinaista versionhallinta (Git, GitHub) ohjetta ei kai ole.
+
+Arkkitehtuurikuvausta ei ole.
+
+Vaatimusmäärittelyjä ei ole.
+
+[GDD](https://docs.google.com/document/d/1RXXiOBJcNjPKxR5r0DbW24In67UErUZX4qc8tm7NxCw/edit#) on, mutta näyttää siltä että sen ylätunnistetta tai sisällysluotteloa ei juuri koskaan päivitetä.
+
+[Trello ohje](https://docs.google.com/document/d/1I5QThvtUemuIkocLRr855CxUQ0MZJXE7rlphOrT4Sf4/edit#heading=h.vn25ynvq55cd) on olemassa mutta sitä käsittääkseni ei noudateta, ainakana kovin tarkasti.
+
+#### Itse koodaaminen
+
+Itse koodaaminen tapahtuu jo [Altzone](https://github.com/Alt-Org/Altzone) tai [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) repoissa tapauksesta. Halutessaan voi myös tehdä isomman kokonaisuuden omaan branchiin ja mergetä se päähaaraan kun näin sovitaan tai siltä tuntuu.
+
+Uuden koodin tekemisessä pyritään minimoimaan riippuvuudet ja pääsääntönä on että yksi selkeä kokonaisuus on omassa hakemistossaan jonka voi koska tahansa poistaa ilman että muu osa pelistä lakkaa toimimasta.
+
+### Ohjeita ja linkkejä graafikoille ja muille
+
+Tässä ei ole ohjeita ohjeita graafikoille ja muille koska en tiedä tästä alueesta mitään eritystä.
+
+### Linkkejä projektin resursseihin
+
+*TBD*
+
+### Yleisiä ohjeita
+
+*Googlaamalla löytää yleensä aika hyvin tietoa asiasta kuin asiasta* 😑
+
+Eettisiä ohjeita ei ole.  
+Eettinen ohjeisto ([Code of Conduct](https://opensource.guide/code-of-conduct/)) on organisaation itse itseään varten laatima dokumentti, joka ohjaa organisaation johdon ja työntekijöiden nykyistä ja tulevaa toimintaa kohti asetettuja tavoitteita
+
+Lyhyt [ohje](https://docs.google.com/document/d/1aKVcjsfAUNSlj87DYhneNwa0iPksmVGe7XLsO4qTs5s/edit#heading=h.qwkde55scz73) dokumenttien kirjoittamiseen.
+
+GitHub Wiki sivujen syntaksi [ohje](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
