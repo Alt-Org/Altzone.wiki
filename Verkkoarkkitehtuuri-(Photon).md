@@ -48,3 +48,15 @@ Game Over (levelissä) näytetään pelin lopputulos.
 ### Verkkoviiveen testaus
 
 [test_PhotonLagSimulationGui](https://github.com/Alt-Org/Altzone/tree/test_PhotonLagSimulationGui) haara sisältää [PhotonLagSimulationGui.cs](https://doc.photonengine.com/en-us/pun/current/troubleshooting/photon-lag-simulation-gui) ja testi levelin lagin simuloimiseen ja testaukseen.
+
+### Kuva luokista
+
+Battle.Test verkkopelinkoodi on toteutettu seuraavien luokkien ja rajapintojen avulla:
+* `IGameplayManager` vastaa pelaajien "kirjanpidosta".
+* `IPlayerDriver` on komentorajapinta jonka kautta pelihahmot saadaan tekemään haluttuja asioita.
+* `PlayerDriverState` on apuluokka joka osaa käsitellä monimutkaisemmat pelaajan tilaan liittyvät asiat kuin PlayerDriver.
+* `IPlayerActor` on vastuussa pelihahmon visuaalisesta osuudesta.
+* `IPlayerActorCollision` välittää törmäykset PlayerActor luokasta PlayerDriver luokalle jotta se voikäsitellä ne.
+
+
+![Kuva](https://github.com/Alt-Org/Altzone-Examples/blob/main/Doc/AltzonePlayerClasses.jpg)
