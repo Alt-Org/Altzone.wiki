@@ -48,9 +48,17 @@ Koitetaan pääsääntöisesti suosia [coding without comments](https://www.goog
 
 ### Ohjeita ja linkkejä graafikoille ja muille
 
+moodboard: https://app.milanote.com/1Nkfk41LMLl61V/alt-zone?p=iARIXgb4l3l
+
+kuvaruutusuunnitelma: https://docs.google.com/presentation/d/19do1K6SviYVTXB6ZBtLc_scAx4OiWbWdViIK3nbK3W4/edit?usp=sharing
+
+
 #### Ohjeita grafiikan tekemisestä yleensä
 
-*linkki ohjeeseen odottaa päivitystä*
+Ole kaikessa yhteyksissä Helenaan <3 jutellaan yhdessä <3
+p. 0408141246 (puhelut) / 04579392879 (whatsapp) /discordin kautta saa myös hyvin kiinni
+
+Graafikoiden palaverit kahdesti viikossa, ma ja to klo 12 discordissa
 
 #### UNITY "in engine" grafiikat
 
