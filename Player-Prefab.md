@@ -21,11 +21,11 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Haamu (ghosted)       | g | Kyllä | -- | -- | Pelaajan tila jos pallo osuu kilpeen |
 | Normaali (normal)     | n | Kyllä | on | (2) | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
 | Jäätynyt (frozen)     | F | -- | on | (2) | Pelaaja on jäätynyt aina kun pallo saapuu pelaajan pelialueelle |
-| disconnected (3)      | - | -- | -- | --- | Tahallinen tai tahaton pelaajan poistuminen, verkkovirhe tms. |
+| Poistunut (3)      | - | -- | -- | --- | Tahallinen tai tahaton pelaajan poistuminen, verkkovirhe tms. |
 
 L = Tilan lyhenne  
-(1) Super Ghosted tila estää Frozen tilaan menemisen. Pallo (yrittää) pakottaa pelaajat Frozen tilaan aina kun pallo tulee pelaajan pelialueelle.  
-(2) Collider tila riipppuu pelaajan etäisyydestä tiimin toiseen pelaajaan. Jos tiimissä on yksi pelaaja niin Kilpicollider voidaan "pakottaa" päälle testausta varten [[RuntimeGameConfig]] asetuksista.  
+(1) Super Ghosted tila estää Frozen tilaan menemisen. Tämä siksi että pallo (haluaa) pakottaa pelaajat aina Frozen tilaan kun pallo tulee pelaajan joukkueen pelialueelle.  
+(2) Kilpicollider tila riipppuu pelaajan etäisyydestä tiimin toiseen pelaajaan. Jos tiimissä on yksi pelaaja niin Kilpicollider voidaan "pakottaa" päälle testausta varten [[RuntimeGameConfig]] asetuksista.  
 (3) Tämä ei ole varsinaisesti tila koska siitä ei pääse pois (toistaiseksi).
 
 Erikoistilat voivat olla "päällekkäisiä" normaalitilojen kanssa.
