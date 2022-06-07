@@ -10,3 +10,5 @@ PlayerPrefs.SetString(PlayerGuidKey, PlayerGuid);
 PlayerPrefs.SetInt(TermsOfServiceKey, IsTosAccepted ? 1 : 0);
 PlayerPrefs.SetInt(IsDebugFlagKey, IsDebugFlag ? 1 : 0);
 ```
+
+Katso myös [[RuntimeGameConfig]].
