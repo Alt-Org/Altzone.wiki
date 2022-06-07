@@ -56,7 +56,7 @@ kuvaruutusuunnitelma: https://docs.google.com/presentation/d/19do1K6SviYVTXB6ZBt
 #### Ohjeita grafiikan tekemisestä yleensä
 
 Ole kaikessa yhteyksissä Helenaan <3 jutellaan yhdessä <3
-p. 0408141246 (puhelut) / 04579392879 (whatsapp) /discordin kautta saa myös hyvin kiinni
+p. 0442407396 /discordin kautta saa myös hyvin kiinni
 
 Graafikoiden palaverit kahdesti viikossa, ma ja to klo 12 discordissa
 
