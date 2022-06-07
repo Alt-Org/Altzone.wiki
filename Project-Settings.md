@@ -12,10 +12,10 @@ Android on pelin tärkein alusta.
 
 WebGL on verkon yli testausta varten.
 
-## Windows (desktop)
+### Windows (desktop)
 
 Windows tms. on paikallista testausta varten.
 
 ## Script Execution Order
 
-Tässä pelissä Emme käytä "Script Execution Order" omaisuutta.
+Tässä pelissä _pääsääntöisesti_ emme käytä "Script Execution Order" ominaisuutta.  
