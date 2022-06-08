@@ -40,8 +40,10 @@ Dokumentointiohjetta ei ole. Tärkeiden asioiden kirjaaminen juuri tähän Wikii
 
 Itse koodaaminen tapahtuu jo [Altzone](https://github.com/Alt-Org/Altzone) tai [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) repoissa tapauksesta. Halutessaan voi myös tehdä isomman kokonaisuuden omaan branchiin ja mergetä se päähaaraan kun näin sovitaan tai siltä tuntuu.
 
-Uuden koodin tekemisessä pyritään minimoimaan riippuvuudet ja pääsääntönä on että yksi selkeä kokonaisuus on omassa hakemistossaan jonka voi koska tahansa poistaa ilman että muut osat pelistä lakkaavat toimimasta.  
+**Uuden koodin tekemisessä** pyritään minimoimaan riippuvuudet ja pääsääntönä on että yksi selkeä kokonaisuus on omassa hakemistossaan jonka voi koska tahansa poistaa ilman että muut osat pelistä lakkaavat toimimasta.  
 Koodin osalta tämä on aika suoraviivaista sillä kääntäjä pitää huolen ettei poista mitään käytössä olevaa.  UNITY assettien osalta tilanne taas on haastava koska näiden riippuvaisuuksien hallintaan ei ole kätevää keskitettyä tapaa vaan se on jokaisen oman harkinnan varassa että kaikki on oikeassa paikassa.
+
+**Vanhan koodin ylläpitämisessä** on kaikkein tärkein että **muuttaa vain mitä on tarpeellista** ja **käyttää samaa koodin tyyliä** kuin alkuperäisessä toteutuksessa.
 
 Kaikkein tärkein periaate on kirjoittaa **ymmärrettävää**, **ylläpidettävää** ja **itse itsensä dokumentoivaa** koodia.  
 Koitetaan pääsääntöisesti suosia [coding without comments](https://www.google.com/search?q=coding+without+comments&oq=coding+without+comments&aqs=chrome..69i57j0i22i30l3.5648j0j1&sourceid=chrome&ie=UTF-8). *Tästä on kyllä paljon polemiikkia ja eri koulukuntia*.
