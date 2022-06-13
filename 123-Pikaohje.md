@@ -50,9 +50,9 @@ Koitetaan pääsääntöisesti suosia [coding without comments](https://www.goog
 
 ### Ohjeita ja linkkejä graafikoille ja muille
 
-moodboard: https://app.milanote.com/1Nkfk41LMLl61V/alt-zone?p=iARIXgb4l3l
+[Moodboard](https://app.milanote.com/1Nkfk41LMLl61V/alt-zone?p=iARIXgb4l3l).
 
-kuvaruutusuunnitelma: https://docs.google.com/presentation/d/19do1K6SviYVTXB6ZBtLc_scAx4OiWbWdViIK3nbK3W4/edit?usp=sharing
+[Kuvaruutusuunnitelma](https://docs.google.com/presentation/d/19do1K6SviYVTXB6ZBtLc_scAx4OiWbWdViIK3nbK3W4/edit?usp=sharing).
 
 
 #### Ohjeita grafiikan tekemisestä yleensä
@@ -79,7 +79,7 @@ Käytämme [Trelloa](https://trello.com/b/sGplEDog/alt-project-management) proje
 GitHub
 * [Psyche's Royale Gaming ry](https://github.com/Alt-Org) GitHub sivut
 * [Altzone](https://github.com/Alt-Org/Altzone) pelin varsinainen repo
-* [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) peli development repo
+* [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) pelin "development" ja testaus repo uusille asioille
 * [GitHub Pages](https://pages.github.com/) projektin GitHub sivut (joita ei juuri ylläpidetä)
 
 Google dokumentit
