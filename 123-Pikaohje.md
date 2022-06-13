@@ -34,7 +34,7 @@ Vaatimusmäärittelyjä ei ole.
 
 Dokumentointiohjetta ei ole. Tärkeiden asioiden kirjaaminen juuri tähän Wikiin on suositeltavaa.
 
-[GDD](https://docs.google.com/document/d/1RXXiOBJcNjPKxR5r0DbW24In67UErUZX4qc8tm7NxCw/edit#) on, mutta näyttää siltä että sen ylätunnistetta tai sisällysluotteloa ei juuri koskaan päivitetä.
+[GDD](https://docs.google.com/document/d/1RXXiOBJcNjPKxR5r0DbW24In67UErUZX4qc8tm7NxCw/edit#) on, mutta näyttää siltä että sen ylätunnistetta tai sisällysluetteloa ei juuri koskaan päivitetä.
 
 #### Itse koodaaminen
 
