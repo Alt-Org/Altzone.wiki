@@ -38,7 +38,7 @@ Dokumentointiohjetta ei ole. Tärkeiden asioiden kirjaaminen juuri tähän Wikii
 
 #### Itse koodaaminen
 
-Itse koodaaminen tapahtuu jo [Altzone](https://github.com/Alt-Org/Altzone) tai [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) repoissa tapauksesta. Halutessaan voi myös tehdä isomman kokonaisuuden omaan branchiin ja mergetä se päähaaraan kun näin sovitaan tai siltä tuntuu.
+Itse koodaaminen tapahtuu jo [Altzone](https://github.com/Alt-Org/Altzone) tai [Altzone-Examples](https://github.com/Alt-Org/Altzone-Examples) repoissa tapauksesta riippuen. Halutessaan voi myös tehdä isomman kokonaisuuden omaan branchiin ja mergetä se päähaaraan kun näin sovitaan tai siltä tuntuu.
 
 **Uuden koodin tekemisessä** pyritään minimoimaan riippuvuudet ja pääsääntönä on että yksi selkeä kokonaisuus on omassa hakemistossaan jonka voi koska tahansa poistaa ilman että muut osat pelistä lakkaavat toimimasta.  
 Koodin osalta tämä on aika suoraviivaista sillä kääntäjä pitää huolen ettei poista mitään käytössä olevaa.  UNITY assettien osalta tilanne taas on haastava koska näiden riippuvaisuuksien hallintaan ei ole kätevää keskitettyä tapaa vaan se on jokaisen oman harkinnan varassa että kaikki on oikeassa paikassa.
