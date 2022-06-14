@@ -1,0 +1,2 @@
+Tässä yksinkertainen ohje pelin käyttöliittymän tekemiseen Window Managerin kanssa (avulla).  
+Window Manager on se komponentti joka vastaa että voidaan siirtyä ikkunasta ja levelistä toiseen ja haluttaessa takaisin.
