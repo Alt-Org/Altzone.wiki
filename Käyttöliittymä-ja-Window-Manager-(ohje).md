@@ -10,3 +10,7 @@ Jokaiselle levelille tarvitaan oma määrittely `SceneDef` jonka kautta voidaan 
 
 Windows kansiossa on tyypillisesti "ikkunat". Ikkuna on normaalisti prefab ja Window Manageri osaa näyttää sen (tarvittaessa instantioimalla) ja aktivoimalla sen. Testausta varten ikkuna prefab voidaan liittää suoraan leveliin.  
 Jokaiselle ikkunalle tarvitaan oman `WindowDef` määrittely jotta Window Manageri osaa avata ja sulkea ikkunan.
+
+### DefaultWindow
+
+Jokaisessa levelissä on hyvä olla `DefaultWindow` komponentti jotta levelin ensimmäinen ikkunan saadaan avattua automaattisesti kun leveli käynnistetään.
