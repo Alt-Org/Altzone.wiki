@@ -30,3 +30,13 @@ NaviButton vaatii UNITY `Button` komponentin toimiakseen.
 ### MenuUi
 
 `MenuUi` kansion alla on suurin osa pelin käyttöliittymää joka ei liity itse pelaamiseen.
+
+### Lobby
+
+Lobby on hyvä esimerkki miten kolmen ikkunan "systeemi" ja navigointi on rakennettu.  
+Lobby koostuu kolmesta ikkunasta:
+* Lobby
+* Valinnainen pelihahmon valinta
+* Pelin aloittaminen tai siihen liittyminen
+
+Nämä ikkunat löytyvät Assets\Lobby\Prefabs\Windows hakemistosta.
