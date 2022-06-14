@@ -47,6 +47,8 @@ Nämä ikkunat löytyvät Assets\Lobby\Prefabs\Windows hakemistosta.
 | InChooseModel | window-2-InChooseModel |
 | InRoom | window-3-InRoom |
 
+Ikkunoissa on käytetty sekä NaviButton että BackButton komponentteja navigointiin. Samoin Escape näppäin ja puhelimen Back button toimivat kuten voi olettaa.
+
 Lobby koostuu yhdestä levelistä joka löytyy Assets\Lobby\Scenes hakemistosta.
 
 | Level nimi | Level handle |
