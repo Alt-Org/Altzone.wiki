@@ -40,3 +40,15 @@ Lobby koostuu kolmesta ikkunasta:
 * Pelin aloittaminen tai siihen liittyminen
 
 Nämä ikkunat löytyvät Assets\Lobby\Prefabs\Windows hakemistosta.
+
+| Prefab nimi | Window handle |
+|:---- |:------- |
+| InLobby | window-1-InLobby |
+| InChooseModel | window-2-InChooseModel |
+| InRoom | window-3-InRoom |
+
+Lobby koostuu yhdestä levelistä joka löytyy Assets\Lobby\Scenes hakemistosta.
+
+| Level nimi | Level handle |
+|:---- |:------- |
+| 70-Example-Lobby | scene-Lobby |
