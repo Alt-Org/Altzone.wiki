@@ -26,3 +26,7 @@ NaviButton vaatii UNITY `Button` komponentin toimiakseen.
 
 `BackButton` komponentin avulla siirrytään takaisin edelliseen ikkunaan (tarvitsematta tietää mikjä se on).  
 NaviButton vaatii UNITY `Button` komponentin toimiakseen.
+
+### MenuUi
+
+`MenuUi` kansion alla on suurin osa pelin käyttöliittymää joka ei liity itse pelaamiseen.
