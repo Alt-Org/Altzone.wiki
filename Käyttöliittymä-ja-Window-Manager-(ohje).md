@@ -1,16 +1,28 @@
-Tässä yksinkertainen ohje pelin käyttöliittymän tekemiseen Window Managerin kanssa (avulla).  
+Tässä yksinkertainen ohje pelin käyttöliittymän rakennuspalikoista Window Managerin kanssa.  
 Window Manager on se komponentti joka vastaa että voidaan siirtyä ikkunasta ja levelistä toiseen ja haluttaessa takaisin.
+
+Jotta ikkunoiden ja leveleiden konfigurointi olisi mahdollisimman joustavaa niin Window Manageri käyttää epäsuoria viittauksia sekä ikkunoihin ja leveleihin. Tämä mahdollistaa ikkunan tai levelin vaihtamisen ilman että nappuloita jotka vievät "sinne" ei tarvitse muuttaa jos ikkuna tai leveli vaihdetaan toiseksi (koska vain viittaus korjataan). Ohjelmoijat saattavat käyttää termiä "_handle_" kun puhutaan epäsuorasta viittauksesta.
 
 ### Scenes
 
 Scenes kansiossa on tyypillisesti pelin levelit (scene).
-Jokaiselle levelille tarvitaan oma määrittely `SceneDef` jonka kautta voidaan ladata haluttu leveli tarvittaessa.
+Jokaiselle levelille tarvitaan oma määrittely `SceneDef` (handle) jonka kautta voidaan ladata haluttu leveli tarvittaessa.
 
 ### Windows
 
 Windows kansiossa on tyypillisesti "ikkunat". Ikkuna on normaalisti prefab ja Window Manageri osaa näyttää sen (tarvittaessa instantioimalla) ja aktivoimalla sen. Testausta varten ikkuna prefab voidaan liittää suoraan leveliin.  
-Jokaiselle ikkunalle tarvitaan oman `WindowDef` määrittely jotta Window Manageri osaa avata ja sulkea ikkunan.
+Jokaiselle ikkunalle tarvitaan oman `WindowDef` (handle) määrittely jotta Window Manageri osaa avata ja sulkea ikkunan.
 
 ### DefaultWindow
 
 Jokaisessa levelissä on hyvä olla `DefaultWindow` komponentti jotta levelin ensimmäinen ikkunan saadaan avattua automaattisesti kun leveli käynnistetään.
+
+### NaviButton
+
+`NaviButton` komponentin avulla voidaan määrittää minkä ikkunan nappula avaan kun sitä painetaan.  
+NaviButton vaatii UNITY `Button` komponentin toimiakseen.
+
+### BackButton
+
+`BackButton` komponentin avulla siirrytään takaisin edelliseen ikkunaan (tarvitsematta tietää mikjä se on).  
+NaviButton vaatii UNITY `Button` komponentin toimiakseen.
