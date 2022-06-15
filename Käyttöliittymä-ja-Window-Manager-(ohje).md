@@ -13,6 +13,15 @@ Jokaiselle levelille tarvitaan oma määrittely `SceneDef` (handle) jonka kautta
 Windows kansiossa on tyypillisesti "ikkunat". Ikkuna on normaalisti prefab ja Window Manageri osaa näyttää sen (tarvittaessa instantioimalla) ja aktivoimalla sen. Testausta varten ikkuna prefab voidaan liittää suoraan leveliin.  
 Jokaiselle ikkunalle tarvitaan oman `WindowDef` (handle) määrittely jotta Window Manageri osaa avata ja sulkea ikkunan.
 
+#### Leivänmurut
+
+Window Manageri pitää kirjaa avatuista ikkunoista "leivänmurut ketjussa".  
+Tämä mahdollistaa siirtymisen takaisin "edelliseen" ikkunaan.
+
+#### Is Pop Out Window
+
+Jos ikkuna johon siirrytään ei kuulu normaaliin ikkunoiden "leivänmurut ketjuun" niin se merkitään `Is Pop Out Window` ikkunaksi.
+
 ### DefaultWindow
 
 Jokaisessa levelissä on hyvä olla `DefaultWindow` komponentti jotta levelin ensimmäinen ikkunan saadaan avattua automaattisesti kun leveli käynnistetään.
