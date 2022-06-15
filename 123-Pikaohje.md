@@ -50,6 +50,8 @@ Koitetaan pääsääntöisesti suosia [coding without comments](https://www.goog
 
 ### Ohjeita ja linkkejä graafikoille ja muille
 
+[HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreadsheets/d/1GBlkKJia89lFvEspTzrq_IJ3XXfCTRDQmB4NrZs-Npo/edit#gid=0).
+
 [Moodboard](https://app.milanote.com/1Nkfk41LMLl61V/alt-zone?p=iARIXgb4l3l).
 
 [Kuvaruutusuunnitelma](https://docs.google.com/presentation/d/19do1K6SviYVTXB6ZBtLc_scAx4OiWbWdViIK3nbK3W4/edit?usp=sharing).
