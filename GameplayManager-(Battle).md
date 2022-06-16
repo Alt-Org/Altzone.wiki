@@ -8,6 +8,8 @@ Viestien semantiikkaa ei ole määritelty kunnolla koska näillä ei ole vielä 
 
 ### TeamCreated
 
+### TeamUpdated
+
 ### TeamBroken
 
 ### TeamsAreReadyForGameplay
