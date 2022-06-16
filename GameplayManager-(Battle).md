@@ -22,4 +22,5 @@ Obviously when one team member leaves. We have again a *not a team* team.
 
 ### TeamsAreReadyForGameplay
 
-This should be fired when we have two fully functioning teams but in practice this depends how things are configured for gameplay.
+This should be fired when we have two fully functioning teams but in practice this depends how things are configured for gameplay.  
+*Currently this is fired only in Photon Online mode because of the way it is implemented (using P2P). If we need this for testing in Offline mode we have to figure out something else to fire it*.
