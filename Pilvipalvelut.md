@@ -1,5 +1,12 @@
 Pilvipalveluihin meillä on ainakin nämä kaksi varteenotettavaa ehdokasta.
 
-### LootLocker
+### [LootLocker](https://lootlocker.com/)
 
-### BrainCloud
+[Ominaisuudet](https://lootlocker.com/features).
+
+[Install the SDK](https://docs.lootlocker.com/getting-started/unity-tutorials/getting-started-with-unity/install-the-sdk) ohje.  
+`https://github.com/LootLocker/unity-sdk.git`
+
+### [BrainCloud](https://getbraincloud.com/)
+
+[Ominaisuudet](https://getbraincloud.com/features/).
