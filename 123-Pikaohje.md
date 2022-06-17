@@ -19,6 +19,13 @@ Yksi tapa toimia projektissa on myös kolmivaiheinen:
 2. tehdään mitä on suunniteltu ja
 3. tarkistetaan että tehty työ vastaa suunnitelmaa.
 
+### Yleisiä periaatteita tämän pelin sisällöntuotantoon
+
+"Mobile first" periaate tarkoittaa meillä kirjaimellisesti juuri sitä mitä se tarkoittaa. Tämähän on mobiilipeli!
+
+Sisältö on pääsääntöisesti visuaalista materiaalia vähän äänillä höystettynä. Koodia tarvitaan sen verran että nämä saadaan toimimmaan halutusti.  
+Mutta ilman tuota audio-visuaalista sisältöä on turha koodata eli mennään siinä järjestyksessä että peli-, kenttä-, graafiset- ja ääni-suunnittelijat tekevät työnsä niin pitkälle ilman koodia kuin katsovat sen käytännölliseksi (UNITY Editorissa) ja tässä kohtaa kutsutaan koodarit mukaan ja pohditaan yhdessä ratkaisuja ko. asian tekemiseen parhain päin. *Koodarit ovat palvelemassa sisällöntuotantoa parhaiden kykyjensä mukaan* :-)
+
 ### Ohjeita ja linkkejä koodareille
 
 Varsinaista UNITY ohjetta ei kai ole, Examples Wikin [Development environment](https://github.com/Alt-Org/Altzone-Examples/wiki/Environment-and-workflow) sivulla koitetaan pitää tietoa käytettävästä UNITY versiosta.
