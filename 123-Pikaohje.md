@@ -23,8 +23,10 @@ Yksi tapa toimia projektissa on myös kolmivaiheinen:
 
 "Mobile first" periaate tarkoittaa meillä kirjaimellisesti juuri sitä mitä se tarkoittaa. Tämähän on mobiilipeli!
 
+*Pelin tekemiseen tarvitaan monenlaisia [osaajia](https://www.screenskills.com/job-profiles/browse/games/). Graafikot tekevät grafiikkaa ja koodarit koodia mutta kuka tekee sen pelin? Ja millä nimekkeellä tätä tekijää kutsutaan?*
+
 Sisältö on pääsääntöisesti visuaalista materiaalia vähän äänillä höystettynä. Koodia tarvitaan sen verran että nämä saadaan toimimmaan halutusti.  
-Mutta ilman tuota audio-visuaalista sisältöä on turha koodata eli mennään siinä järjestyksessä että peli-, kenttä-, graafiset- ja ääni-suunnittelijat tekevät työnsä niin pitkälle ilman koodia kuin katsovat sen käytännölliseksi (UNITY Editorissa) ja tässä kohtaa kutsutaan koodarit mukaan ja pohditaan yhdessä ratkaisuja ko. asian tekemiseen parhain päin. *Koodarit ovat palvelemassa sisällöntuotantoa parhaiden kykyjensä mukaan* :-)
+Mutta ilman tuota audio-visuaalista sisältöä on turha koodata eli mennään siinä järjestyksessä että peli-, kenttä-, graafiset- ja ääni-suunnittelijat tekevät työnsä niin pitkälle ilman koodia kuin katsovat sen käytännölliseksi (UNITY Editoriin asti) ja tässä kohtaa kutsutaan koodarit mukaan ja pohditaan yhdessä ratkaisuja ko. asian tekemiseen parhain päin. *Koodarit ovat palvelemassa sisällöntuotantoa parhaiden kykyjensä mukaan* :-)
 
 ### Ohjeita ja linkkejä koodareille
 
