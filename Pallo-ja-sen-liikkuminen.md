@@ -2,7 +2,7 @@ Pallo ja pallon liikkumisen synkronointi verkon yli ovat tämän pelin haastavin
 
 ### Asetukset
 
-Pallon asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
+Pallon yleiset asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
 
 | Muuttuja | Selitys |
 |:----------- |:------- |
@@ -20,6 +20,8 @@ Huom! Verkkopelissä pallon liike synkronoidaan `Vector2.MoveTowards` API kutsul
 
 
 ### Pallon liikkeellelähtö
+
+Pelaajan yleiset asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
 
 | Muuttuja | Selitys |
 |:----------- |:------- |
