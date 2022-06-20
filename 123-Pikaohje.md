@@ -23,7 +23,12 @@ Yksi tapa toimia projektissa on myös kolmivaiheinen:
 
 "Mobile first" periaate tarkoittaa meillä kirjaimellisesti juuri sitä mitä se tarkoittaa. Tämähän on mobiilipeli!
 
-*Pelin tekemiseen tarvitaan monenlaisia [osaajia](https://www.screenskills.com/job-profiles/browse/games/). Graafikot tekevät grafiikkaa ja koodarit koodia mutta kuka tekee sen pelin? Ja millä nimekkeellä tätä tekijää kutsutaan?*
+*Pelin tekemiseen tarvitaan monenlaisia [osaajia](https://www.screenskills.com/job-profiles/browse/games/). Graafikot tekevät grafiikkaa ja koodarit koodia mutta kuka tekee sen pelin? Ja millä nimekkeellä tätä tekijää kutsutaan?*  
+Wiki vastaus: [Level Designer](https://en.wikipedia.org/wiki/Video_game_development#Level_designer).  
+Tämä [video](https://www.youtube.com/watch?v=j48LtUkZRjU&t=164s) käyttää myös nimikkeitä "artist", "level designer" ja "programmer" jokta selvästi kertovat kolme tärkeintä roolia pelin tekemisessä.
+> A level designer is a person who creates [levels](https://en.wikipedia.org/wiki/Level_(computer_and_video_games)), challenges or missions for video games using a specific set of [programs](https://en.wikipedia.org/wiki/Computer_program).  
+> Level designers work with both incomplete and complete versions of the game. Game programmers usually produce level editors and design tools for the designers to use. This eliminates the need for designers to access or modify game code.  
+> Level designers often work with placeholders and prototypes aiming for consistency and clear layout before required artwork is completed.
 
 Sisältö on pääsääntöisesti visuaalista materiaalia vähän äänillä höystettynä. Koodia tarvitaan sen verran että nämä saadaan toimimmaan halutusti.  
 Mutta ilman tuota audio-visuaalista sisältöä on turha koodata eli mennään siinä järjestyksessä että peli-, kenttä-, graafiset- ja ääni-suunnittelijat tekevät työnsä niin pitkälle ilman koodia kuin katsovat sen käytännölliseksi (UNITY Editoriin asti) ja tässä kohtaa kutsutaan koodarit mukaan ja pohditaan yhdessä ratkaisuja ko. asian tekemiseen parhain päin. *Koodarit ovat palvelemassa sisällöntuotantoa parhaiden kykyjensä mukaan* :-)
