@@ -29,7 +29,7 @@ Pelaajan yleiset asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
 
 Linkovoimaa käytetään pallon nopeuden laskemiseen.
 
-linkovoima = `joukkueen yhteenlaskettu Attack` * `joukkueen jäsenten välinen etäisyys` * `playerAttackMultiplier`
+linkovoima = `joukkueen yhteenlaskettu Attack` * `playerAttackMultiplier` * `joukkueen jäsenten välinen etäisyys`
 
 Kun pallo lähtee liikkeelle peliin **ensimmäistä** kertaa niin pallon nopeus saadaan kaavalla:
 
