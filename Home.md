@@ -4,13 +4,13 @@
 _Taulukko_ [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreadsheets/d/1GBlkKJia89lFvEspTzrq_IJ3XXfCTRDQmB4NrZs-Npo/edit#gid=0)
 | Nimi | Defenssi | Speed | Resistance | Attack | Defence |
 |:----------- |:--- |:---:|:---:|:---:|:---:|
-| Koulukiusaaja | **Des** ensitisation | 2 | 9 | 7 | 3 |
-| Vitsiniekka | **Def** lection | 9 | 3 | 3 | 4 |
-| Pappi | **Int** rojection | 5 | 5 | 4 | 4 |
-| Taiteilija | **Pro** jection | 4 | 2 | 9 | 5 |
-| Hodariläski | **Ret** roflection | 3 | 7 | 2 | 9 |
-| Älykkö | **Ego** tism | 6 | 2 | 6 | 5 |
-| Tytöt | **Con** fluence | 5 | 6 | 2 | 6 |
+| Koulukiusaaja | **Des** ensitisation | 4 | 9 | 9 | 3 |
+| Vitsiniekka | **Def** lection | 11 | 3 | 5 | 4 |
+| Pappi | **Int** rojection | 7 | 5 | 6 | 4 |
+| Taiteilija | **Pro** jection | 6 | 2 | 11 | 5 |
+| Hodariläski | **Ret** roflection | 5 | 7 | 4 | 9 |
+| Älykkö | **Ego** tism | 8 | 2 | 8 | 5 |
+| Tytöt | **Con** fluence | 7 | 6 | 4 | 6 |
 
 **Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden ja kenttäsuunnittelijoiden näkökulmasta**.
 
