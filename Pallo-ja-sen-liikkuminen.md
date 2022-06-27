@@ -2,7 +2,7 @@ Pallo ja pallon liikkumisen synkronointi verkon yli ovat tämän pelin haastavin
 
 ### Asetukset
 
-Pallon yleiset asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
+Pallon yleiset asetukset ovat keskitetysti tallessa `GameVariables` `Ball` luokassa.
 
 | Muuttuja | Selitys |
 |:----------- |:------- |
@@ -21,7 +21,13 @@ Huom! Verkkopelissä pallon liike synkronoidaan `Vector2.MoveTowards` API kutsul
 
 ### Pallon liikkeellelähtö
 
-Pelaajan yleiset asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
+Battle pelin yleiset asetukset ovat keskitetysti tallessa `GameVariables` `Battle` luokassa.
+
+| Muuttuja | Selitys |
+|:----------- |:------- |
+| ballSlingshotPower | Pallon linkovoima |
+
+Pelaajan yleiset asetukset ovat keskitetysti tallessa `GameVariables` `Player` luokassa.
 
 | Muuttuja | Selitys |
 |:----------- |:------- |
@@ -29,7 +35,7 @@ Pelaajan yleiset asetukset ovat keskitetysti tallessa `GameVariables` luokassa.
 
 Linkovoimaa käytetään pallon nopeuden laskemiseen.
 
-linkovoima = `joukkueen yhteenlaskettu Attack` * `playerAttackMultiplier` * `joukkueen jäsenten välinen etäisyys`
+linkovoima = `ballSlingshotPower` * `joukkueen yhteenlaskettu Attack` * `playerAttackMultiplier` * `joukkueen jäsenten välinen etäisyys`
 
 Kun pallo lähtee liikkeelle peliin **ensimmäistä** kertaa niin pallon nopeus saadaan kaavalla:
 
