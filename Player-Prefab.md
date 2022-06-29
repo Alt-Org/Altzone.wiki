@@ -20,16 +20,15 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Haamu (super ghosted) | S | Kyllä | -- | -- | Pelaajan alkutila silloin kun pallo laitetaan peliin (1) |
 | Haamu (ghosted)       | g | Kyllä | -- | -- | Pelaajan tila jos pallo osuu kilpeen |
 | Normaali (normal)     | n | Kyllä | on | (2) | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
-| Jäätynyt (frozen)     | F | --- | on | (2) | Pelaaja on jäätynyt aina kun pallo saapuu pelaajan pelialueelle |
-| Ryöstö (raid ghosted) | R | --- | -- | --- | Pelaaja on aloittanut ryöstön. |
-| Ryöstö (raid return)  | o | (3) | -- | (2) | Pelaaja on lopettanut ryöstön. |
-| Poistunut (4)         | - | --- | -- | --- | Tahallinen tai tahaton pelaajan poistuminen, verkkovirhe tms. |
+| Jäätynyt (frozen)     | F | -- | on | (2) | Pelaaja on jäätynyt aina kun pallo saapuu pelaajan pelialueelle |
+| Ryöstö (raid ghosted) | R | -- | -- | --- | Pelaaja on aloittanut ryöstön. |
+| Ryöstö (raid return)  | o | -- | -- | (2) | Pelaaja on lopettanut ryöstön. |
+| Poistunut (3)         | - | -- | -- | --- | Tahallinen tai tahaton pelaajan poistuminen, verkkovirhe tms. |
 
 L = Tilan lyhenne  
 (1) Super Ghosted tila estää Frozen tilaan menemisen. Tämä siksi että pallo (haluaa) pakottaa pelaajat aina Frozen tilaan kun pallo tulee pelaajan joukkueen pelialueelle.  
 (2) Kilpicollider tila riipppuu pelaajan etäisyydestä tiimin toiseen pelaajaan. Jos tiimissä on yksi pelaaja niin Kilpicollider voidaan "pakottaa" päälle testausta varten [[RuntimeGameConfig]] asetuksista.  
-(3) Pelaajan liikkuminen riippuu pallon paikasta ryöstön loppuessa.  
-(4) Tämä ei ole varsinaisesti tila koska siitä ei pääse pois (toistaiseksi).
+(3) Tämä ei ole varsinaisesti tila koska siitä ei pääse pois (toistaiseksi).
 
 Erikoistilat voivat olla "päällekkäisiä" normaalitilojen kanssa.
 
