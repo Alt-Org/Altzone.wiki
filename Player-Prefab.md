@@ -22,7 +22,7 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Normaali (normal)     | n | Kyllä | on | (2) | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
 | Jäätynyt (frozen)     | F | -- | on | (2) | Pelaaja on jäätynyt aina kun pallo saapuu pelaajan pelialueelle |
 | Ryöstö (raid ghosted) | R | -- | -- | --- | Pelaaja on aloittanut ryöstön. |
-| Ryöstö (raid return)  | o | -- | -- | (2) | Pelaaja on lopettanut ryöstön. |
+| Ryöstö (raid return)  | o | -- | -- | --- | Pelaaja on lopettanut ryöstön. |
 | Poistunut (3)         | - | -- | -- | --- | Tahallinen tai tahaton pelaajan poistuminen, verkkovirhe tms. |
 
 L = Tilan lyhenne  
