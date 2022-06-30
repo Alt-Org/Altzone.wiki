@@ -13,13 +13,13 @@ Koodin on suositeltavaa laittaa linkki sille WIKI sivulle, johon asiat liittyvä
 
 _Taulukko:_ [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreadsheets/d/1GBlkKJia89lFvEspTzrq_IJ3XXfCTRDQmB4NrZs-Npo/edit#gid=0)
 | Nimi | Defenssi | Speed | Resistance | Attack | Defence |
-|:----------- |:--- |:---:|:---:|:---:|:---:|
-| Koulukiusaaja | **Des** ensitisation | 4 | 9 | 9 | 3 |
-| Vitsiniekka | **Def** lection | 11 | 3 | 5 | 4 |
-| Pappi | **Int** rojection | 7 | 5 | 6 | 4 |
-| Taiteilija | **Pro** jection | 6 | 2 | 11 | 5 |
-| Hodariläski | **Ret** roflection | 5 | 7 | 4 | 9 |
-| Älykkö | **Ego** tism | 8 | 2 | 8 | 5 |
-| Tytöt | **Con** fluence | 7 | 6 | 4 | 6 |
+|:---- |:-------- |:-----:|:----------:|:------:|:-------:|
+| Koulukiusaaja | Desensitisation | 5 | 9 | 10 | 3 |
+| Vitsiniekka | Deflection | 12 | 3 | 6 | 4 |
+| Pappi | Introjection | 8 | 5 | 7 | 4 |
+| Taiteilija | Projection | 7 | 2 | 12 | 5 |
+| Hodariläski | Retroflection | 6 | 7 | 5 | 9 |
+| Älykkö | Egotism | 9 | 2 | 9 | 5 |
+| Tytöt | Confluence | 8 | 6 | 5 | 6 |
 
 [Altzone-Examples wiki](https://github.com/Alt-Org/Altzone-Examples/wiki) pitää sisällään enemmän yleistä tietoa tästä projektista ja sen prosesseista yms.
