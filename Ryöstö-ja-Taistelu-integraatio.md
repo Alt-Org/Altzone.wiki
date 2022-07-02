@@ -16,3 +16,10 @@ Ryöstön tilaa pidetään yllä `Battle` toimesta ja se välittää viestein ta
 | IPlayerInfo| Pelaajan tiedot
 | IRaidEvent | Rajapinta `Raid` komentamiseen 
 | IBattleEvent| Paluukanava `Battle` tiedottamiseen
+
+### Silta (bridge)
+
+Koska pelin nykyisessä arkkitehtuurissa jokainen päähakemisto on oma assemby (DLL) ja näiden väliset riippuvuudet on rajoitettu minimiin niin tarvitaan silta `Battle` ja `Raid` välille koska (a) tässä korostetaan riippuvuuksien hallinnan merkitystä ja (b) se on hauska tehdä näin.  
+Tämänhän voisi tehdä vähän yksinkertaisemmin siten että `Battle` _näkee_ `Raid`in _sisälle_.
+
+**RaidBridge** on se luokka joka toteuttaa tämän sillan ja se sijaitsee `Altzone` assemblyssä jonka kaikki muut assemblyt _näkevät_ aina.
