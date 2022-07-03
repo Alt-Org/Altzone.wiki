@@ -1,6 +1,8 @@
 **Hakuja ja kommentteja Trellon ylläpitäjille**
 
-[Tällä](https://trello.com/search?q=-is%3Aarchived%20-has%3Amembers%20-edited%3A30%20-list%3AHyv%C3%A4ksytty%20-list%3A%22Project%20Resources%22%20board%3A61c0660a200fc018482b0282) haulla voit etsiä kaikki ne kortit joita ei ole päivitetty 30 päivään.
+### Unohtuneita kortteja jotka eivät liiku
+
+[Tällä](https://trello.com/search?q=-is%3Aarchived%20-has%3Amembers%20-edited%3A30%20-list%3AHyv%C3%A4ksytty%20-list%3A%22Project%20Resources%22%20board%3A61c0660a200fc018482b0282) haulla voit etsiä kaikki ne kortit joita ei ole päivitetty 30 päivään. Nämä ovat jumissa syystä tai toisesta tai täysin unohtuneet ja oletettavasti tarpeettomia.
 
 -is:archived -has:members -edited:30 -list:Hyväksytty -list:"Project Resources" board:61c0660a200fc018482b0282
 
@@ -15,3 +17,18 @@ Minusta tämän kortin voi arkistoida koska sille ei ole tapahtunut mitään ja 
 @helenapavloffpelkonen tapahtuuko tälle kortille mitään vai voiko sen poistaa?
 
 @helenapavloffpelkonen tai @sakarilukkaroinen voiko tämän kortin poistaa kun se on ilmeiseti jo tehty?
+
+### Hyväksymistä odottavia kortteja
+
+[Tällä](https://trello.com/search?q=-edited%3A14%20list%3AHyv%C3%A4ksytty%20board%3A61c0660a200fc018482b0282) haulla voit etsiä hyväksymistä odottavia kortteja joita ei ole muokattu kahteen viikkoon.  Näistä voi huomattaa projektipäällikölle!
+
+-edited:14 list:Hyväksytty board:61c0660a200fc018482b0282
+
+### Prosessi (siten kuin ymmärrän Trellon)
+
+Trellossa on kolmenlaisia kortteja sekä arkisto:
+
+* Backlog - ne kortit jotka odottavat että ne valitaan tehtäviksi (meillä esim. kaikki **To Do** listojen kortit)
+* Työn alla - ne kortit jotka ovat aktiivisesti työn alla ja joilla on vähintään yksi vastuuhenkilö joka huolehtii että tehtävä suoritetaan loppuun
+* Tehty - ne kortit jotka on tehty ja odottavat lopullista hyväksymistä eli arkistointia
+* Acrhived - kortit arkistoidaan kun tehtävä on hyväksytty
