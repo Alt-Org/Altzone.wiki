@@ -29,9 +29,9 @@ Minusta tämän kortin voi arkistoida koska sille ei ole tapahtunut mitään ja 
 Trellossa on kolmenlaisia kortteja sekä arkisto:
 
 * Backlog - ne kortit jotka odottavat että ne valitaan tehtäviksi (meillä esim. kaikki **To Do** listojen kortit)
-* Työn alla - ne kortit jotka ovat aktiivisesti työn alla ja joilla on vähintään yksi vastuuhenkilö joka huolehtii että tehtävä suoritetaan loppuun
+* Työn alla - ne kortit jotka ovat aktiivisesti työn alla, testattavina jne. ja joilla on vähintään yksi vastuuhenkilö joka huolehtii että kortin tehtävä suoritetaan loppuun tai seuraavaan vaiheeseen ja uudelle vastuuhenkilölle
 * Tehty - ne kortit jotka on tehty ja odottavat lopullista hyväksymistä eli arkistointia
-* Acrhived - kortit arkistoidaan kun tehtävä on hyväksytty
+* Archived - kortit arkistoidaan kun tehtävä on hyväksytty
 
 Jos *työn alla* oleviin kortteihin ei kosketa esim. viikkoon (*meillä kuukauteen*) voidaan ajatella että työ ei edisty tai kortti on unohtunut päivittää.  
 Projketipäällikön vastuulla on huolehtia että nämä kortit "löydetään" ja käsitelään asianmukaisesti, esim. kerran viikossa projektipalaverissa.
