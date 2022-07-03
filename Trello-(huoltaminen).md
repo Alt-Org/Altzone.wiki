@@ -37,4 +37,4 @@ Trellossa on kolmenlaisia kortteja sekä arkisto:
 * Archived - kortit arkistoidaan kun tehtävä on hyväksytty
 
 Jos *työn alla* oleviin kortteihin ei kosketa esim. viikkoon (*meillä kuukauteen*) voidaan ajatella että työ ei edisty tai kortti on unohtunut päivittää.  
-Projketipäällikön vastuulla on huolehtia että nämä kortit "löydetään" ja käsitelään asianmukaisesti, esim. kerran viikossa projektipalaverissa.
+Projektipäällikön vastuulla on huolehtia että nämä kortit "löydetään" ja käsitellään asianmukaisesti, esim. kerran viikossa projektipalaverissa.
