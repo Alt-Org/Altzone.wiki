@@ -20,9 +20,9 @@ Minusta tämän kortin voi arkistoida koska sille ei ole tapahtunut mitään ja 
 
 ### Hyväksymistä odottavia kortteja
 
-[Tällä](https://trello.com/search?q=-edited%3A14%20list%3AHyv%C3%A4ksytty%20board%3A61c0660a200fc018482b0282) haulla voit etsiä hyväksymistä odottavia kortteja joita ei ole muokattu kahteen viikkoon.  Näistä voi huomattaa projektipäällikölle!
+[Tällä](https://trello.com/search?q=-is%3Aarchived%20-edited%3A14%20list%3AHyv%C3%A4ksytty%20board%3A61c0660a200fc018482b0282) haulla voit etsiä hyväksymistä odottavia kortteja joita ei ole muokattu kahteen viikkoon.  Näistä voi huomattaa projektipäällikölle!
 
--edited:14 list:Hyväksytty board:61c0660a200fc018482b0282
+-is:archived -edited:14 list:Hyväksytty board:61c0660a200fc018482b0282
 
 @helenapavloffpelkonen tai @sakarilukkaroinen eikö tätä korttia voisi jo hyväksyä?  
 @helenapavloffpelkonen tai @sakarilukkaroinen eikö tätä korttia voisi jo arkistoida?
