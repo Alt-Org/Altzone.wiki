@@ -24,6 +24,8 @@ Minusta tämän kortin voi arkistoida koska sille ei ole tapahtunut mitään ja 
 
 -edited:14 list:Hyväksytty board:61c0660a200fc018482b0282
 
+@helenapavloffpelkonen tai @sakarilukkaroinen eikö tätä korttia voisi jo hyväksyä?
+
 ### Prosessi (siten kuin ymmärrän Trellon)
 
 Trellossa on kolmenlaisia kortteja sekä arkisto:
