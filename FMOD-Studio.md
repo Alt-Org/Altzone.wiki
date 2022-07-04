@@ -18,3 +18,8 @@ Siis pelin on toimittava kun FMOD for Unity plugin on poistettu.
 Yleensä tämä hoidetaan koodissa siten että käytetään sopivaa `#define` määrittelyä ottamaan mukaan valinnainen (kolmannen osapuolen) toiminnallisuus. Esimerkiksi `USE_FMOD`, jos se ei ole jo tämän kirjaston käytössä.
 
 Leveissä tämä tarkoittaa että kaikki musiikin soittamiseen liittyvä on ladattava epäsuorasti jos käytetään UNITY GameObject tai Prefab komponentteja.
+
+### FMOD ja versionhallinta
+
+FMOD saattaa muuttaa "itsekseen" joitakin sen omia asetuksia lennossa tai esim. buildatessa.  
+Nämä muutokset pitää submittaa versionhallintaan silloin kun se on tarpeellista - muuten ne kannattaa peruuttaa.
