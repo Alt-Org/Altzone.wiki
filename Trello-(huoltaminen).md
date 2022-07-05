@@ -12,7 +12,7 @@ Minusta tämän kortin voi arkistoida koska sille ei ole tapahtunut mitään ja 
 
 @helenapavloffpelkonen voiko tämän kortin poistaa kun sille ei tapahdu mitään?
 
-@helenapavloffpelkonen voiko tämän kortin poistaa kun se on ilmeiseti jo tehty?
+@helenapavloffpelkonen voiko tämän kortin poistaa kun se on ilmeisesti jo tehty?
 
 @helenapavloffpelkonen tapahtuuko tälle kortille mitään vai voiko sen poistaa?
 
