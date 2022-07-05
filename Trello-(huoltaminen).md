@@ -16,7 +16,7 @@ Minusta tämän kortin voi arkistoida koska sille ei ole tapahtunut mitään ja 
 
 @helenapavloffpelkonen tapahtuuko tälle kortille mitään vai voiko sen poistaa?
 
-@helenapavloffpelkonen tai @sakarilukkaroinen voiko tämän kortin poistaa kun se on ilmeiseti jo tehty?
+@helenapavloffpelkonen tai @sakarilukkaroinen voiko tämän kortin poistaa kun se on ilmeisesti jo tehty?
 
 ### Hyväksymistä odottavia kortteja
 
