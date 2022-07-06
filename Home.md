@@ -14,12 +14,12 @@ Koodin on suositeltavaa laittaa linkki sille WIKI sivulle, johon asiat liittyvä
 _Taulukko:_ [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spreadsheets/d/1GBlkKJia89lFvEspTzrq_IJ3XXfCTRDQmB4NrZs-Npo/edit#gid=0)
 | Nimi | Defenssi | Speed | Resistance | Attack | Defence |
 |:---- |:-------- |:-----:|:----------:|:------:|:-------:|
-| Koulukiusaaja | Desensitisation | 5 | 9 | 10 | 3 |
-| Vitsiniekka | Deflection | 12 | 3 | 6 | 4 |
-| Pappi | Introjection | 8 | 5 | 7 | 4 |
-| Taiteilija | Projection | 7 | 2 | 12 | 5 |
-| Hodariläski | Retroflection | 6 | 7 | 5 | 9 |
-| Älykkö | Egotism | 9 | 2 | 9 | 5 |
-| Tytöt | Confluence | 8 | 6 | 5 | 6 |
+| Koulukiusaaja | Desensitisation | 3 | 9 | 7 | 3 |
+| Vitsiniekka | Deflection | 9 | 3 | 3 | 4 |
+| Pappi | Introjection | 5 | 5 | 4 | 4 |
+| Taiteilija | Projection | 4 | 2 | 9 | 5 |
+| Hodariläski | Retroflection | 3 | 7 | 2 | 9 |
+| Älykkö | Egotism | 6 | 2 | 6 | 5 |
+| Tytöt | Confluence | 5 | 6 | 2 | 6 |
 
 [Altzone-Examples wiki](https://github.com/Alt-Org/Altzone-Examples/wiki) pitää sisällään enemmän yleistä tietoa tästä projektista ja sen prosesseista yms.
