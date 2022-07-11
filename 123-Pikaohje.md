@@ -41,7 +41,7 @@ Varsinaista UNITY ohjetta ei kai ole, Examples Wikin [Development environment](h
 
 Examples Wikin [C# Code Style](https://github.com/Alt-Org/Altzone-Examples/wiki/C%23-Code-Style) on jotain C# tyylin liittyviä ohjeita.
 
-Varsinaista versionhallinta (Git, GitHub) ohjetta ei kai ole. *Jotain [pientä](https://github.com/Alt-Org/Altzone-Examples/wiki/Git-Policy) kuitenkin*
+Varsinaista versionhallinta (Git, GitHub) ohjetta ei kai ole. *Jotain [pientä](https://github.com/Alt-Org/Altzone-Examples/wiki/Git-Policy) kuitenkin.* Kaikki lähdekoodi laitetaan versionhallintaan [UTF-8 enkoodattuna](https://en.wikipedia.org/wiki/UTF-8)!
 
 Arkkitehtuurikuvausta ei ole. [Examples Photon implementation](https://docs.google.com/document/d/1vF_BVJgU3YkrG6frxbeAaztZfXH5WyrSojQY-kmqSDg/edit#heading=h.5z85afb667rz) löytyy, mutta voi olla jo vähän vanhentunut.  
 [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns) on yksi hyvä vaatimus ja tavoite arkkitehtuurille. [Tästä](https://www.google.com/search?q=separation+of+concerns+architecture+principle&sxsrf=ALiCzsYmbG7YOhYjNWZxTXjUJkhWrQO2Fg%3A1656516236919&ei=jG68YofaN4GurgS7hoywBw&oq=architecture+of+separation+of+converns&gs_lcp=Cgdnd3Mtd2l6EAMYADIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwAzIHCAAQRxCwA0oECEEYAEoECEYYAFAAWABg5SloAXABeACAAQCIAQCSAQCYAQDIAQjAAQE&sclient=gws-wiz) voi googlata lisää.
