@@ -21,5 +21,8 @@ _Taulukko:_ [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spre
 | Hodariläski | Retroflection | 3 | 7 | 2 | 9 |
 | Älykkö | Egotism | 6 | 2 | 6 | 5 |
 | Tytöt | Confluence | 5 | 6 | 2 | 6 |
+| Min | &nbsp; | 3 | 2 | 2 | 3 |
+| Max | &nbsp; | 9 | 9 | 9 | 9 |
+| Delta | &nbsp; | 6 | 7 | 7 | 6 |
 
 [Altzone-Examples wiki](https://github.com/Alt-Org/Altzone-Examples/wiki) pitää sisällään enemmän yleistä tietoa tästä projektista ja sen prosesseista yms.
