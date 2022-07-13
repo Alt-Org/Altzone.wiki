@@ -63,3 +63,7 @@ Tämä on myös vastuussa siitä että paikallinen pelaajan pelihahmo instantioi
 **(3)** Paikallinen prefab (`IPlayerActor`) vastaa paikallisen pelaajan pelihahmon toiminnasta.
 
 Huomaa että *paikallinen pelaaja* voi tarkoittaa fyysistä ihmistä joka pelaa tätä peliä että pelissä olevaa "ohjelmallista paikallista pelaajaa" joka on vastuussa oman paikallisen pelihahmon liikuttamisesta jne. *Analogia lienee kuitenkin vahva.*
+
+## Testaus
+
+Paikallista testausta varten on oma luokka `PlayerDriverStatic` ja tähän liittyvät vastaavat prefabit jotta pelihahmo voi testata "ilman verkkoa".
