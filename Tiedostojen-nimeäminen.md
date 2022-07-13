@@ -3,7 +3,7 @@ Tiedostojen nimeäminen on yksi softaprojektien vaikeimmimmistä asioista!
 
 ### Upper Camel Case
 
-[Upper Camel Case](https://wiki.c2.com/?CamelCase) on mielestäni selkein tapa hoitaa [kirjainkoko](https://en.wikipedia.org/wiki/Letter_(alphabet)#Upper_case_and_lower_case) tiedostojen nimissä.
+Upper [Camel Case](https://wiki.c2.com/?CamelCase) eli [Pascal Case](https://wiki.c2.com/?PascalCase) on mielestäni selkein tapa hoitaa [kirjainkoko](https://en.wikipedia.org/wiki/Letter_(alphabet)#Upper_case_and_lower_case) tiedostojen nimissä.
 
 ### Tiedostojärjestelmät
 
