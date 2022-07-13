@@ -49,3 +49,17 @@ Pelaaja voi poistua pelistä tarkoituksella tai esim. verkkovirheen takia. Peli 
 ## Pelin aloitus ja pallon uudelleen aloitus
 
 Pelin aloitusta ja pallon uudelleen aloitusta on voitava testata yhdellä, kahdella ja useammalla pelaajalla paikallisesti ja verkossa.
+
+## Verkon yli instantiointi
+
+Verkon yli instantiointi tapahtuu kolmen prefabin "ketjussa" koska vaatimuksena on se että pelaajan "avatar" jää kentälle vaikka pelaaja poistuu pelistä.
+
+**(1)** Itse levelissä on oltava yksi prefab joka käynnistää instantioinnin. Tämän hoitaa `PlayerDriverPhoton` luokka.  
+Koska instantiointi tapahtuu `PhotonNetwork.Instantiate` API kutsulla niin tähän tarvitaan sen prefabin nimi joka instantioidaan jokaiselle pelaajalle verkon yli. Tämä prefab sijaitsee `Resources` kansiossa jotta Photon voi instantioida sen jokaiselle pelaajalle erikseen.
+
+**(2)** Photon prefab (`IPlayerDriver`) vastaa kaikesta verkkoliikenteestä ja sen ohjaamisesta käsittelyyn paikallisesti ja tarvittaessa verkon yli.  
+Tämä on myös vastuussa siitä että paikallinen pelaajan pelihahmo instantioidaan. Tämän hoitaa `PlayerActor` tai `PlayerActor2` luokka.  
+
+**(3)** Paikallinen prefab (`IPlayerActor`) vastaa paikallisen pelaajan pelihahmon toiminnasta.
+
+Huomaa että *paikallinen pelaaja* voi tarkoittaa fyysistä ihmistä joka pelaa tätä peliä että pelissä olevaa "ohjelmallista paikallista pelaajaa" joka on vastuussa oman paikallisen pelihahmon liikuttamisesta jne. *Analogia lienee kuitenkin vahva.*
