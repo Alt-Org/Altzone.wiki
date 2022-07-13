@@ -22,4 +22,20 @@ Helpoin tapa (KISS) vaihtaa nimi turvallisesti ja yksikäsitteisesti on tehdä s
 4. Commit.
 5. Push.
 
-Hanakalin tilanne on kun haluaa muuttaa luokan nimen joka on samalla ko. tiedoston nimi.
+Hankalin tilanne on kun haluaa muuttaa luokan nimen kirjainkokoa joka on samalla ko. tiedoston nimi.  
+Tätä ei (uskoakseni) voi suoraan tehdä ohjelmointiympäristön refaktorointityökaluilla koska kirjainkoko ja sen säilyminen ei ole tämän toiminnon ongelma.
+
+### Git case sensitivity
+
+*Alla jotain otteita [tästä](https://docs.microsoft.com/en-us/azure/devops/repos/git/case-sensitivity?view=azure-devops) artikkelista.*
+
+The Windows and macOS file systems are case-insensitive (but case-preserving) by default. Most Linux filesystems are case-sensitive. Git was built originally to be the Linux kernel's version control system, so unsurprisingly, it's case-sensitive.
+
+**File and folder names**
+On Linux, checking out a Git repo which contains both "File.txt" and "file.txt" is no problem. Those are distinct filenames. On Windows and macOS, checking out both files will result in the second one `overwriting` the first one. If two folders differ only by case, their contents will end up `mixed together` on case-insensitive filesystems.
+
+**Fixing case conflicts**
+One way to fix a repository with this problem is to check it out in a case-sensitive environment. Rename files and folders so they no longer conflict, then push those changes to the repository. Another approach is to use the command `git mv -f <conflicting name> <non-conflicting name>` for each conflict, being careful to use exact capitalization on both file names.
+
+**Avoiding case conflicts**
+It's good to avoid creating this situation in the first place.
