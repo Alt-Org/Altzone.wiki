@@ -11,6 +11,9 @@ Pallon yleiset asetukset ovat keskitetysti tallessa `GameVariables` `Ball` luoka
 | ballMaxMoveSpeed | Pallon maksinopeus |
 | ballLerpSmoothingFactor | Kerroin liikkeen pehmennykseen kun pallon sijaintia synkronoidaan verkon yli |
 | ballTeleportDistance | Jos pallon etäisyys edelliseen päivitykseen on tätä arvoa suurempi, pallo hyppää suoraan sinne minne pitää |
+| ballIdleAccelerationStartDelay | Palloon nopeuden kiihdytyksen viive ensimmäisen pää-/tiiliosuman jälkeen |
+| ballIdleAccelerationInterval | Palloon nopeuden kiihdytyksen toiston viive |
+| ballIdleAccelerationMultiplier | Palloon nopeuden kiihdytyksen kerroin (suhteellinen) |
 
 #### Pallon nopeuden kaava
 
