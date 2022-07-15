@@ -11,6 +11,7 @@ Pallon yleiset asetukset ovat keskitetysti tallessa `GameVariables` `(Ball)` luo
 | ballMaxMoveSpeed | Pallon maksinopeus |
 | ballLerpSmoothingFactor | Kerroin liikkeen pehmennykseen kun pallon sijaintia synkronoidaan verkon yli |
 | ballTeleportDistance | Jos pallon etäisyys edelliseen päivitykseen on tätä arvoa suurempi, pallo hyppää suoraan sinne minne pitää |
+| ballSlingshotPower | Pallon linkovoima |
 | ballIdleAccelerationStartDelay | Palloon nopeuden kiihdytyksen viive ensimmäisen pää-/tiiliosuman jälkeen (sekuntia) |
 | ballIdleAccelerationInterval | Palloon nopeuden kiihdytyksen toiston viive (sekuntia) |
 | ballIdleAccelerationMultiplier | Palloon nopeuden kiihdytyksen (suhteellinen) kerroin |
@@ -23,12 +24,6 @@ Huom! Verkkopelissä pallon liike synkronoidaan `Vector2.MoveTowards` API kutsul
 
 
 ### Pallon liikkeellelähtö
-
-Battle pelin yleiset asetukset ovat keskitetysti tallessa `GameVariables` `(Battle)` luokassa.
-
-| Muuttuja | Selitys |
-|:----------- |:------- |
-| ballSlingshotPower | Pallon linkovoima |
 
 Pelaajan yleiset asetukset ovat keskitetysti tallessa `GameVariables` `(Player)` luokassa.
 
