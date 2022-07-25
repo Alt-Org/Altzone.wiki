@@ -92,7 +92,10 @@ Graafikoiden palaverit kahdesti viikossa, ma ja to klo 12 discordissa
 
 ### Trello
 
-Käytämme [Trelloa](https://trello.com/b/sGplEDog/alt-project-management) projektin johtamisen ja työnteon tukena. *Varsinaista prosessia eikä ohjetta Trellon käyttämiseen ei ole laadittu mutta [tässä on yksi mahdollisuus](https://docs.google.com/document/d/1I5QThvtUemuIkocLRr855CxUQ0MZJXE7rlphOrT4Sf4/edit#heading=h.vn25ynvq55cd) ja ainakin sen lukeminen voi auttaa paremmin ymmärtämään miten asiat voidaan hoitaa*
+Käytämme [Trelloa](https://trello.com/b/sGplEDog/alt-project-management) projektin johtamisen ja työnteon tukena. *Varsinaista prosessia eikä ohjetta Trellon käyttämiseen ei ole laadittu mutta [tässä on yksi mahdollisuus](https://docs.google.com/document/d/1I5QThvtUemuIkocLRr855CxUQ0MZJXE7rlphOrT4Sf4/edit#heading=h.vn25ynvq55cd) ja ainakin sen lukeminen voi auttaa paremmin ymmärtämään miten asiat voidaan hoitaa*.
+
+Helena:  
+> "minä olen sen kannalla että kukin määrittelee itse oman aikataulunsa jolla tekee, kunhan sen määrittelee"
 
 Linkkeja Trellon hakuihin: [How To Search In Trello To Find Just About Anything](https://blog.trello.com/the-secrets-of-superior-trello-searches#:~:text=To%20access%20this%20functionality%2C%20click,%2C%20due%20dates%2C%20and%20keywords.) ja [Searching for cards (All boards)](https://support.atlassian.com/trello/docs/searching-for-cards-all-boards/).
 
