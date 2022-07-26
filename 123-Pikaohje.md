@@ -14,10 +14,11 @@ PROJEKTI on sarja ainutlaatuisia, monimutkaisia ja toisiinsa kytkeytyviä toimin
 2. määrätyllä budjetilla (resursseilla) ja 
 3. määrättyjen spesifikaatioiden mukaan.
  
-Yksi tapa toimia projektissa on myös kolmivaiheinen:
+Yksi tapa toimia projektissa on kolmi- tai nelivaiheinen:
 1. suunnitellaan mitä tehdään,
 2. tehdään mitä on suunniteltu ja
 3. tarkistetaan että tehty työ vastaa suunnitelmaa.
+4. jos tarvetta, tarkennetaan suunnitelmaa iteratiivisesti ja palataan vaiheeseen 1.
 
 ### Yleisiä periaatteita tämän pelin sisällöntuotantoon
 
