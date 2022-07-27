@@ -20,6 +20,14 @@ Yksi tapa toimia projektissa on kolmi- tai nelivaiheinen:
 3. tarkistetaan että tehty työ vastaa suunnitelmaa.
 4. jos tarvetta, tarkennetaan suunnitelmaa iteratiivisesti ja palataan vaiheeseen 1.
 
+#### Testaamisesta
+
+Vaiheessa `0` pelintekijät ja sisäiset testaajat testaavaat peliä mahdollisimman kattavasti aina kun saadaan uusi ominaisuus valmiiksi.  
+Vaiheessa `1` peliä testataan kokonaisuutena jossa arvioidaan täytääkö se pelilliset ja tekniset vaatimukset siten että se olisi julkaisukelpoinen seuraavaan vaiheeseen.  
+Vaiheessa `2` peliä testataan joukolla ulkopuolisia testaajilla joiden avulla pyritään arvioimaan paremmin pelin menestysmahdollisuuksia tai puutteita.  
+Vaiheessa `3` voidaan julkaista pelin ensimmäinen suljettu/avoin alpha/beta testi riippuen pelin valmiudesta kokonaisuutena.  
+_Tämäkin on iteratiivinen prosessi_.
+
 ### Yleisiä periaatteita tämän pelin sisällöntuotantoon
 
 "Mobile first" periaate tarkoittaa meillä kirjaimellisesti juuri sitä mitä se tarkoittaa. Tämähän on mobiilipeli!
