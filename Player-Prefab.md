@@ -66,4 +66,6 @@ Huomaa että *paikallinen pelaaja* voi tarkoittaa fyysistä ihmistä joka pelaa 
 
 ## Testaus
 
-Paikallista testausta varten on oma luokka `PlayerDriverStatic` ja tähän liittyvät vastaavat prefabit jotta pelihahmo voi testata "ilman verkkoa".
+Testausta varten on levelit `te-test-player-offline` ja `te-test-player-online`.
+
+Paikallista testausta varten on oma luokka `PlayerDriverStatic` ja tähän liittyvät vastaavat prefabit jotta pelihahmoa voi testata "ilman verkkoa".
