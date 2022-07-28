@@ -34,9 +34,18 @@ Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc
 
 | Avain | Tyyppi | Selitys |
 |:----- |:------ |:------- |
+| "wt" | int | Voiton syy (tyyppi)
 | "tw" | int | Voittaneen joukkueen tunnus
 | "t1" | int | "Sinisen" tiimin tulos
 | "t2" | int | "Punaisen" tiimin tulos
+
+Voiton syy (tyyppi)
+| Avain | Selitys |
+|:----- |:------- |
+| 0 | Tuntematon
+| 1 | Pistevoitto
+| 2 | Luovutusvoitto
+| 3 | Tasapeli
 
 ### Battle
 
