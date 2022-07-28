@@ -7,9 +7,11 @@ Kun kaikki on valmista niin peli käynnistetään.
 Kun peli päättyy niin pelaajat siirtyvät katsomaan lopputuloksen.
 
 Leveleiden lataus on kätevintä hoitaa käyttämällä:
-* `PhotonNetwork.AutomaticallySyncScene = true`
+* `PhotonNetwork.AutomaticallySyncScene = true` (1)
 * `PhotonNetwork.LoadLevel("battle")`
 * `PhotonNetwork.LoadLevel("game over")`
+
+_(1) tällä on tosin se ikävä sivuvaikutus että Master Client ei voi poistua toiseen leveliin "ottamatta mukaan" kaikkia muita pelaajia ilman kikkailua._
 
 Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc.photonengine.com/en-us/pun/current/gameplay/synchronization-and-state#custom_properties) välityksellä. Avaimien nimet ja muut tähän liittyvät vakiot löytyvät [PhotonBattle](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Battle/PhotonBattle.cs) luokasta.
 
