@@ -2,7 +2,9 @@
 
 ### Unohtuneita kortteja jotka eivät liiku
 
-[Tällä](https://trello.com/search?q=-is%3Aarchived%20-has%3Amembers%20-edited%3A30%20-list%3AHyv%C3%A4ksytty%20-list%3A%22Project%20Resources%22%20board%3A61c0660a200fc018482b0282) haulla voit etsiä kaikki ne kortit joita ei ole päivitetty 30 päivään. Nämä ovat jumissa syystä tai toisesta tai täysin unohtuneet ja oletettavasti tarpeettomia.
+[Tällä](https://trello.com/search?q=-is%3Aarchived%20-has%3Amembers%20-edited%3A30%20-list%3AHyv%C3%A4ksytty%20-list%3A%22Project%20Resources%22%20-label%3A%22Odottaa*%22%20board%3A61c0660a200fc018482b0282) haulla voit etsiä kaikki ne kortit joita ei ole päivitetty 30 päivään ja joita ei ole merkitty "odottaviksi". Nämä ovat jumissa syystä tai toisesta tai täysin unohtuneet ja oletettavasti tarpeettomia (tai merkitään odottamaan tekijää).
+
+-is:archived -has:members -edited:30 -list:Hyväksytty -list:"Project Resources" -label:"Odottaa*" board:61c0660a200fc018482b0282
 
 -is:archived -has:members -edited:30 -list:Hyväksytty -list:"Project Resources" board:61c0660a200fc018482b0282
 
