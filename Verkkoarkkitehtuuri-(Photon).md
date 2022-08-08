@@ -27,7 +27,7 @@ Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc
 
 | Avain | Tyyppi | Selitys |
 |:----- |:------ |:------- |
-| "pp" | int | Pelaajan pelipaikan tunnus
+| "pp" | int | Pelaajan pelipaikan tunnus (numero)
 | "mk" | int | Pelaajan pelihahmon tunnus
 
 #### Pelin lopputuloksen tiedot (huoneessa)
@@ -38,6 +38,16 @@ Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc
 | "tw" | int | Voittaneen joukkueen tunnus
 | "t1" | int | "Sinisen" tiimin tulos
 | "t2" | int | "Punaisen" tiimin tulos
+
+Pelaajan pelipaikan tunnus (numero) ja sen merkitys
+| Avain | Selitys | Lisäselitys |
+|:----- |:------- |:----------- |
+| 1 | Pelajaa 1 | Tiimi 1
+| 2 | Pelajaa 2 | Tiimi 1
+| 3 | Pelajaa 3 | Tiimi 2
+| 4 | Pelajaa 4 | Tiimi 2
+| 0 | Vieras | Odottaa pelipaikkaa
+| 10 | Tarkkailija | Seuraa peliä
 
 Voiton syy (tyyppi)
 | Avain | Selitys |
