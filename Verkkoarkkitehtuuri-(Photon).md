@@ -35,7 +35,7 @@ Huoneen ja pelaajien tiedot välitetään [Photon Custom Properties](https://doc
 | Avain | Tyyppi | Selitys |
 |:----- |:------ |:------- |
 | "wt" | int | Voiton syy (tyyppi)
-| "tw" | int | Voittaneen joukkueen tunnus
+| "tw" | int | Voittaneen joukkueen tunnus (numero)
 | "t1" | int | "Sinisen" tiimin tulos
 | "t2" | int | "Punaisen" tiimin tulos
 
@@ -48,6 +48,14 @@ Pelaajan pelipaikan tunnus (numero) ja sen merkitys
 | 4 | Pelajaa 4 | Tiimi 2
 | 0 | Vieras | Odottaa pelipaikkaa
 | 10 | Tarkkailija | Seuraa peliä
+
+
+Joukkueen tunnus (numero)
+| Avain | Selitys |
+|:----- |:------- |
+| 0 | Tuntematon
+| 1 | "Sininen" joukkue
+| 2 | "Punainen" joukkue
 
 Voiton syy (tyyppi)
 | Avain | Selitys |
