@@ -1,6 +1,6 @@
 UNITY Singleton pattern on kätevä tapa löytää tarvittava palvelu tms.
 
-Koska haluamme olla valmiita myös kun "UNITY Domain Reloading is disabled" niin käytämme alla olevan esimerkin mukaista tapaa.
+Koska haluamme olla valmiita myös kun "UNITY Domain Reloading is disabled" ([lisätietoja](https://github.com/Alt-Org/Altzone-Examples/wiki/UNITY-'Enter-Play-Mode'-settings)) niin käytämme alla olevan esimerkin mukaista tapaa.
 
     public static class AudioManager
     {
