@@ -1,0 +1,1 @@
+UNITY Singleton pattern on kätevä tapa löytää tarvittava palvelu tms.
