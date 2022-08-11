@@ -6,7 +6,7 @@ UNITY Tag vertailu tehdään **aina** käyttämällä [CompareTag](https://docs.
 if (otherGameObject.CompareTag(_Tags.BlueTeam_)) ...
 
 [UnityConstants.cs](https://github.com/Alt-Org/Altzone/blob/main/Assets/Scripts/UnityConstants.cs)  
-`UnityConstants` nimiavaruudessa `Tags` niminen luokka johon generoidaan tagien nimet jotta ei tarvitse käyttää [tagin nimeä hipsuissa](https://www.tutorialspoint.com/csharp/csharp_constants.htm#:~:text=String%20literals%20or%20constants%20are,separating%20the%20parts%20using%20whitespaces.).
+`UnityConstants` nimiavaruudessa on `Tags` niminen luokka johon generoidaan tagien nimet jotta ei tarvitse käyttää [tagin nimeä hipsuissa](https://www.tutorialspoint.com/csharp/csharp_constants.htm#:~:text=String%20literals%20or%20constants%20are,separating%20the%20parts%20using%20whitespaces.) (string literal).
 
 UNITY valikosta `Window -> ALT-Zone -> Util -> Generate UnityConstants.cs` voi generoida tämän tiedoston jos muuttaa UNITY tagejä.
 
