@@ -1,5 +1,11 @@
 **Hakuja ja kommentteja Trellon ylläpitäjille**
 
+### Overdue
+
+[Tällä](https://trello.com/search?q=-is%3Aarchived%20due%3Aoverdue%20board%3A61c0660a200fc018482b0282) haulla voit etsiä kaikki kortit joiden määräaika on ylittynyt.
+
+-is:archived due:overdue board:61c0660a200fc018482b0282
+
 ### Unohtuneita kortteja jotka eivät liiku
 
 [Tällä](https://trello.com/search?q=-is%3Aarchived%20-has%3Amembers%20-edited%3A30%20-list%3AHyv%C3%A4ksytty%20-list%3A%22Project%20Resources%22%20-label%3A%22Odottaa*%22%20-due%3Amonth%20board%3A61c0660a200fc018482b0282) haulla voit etsiä kaikki ne kortit:  
