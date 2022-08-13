@@ -1,5 +1,7 @@
 Credits (Tietoja Pelistä ikkunan) prefab ohje.
 
+### Toteutus
+
 `CreditsTextScroller.cs` toteutaa tämän toiminnallisuuden.
 
 Toimanta perustuu [Rect.Overlaps](https://docs.unity3d.com/ScriptReference/Rect.html) metodiin siten että verrataan scrollLimiter ja scrollableCreditText neliöiden päällekkäisyyttä. Niin kaun kun neliöt ovat päällekkäin teksti saa scrollata alaspäin ja muuten scrollaus aloitetaan restartPosition määräämästä kohdasta (jolloin em. neliöt pitää olla päällekkäin että scrollaus voi alkaa uudestaan).  
