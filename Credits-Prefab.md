@@ -1,4 +1,4 @@
-Credits (Tietoja Pelistä) prefab ohje.
+Credits (Tietoja Pelistä ikkunan) prefab ohje.
 
 `CreditsTextScroller.cs` toteutaa tämän toiminnallisuuden.  
 **Huomaa** että scrollableCreditText alla pitää sisällään tämän pelin varsinaisen _Tietoja Pelistä_ tekstin.
