@@ -34,3 +34,7 @@ Tämä komponentti saattaa olla haastava saada toimimaan siten että teksti rivi
 Tämä komponentti tarvitsee `Content Size Fitter` komponentin toimiakseen jotta tekstikomponentti säätää automaattisesti oman korkeutensa annetun tekstin mukaan. Jos tämän poistaa niin korkeussäädön voi tehdä myös käsin.
 
 Tämän komponentin "alle" voi laittaa muita komponentteja "oman maun mukaan" ja säätää ne käsin oikeilleen paikoille aina tekstimuutosten jälkeen.
+
+### Idea toteutukselle
+
+Idea toteutukselle löytyy [Scrolling UI Text](http://www.badunity.com/scrolling-text-ui/) sivulta.
