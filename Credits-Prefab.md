@@ -14,3 +14,18 @@ Tähän löytyy valmis `DefaultInputActions` jossa on sopiva `UI/CLick` input ac
 ### UI Settings
 
 Varsinainen käyttöliittymä on tehty käyttäen UNITY `Scroll View` toiminnallisuutta.
+
+| Nimi | Tyyppi | Selitys
+|:---- |:-------- |:--------
+| scrollRect | ScrollRect | Varsinainen `Scroll View` komponentti
+| scrollLimiter | RectTransform | Scrollaus tapahtuu tämän neliön sisällä ja alkaa alusta jos scrollattava sisältö poistuu tältä alueelta
+| contentRoot| RectTransform | scrollattavan sisällön _juuri_ jonka alle varfsinainen sisältö laitetaan
+| scrollableCreditText | RectTransform | scrollattavan tekstin _juuri_
+| restartPosition| RectTransform | paikka josta scrollaus alkaa os scrollattava sisältö poistuu alueelta
+
+#### scrollableCreditText
+
+Tämä komponentti saattaa olla haastava saada toimimaan siten että teksti wrappaa, sopivasti muuttelemalla erilaisia säätöjä se kyllä onnistuu.  
+Tämä komponentti tarvitsee `Content Size Fitter` komponentin toimiakseen jotta tekstikomponentti säätää automaattisesti oman korkeutensa annetun tekstin mukaan.
+
+Tämän komponentin "alle" voi laittaa muita komponentteja "oman maun mukaan" ja säätää ne käsin oikeille paikoille aina tekstimuutosten jälkeen.
