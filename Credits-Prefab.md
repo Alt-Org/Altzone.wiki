@@ -2,7 +2,8 @@ Credits (Tietoja Pelistä ikkunan) prefab ohje.
 
 `CreditsTextScroller.cs` toteutaa tämän toiminnallisuuden.
 
-Toimanta perustuu [Rect.Overlaps](https://docs.unity3d.com/ScriptReference/Rect.html) metodiin siten että verrataan scrollLimiter ja scrollableCreditText neliöiden päällekkäisyyttä. Niin kaun kun neliöt ovat päällekkäin teksti saa scrollata alaspäin ja muuten scrollaus aloitetaan restartPosition määräämästä kohdasta (jolloin em. neliöt pitää olla päällekkäin että scrollaus voi alkaa uudestaan).
+Toimanta perustuu [Rect.Overlaps](https://docs.unity3d.com/ScriptReference/Rect.html) metodiin siten että verrataan scrollLimiter ja scrollableCreditText neliöiden päällekkäisyyttä. Niin kaun kun neliöt ovat päällekkäin teksti saa scrollata alaspäin ja muuten scrollaus aloitetaan restartPosition määräämästä kohdasta (jolloin em. neliöt pitää olla päällekkäin että scrollaus voi alkaa uudestaan).  
+_Tehtävän voisi todennäköisesti hoitaa tehokkaammin vertaamalla y-koordinaatteja sopivista objekteista sopivassa koordinaatossa (viewport, ui tai world)._
 
 **Huomaa** että scrollableCreditText alla pitää sisällään tämän pelin varsinaisen _Tietoja Pelistä_ tekstin.
 
@@ -32,4 +33,4 @@ Varsinainen käyttöliittymä on tehty käyttäen UNITY `Scroll View` toiminnall
 Tämä komponentti saattaa olla haastava saada toimimaan siten että teksti rivittyy oikein, sopivasti muuttelemalla erilaisia säätöjä se kyllä onnistuu (koskematta itse tekstin rivitykseen).  
 Tämä komponentti tarvitsee `Content Size Fitter` komponentin toimiakseen jotta tekstikomponentti säätää automaattisesti oman korkeutensa annetun tekstin mukaan. Jos tämän poistaa niin korkeussäädön voi tehdä myös käsin.
 
-Tämän komponentin "alle" voi laittaa muita komponentteja "oman maun mukaan" ja säätää ne käsin oikeille paikoille aina tekstimuutosten jälkeen.
+Tämän komponentin "alle" voi laittaa muita komponentteja "oman maun mukaan" ja säätää ne käsin oikeilleen paikoille aina tekstimuutosten jälkeen.
