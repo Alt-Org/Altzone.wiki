@@ -1,6 +1,9 @@
 Credits (Tietoja Pelistä ikkunan) prefab ohje.
 
-`CreditsTextScroller.cs` toteutaa tämän toiminnallisuuden.  
+`CreditsTextScroller.cs` toteutaa tämän toiminnallisuuden.
+
+Toimanta perustuu [Rect.Overlaps](https://docs.unity3d.com/ScriptReference/Rect.html) metodiin siten että verrataan scrollLimiter ja scrollableCreditText neliöiden päällekkäisyyttä. Niin kaun kun neliöt ovat päällekkäin teksti saa scrollata alaspäin ja muuten scrollaus aloitetaan restartPosition määräämästä kohdasta (jolloin em. neliöt pitää olla päällekkäin että scrollaus voi alkaa uudestaan).
+
 **Huomaa** että scrollableCreditText alla pitää sisällään tämän pelin varsinaisen _Tietoja Pelistä_ tekstin.
 
 ### Scrolling Settings
@@ -22,7 +25,7 @@ Varsinainen käyttöliittymä on tehty käyttäen UNITY `Scroll View` toiminnall
 | scrollLimiter | RectTransform | Scrollaus tapahtuu tämän neliön sisällä ja alkaa alusta jos scrollattava sisältö poistuu tältä alueelta
 | contentRoot| RectTransform | scrollattavan sisällön _juuri_ jonka alle varsinainen sisältö laitetaan siinä olevaan tesktikenttään
 | scrollableCreditText | RectTransform | scrollattavan tekstin _juuri_
-| restartPosition| RectTransform | paikka josta scrollaus alkaa os scrollattava sisältö poistuu alueelta
+| restartPosition | RectTransform | paikka josta scrollaus alkaa os scrollattava sisältö poistuu alueelta
 
 #### scrollableCreditText
 
