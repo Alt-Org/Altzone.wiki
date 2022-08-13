@@ -26,7 +26,7 @@ Varsinainen käyttöliittymä on tehty käyttäen UNITY `Scroll View` toiminnall
 
 #### scrollableCreditText
 
-Tämä komponentti saattaa olla haastava saada toimimaan siten että teksti rivittyy oikein, sopivasti muuttelemalla erilaisia säätöjä se kyllä onnistuu.  
+Tämä komponentti saattaa olla haastava saada toimimaan siten että teksti rivittyy oikein, sopivasti muuttelemalla erilaisia säätöjä se kyllä onnistuu (koskematta itse tekstin rivitykseen).  
 Tämä komponentti tarvitsee `Content Size Fitter` komponentin toimiakseen jotta tekstikomponentti säätää automaattisesti oman korkeutensa annetun tekstin mukaan. Jos tämän poistaa niin korkeussäädön voi tehdä myös käsin.
 
 Tämän komponentin "alle" voi laittaa muita komponentteja "oman maun mukaan" ja säätää ne käsin oikeille paikoille aina tekstimuutosten jälkeen.
