@@ -7,7 +7,7 @@ Koodi, prefab ja levelit ja niiden yhteistoiminta. Miten niitä säädetään, m
 Koodin on suositeltavaa laittaa linkki sille WIKI sivulle, johon asiat liittyvät (jollain tavalla) toisiinsa. Esimerkiksi `doc comments` osioon:
 ```
 /// <remarks>
-/// WIKI page: https://github.com/Alt-Org/Altzone/wiki/Player-Prefab
+/// WIKI: https://github.com/Alt-Org/Altzone/wiki/Player-Prefab
 /// </remarks>
 ```
 
