@@ -16,7 +16,7 @@ The prefab contains 2 UI elements that will transition on and off to show which 
 
 The **Frozen** var in the inspector is for the graphic that will be used to show something instead of a simple white color.
 
-The **Red Area** and **Blue Area** Under the __TeamAreas__ are for the images and what space they'll occupy on the screen (It should 50/50)
+The **Red Area** and **Blue Area** Under the _TeamAreas_ are for the images and what space they'll occupy on the screen (It should 50/50)
 
 **Duration** is for the amount of time it takes for the image to fade in and out
 
