@@ -16,12 +16,19 @@ The prefab contains 2 UI elements that will transition on and off to show which 
 
 The **Frozen** var in the inspector is for the graphic that will be used to show something instead of a simple white color.
 
-The "Red Area" and "Blue Area" Under the **TeamAreas** are for the images and what space they'll occupy on the screen (It should 50/50)
+The **Red Area** and **Blue Area** Under the __TeamAreas__ are for the images and what space they'll occupy on the screen (It should 50/50)
 
 **Duration** is for the amount of time it takes for the image to fade in and out
 
 
 ### Prefab SlingshotUI
+
+The SlingshotUI prefab contains 2 separate lines for both teams. The lines only show up when the ball will be instantiated on round start and disappear  after that. These lines use the same system that determines the trajectory of the ball mentioned __here__.
+
+Both teams use the same script (with different values) to project the lines of their teams. The **Team Number** MUST ALWAYS be the same number of said team (eg. Team1 = 1, Team2 = 2).
+
+In __Line Settings__ there are 2 variables.
+ 
 
 ### Prefab FmodBackgroundMusic
 
