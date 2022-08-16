@@ -27,8 +27,10 @@ The SlingshotUI prefab contains 2 separate lines for both teams. The lines only 
 
 Both teams use the same script (with different values) to project the lines of their teams. The **Team Number** MUST ALWAYS be the same number of said team (eg. Team1 = 1, Team2 = 2).
 
-In __Line Settings__ there are 2 variables.
- 
+In ___Line Settings___ there are 2 variables.
+**Line Object** is the LineRenderer object that will change according to the teams positioning.
+**Line Length Multiplier** Is a value that can be used to change the length of the projected line
+
 
 ### Prefab FmodBackgroundMusic
 
