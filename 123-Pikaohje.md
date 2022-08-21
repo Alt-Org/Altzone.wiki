@@ -110,6 +110,8 @@ Helena:
 
 Linkkeja Trellon hakuihin: [How To Search In Trello To Find Just About Anything](https://blog.trello.com/the-secrets-of-superior-trello-searches#:~:text=To%20access%20this%20functionality%2C%20click,%2C%20due%20dates%2C%20and%20keywords.) ja [Searching for cards (All boards)](https://support.atlassian.com/trello/docs/searching-for-cards-all-boards/).
 
+[Cards assigned to me](https://trello.com/me/cards). _Jos on monta Trello Workspacea niin kannattaa tehdä erillinen [haku](https://trello.com/search?q=%40me%20-is%3Aarchived%20board%3A61c0660a200fc018482b0282)._
+
 ### Linkkejä projektin resursseihin
 
 GitHub
