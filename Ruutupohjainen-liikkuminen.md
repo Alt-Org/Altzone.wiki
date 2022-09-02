@@ -1,4 +1,5 @@
-Suunnitelma "Ruutupohjainen liikkuminen" toteuttamiskeksi
+Suunnitelma "Ruutupohjainen liikkuminen" toteuttamiskeksi.  
+Koska liikkumisen ajoitukset lähetetään verkon yli niin tarvittaessa käytetään aikaa `PhotonNetwork.time` luokasta jotta kaikilla pelaajilla on sama tieto ajasta.
 
 ### IPlayerDriver
 
