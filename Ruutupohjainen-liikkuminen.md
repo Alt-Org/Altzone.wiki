@@ -1,6 +1,12 @@
 Suunnitelma "Ruutupohjainen liikkuminen" toteuttamiskeksi.  
 Koska liikkumisen ajoitukset lähetetään verkon yli niin tarvittaessa käytetään aikaa `PhotonNetwork.time` luokasta jotta kaikilla pelaajilla on sama tieto ajasta.
 
+### Pelaajan liikkuminen
+
+Pelaajan liikkuminen tapatuu kahdessa eri tilanteessa:
+- pelin aloituksessa kun pelaaja siirretään oikealle pelipaikalle
+- pelin aikana kun paikallinen pelaaja tai botti liikuttaa pelaajaa kun se on sallittua
+
 ### IPlayerDriver
 
 Uusi metodi `void MoveTo(int row, int col)` joka vastaa ruutupohjaisen liikkumiskäskyn vastaanottamisesta (IPlayerInputHandler toteutukselta).
