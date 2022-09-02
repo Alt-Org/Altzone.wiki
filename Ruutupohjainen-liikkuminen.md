@@ -1,8 +1,22 @@
 Suunnitelma "Ruutupohjainen liikkuminen" toteuttamiskeksi
 
+### IPlayerDriver
+
+Uusi metodi `void MoveTo(int row, int col)` joka vastaa ruutupohjaisen liikkumiskäskyn vastaanottamisesta (IPlayerInputHandler toteutukselta).
+
+Uusi metodi `void IPlayerDriver.MoveTo(int row, int col, double movementStartTime)` joka vastaa ruutupohjaisen liikkumiskäskyn antamisesta IPlayerActor toteutukselle.
+
+### IPlayerActor
+
+Uusi metodi `void MoveTo(Vector2 targetPosition, double movementStartTime)` joka vastaa ruutupohjaisen liikkumiskäskyn toteutuksesta annetulla ajan hetkellä.
+
+### IPlayerDriverState
+
+Uusi metodi `void MoveTo(int row, int col)` joka vastaa ruutupohjaisen liikkumisen logiikasta.
+
 ### GridManager
 
-Uusi luokka GridManager voisi vastata tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta on ruutu vapaa vai varattu.
+Uusi luokka GridManager voisi vastata tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta onko ruutu vapaa vai varattu.
 
 ### Näppäimistötuki
 
