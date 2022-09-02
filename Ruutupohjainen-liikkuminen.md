@@ -13,11 +13,11 @@ Uusi metodi `void MoveTo(Vector2 targetPosition, double movementStartTime)` joka
 
 ### IPlayerDriverState
 
-Uusi metodi `void MoveTo(int row, int col)` joka vastaa ruutupohjaisen liikkumisen logiikasta.
+Uusi metodi `void MoveTo(int row, int col)` joka vastaa ruutupohjaisen liikkumisen logiikasta käyttäen apunaan IGridManager toteutusta.
 
 ### GridManager
 
-Uusi luokka GridManager voisi vastata tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta onko ruutu vapaa vai varattu.
+Uusi rajapinta ja toteutus IGridManager voisi vastata tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta onko ruutu vapaa vai varattu.
 
 ### Näppäimistötuki
 
