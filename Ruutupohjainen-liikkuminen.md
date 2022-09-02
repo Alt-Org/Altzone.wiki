@@ -28,3 +28,11 @@ Uusi rajapinta ja toteutus IGridManager voisi vastata tarvittavista koordinaatis
 ### Näppäimistötuki
 
 Näppäimistöllä voi liikkua vain yhden ruudun kerrallaan koska näppäimillä ei voi osoittaa "kauemmaksi" ja mahdollisen viiveen takia on aina odotettava lupa siirtyä. Jos näppäintä pitää pohjassa niin liikkuminen tapahtuu aina ruutu kerrallaam jolloin liikkumisesta tullee vähän nykivää.
+
+### Testaaminen
+
+PlayerDriverTest luokkaan lisätään uudet muuttujat:
+- public bool _isGridMovement
+- public double _gridMovementDelay = 100
+
+jotta voidaan testata uusi _IPlayerDriver.MoveTo(row, col, movementStartTime)_ kutsu.
