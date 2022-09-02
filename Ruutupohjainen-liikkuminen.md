@@ -31,8 +31,8 @@ Näppäimistöllä voi liikkua vain yhden ruudun kerrallaan koska näppäimillä
 
 ### Testaaminen
 
-PlayerDriverTest luokkaan lisätään uudet muuttujat:
-- public bool _isGridMovement
-- public double _gridMovementDelay = 100
+PlayerDriverTest luokkaan "**Test Settings**" osioon lisätään uudet muuttujat:
+- public bool `_isGridMovement`
+- public double `_gridMovementDelay` = 100
 
 jotta voidaan testata uusi _IPlayerDriver.MoveTo(row, col, movementStartTime)_ kutsu.
