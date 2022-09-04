@@ -21,6 +21,9 @@ Uusi metodi `void MoveTo(Vector2 targetPosition, double movementStartTime)` joka
 
 Uusi metodi `void MoveTo(int row, int col)` joka vastaa ruutupohjaisen liikkumisen logiikasta käyttäen apunaan IGridManager toteutusta.
 
+Tällä hetkellä PlayerDriverState ei tiedä IPlayerActor rajapintaa koska se ei tarvitse sitä.  
+Lisätään ResetState metodiin uusi parametri `IPlayerActor playerActor` jotta PlayerDriverState voi antaa liikkumiskäskyn suoraan tarvittaessa.
+
 ### GridManager
 
 Uusi rajapinta ja toteutus IGridManager voisi vastata tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta onko ruutu vapaa vai varattu.
