@@ -69,3 +69,5 @@ Huomaa että *paikallinen pelaaja* voi tarkoittaa fyysistä ihmistä joka pelaa 
 Testausta varten on levelit `te-test-player-offline` ja `te-test-player-online`.
 
 Paikallista testausta varten on oma luokka `PlayerDriverStatic` ja tähän liittyvät vastaavat prefabit jotta pelihahmoa voi testata "ilman verkkoa".
+
+Huomaa että normaalisti Player Prefab instanssi otetaan `RuntimeGameConfig.Prefabs.GetPlayerPrefab` kautta mutta testausta varten tämän voi asettaa itse haluamakseen `PlayerDriver` prefabeissa (DebugSettings.playerPrefab).
