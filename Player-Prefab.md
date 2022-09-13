@@ -8,6 +8,7 @@ Tällä sivulla luetellaan enemmänkin vaatimuksia ja niiden toteutuksia UNITY E
 ## Vaatimuksia pelaajan ja kilven rakenteelle
 
 ![](https://github.com/Alt-Org/Altzone-Examples/blob/main/Doc/player_and_shield_variations.gif).
+![](https://github.com/Alt-Org/Altzone-Examples/blob/main/Doc/player_and_shield_variations_v2.gif).
 
 Pelaajalla ja kilvellä on kummallakin 5 eri muotoa jotka toimivat pareittain kuvan mukaan.  
 Jokaiselle muodolle on oma grafiikka ja collider sekä pelaajalle (1) että kilvelle (2). Kilven näkyvyys riippuu pelin tai pelaajan tilasta.
