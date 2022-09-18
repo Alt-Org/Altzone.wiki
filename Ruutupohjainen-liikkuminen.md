@@ -3,9 +3,15 @@ Koska liikkumisen ajoitukset lähetetään verkon yli niin tarvittaessa käytet�
 
 ### Pelaajan liikkuminen
 
-Pelaajan liikkuminen tapatuu kahdessa eri tilanteessa:
+Pelaajan liikkuminen tapahtuu kahdessa eri tilanteessa:
 - pelin aloituksessa kun pelaaja siirretään oikealle pelipaikalle
 - pelin aikana kun paikallinen pelaaja tai botti liikuttaa pelaajaa kun se on sallittua
+
+### Photon Master Client
+
+Photon Master Client vastaa kaikesta liikkumiseen liittyvästä päätöksenteosta ja varsinaisten liikkumiskäskyjen jakamistesta kaikille pelaajille (instansseille).  
+Paikallisen pelaajan vastuulla on pyytää lupa liikkumiseen.  
+Kun Master Client päättää että liiikuminen on sallittua, se lähettää viestin kaikille pelaajille että liikuta pelihahmoa **paikkaan x,y** kun Photon serverin **aika on z**.
 
 ### IPlayerDriver
 
