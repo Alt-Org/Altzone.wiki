@@ -9,7 +9,7 @@ Normaalisti kun Pelaaja A liikkuu niin pelaaja B näkee tämän liikkeen vasta v
 
 Toimintaperiaate yksikertaistettuna:
 1) Pelaaja A lähettää liikkumiskäskyn kaikille pelaajille (myös itselleen) jossa kerrotaan se kellon  aika jolloin liikkumisen pitää alkaa.
-2) Pelaaja B vastaanottaa liikkumiskäskyn verkkoviiven jälkeen ja alkaa odottamaan kunnes kellonaika on sovittu (tai enemmän jos verkkoviive on erityisen pitkä).
+2) Pelaaja B vastaanottaa liikkumiskäskyn verkkoviiven jälkeen ja alkaa odottamaan kunnes kellonaika on sovittu.
 3) Pelaaja B aloittaa pelaajan A pelihahmon liikkuttamisen sovitulla kelloajalla (tai heti jos kellonaika on jo mennyt).
 
 ### Pelaajan liikkuminen
