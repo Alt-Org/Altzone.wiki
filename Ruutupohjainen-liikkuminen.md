@@ -8,9 +8,11 @@ Koska liikkumisen ajoitukset lähetetään verkon yli niin tarvittaessa käytet�
 Normaalisti kun Pelaaja A liikkuu niin pelaaja B näkee tämän liikkeen vasta verkkoviiveen X ms jälkeen. Tyypillisesti X on muutama kymmenen milliseksuntia ja pahimmillaan muutama sata millisekuntia.
 
 Toimintaperiaate yksinkertaistettuna:
-1) Pelaaja A lähettää liikkumiskäskyn kaikille pelaajille (myös itselleen) jossa kerrotaan se kellon  aika jolloin liikkumisen pitää alkaa.
-2) Pelaaja B vastaanottaa liikkumiskäskyn verkkoviiven jälkeen ja alkaa odottamaan kunnes kellonaika on sovittu.
-3) Pelaaja B aloittaa pelaajan A pelihahmon liikkuttamisen sovitulla kelloajalla (tai heti jos kellonaika on jo mennyt).
+1) Pelaaja A lähettää liikkumispyynnön Master Clientina toimivalle pelaajalle.
+2) Master Client tarkistaa onko ruutu vapaana ja laskee pyynnön lähetyshetken ja muuttujana annetun viiveen perusteella millä hetkellä liikkumisen aloitus tapahtuu.
+3) Master Client lähettää liikkumiskäskyn kaikille pelaajille (myös itselleen) jossa kerrotaan se kellon aika jolloin liikkumisen pitää alkaa.
+4) Pelaaja B vastaanottaa liikkumiskäskyn verkkoviiven jälkeen ja alkaa odottamaan kunnes kellonaika on sovittu.
+5) Pelaaja B aloittaa pelaajan A pelihahmon liikkuttamisen sovitulla kelloajalla (tai heti jos kellonaika on jo mennyt).
 
 ### Pelaajan liikkuminen
 
