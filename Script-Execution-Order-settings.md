@@ -3,7 +3,9 @@ Tämä on UNITYn tarjoaman tapa yrittää tuoda determinismiä asiaan joka vaiku
 
 "The order applies to each category of event function separately, so Unity calls any [Awake](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Awake.html) functions it needs to invoke during a frame in the specified order and, later, calls any [Update](https://docs.unity3d.com/ScriptReference/MonoBehaviour.Update.html) functions of active GameObjects in the same order."
 
-Asian voi hoitaa kahdella tavalla, joko projektin asetusten kautta tai käyttämällä DefaultExecutionOrder [C# Attribuuttia](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/attributes/).
+Asian voi hoitaa kahdella tavalla, joko projektin **Script Execution Order** asetusten kautta tai käyttämällä DefaultExecutionOrder [C# Attribuuttia](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/attributes/).
+
+Asialle on myös muutama ohjelmointitekninen vaihtoehto, kuten alla.
 
 **_Vaihtoehto 1_**
 
