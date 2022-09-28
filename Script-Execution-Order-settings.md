@@ -13,6 +13,21 @@ Asian voi hoitaa kahdella tavalla, joko projektin asetusten kautta tai käyttäm
         {
             yield return new WaitUntil(() => (_ballManager ??= Context.BallManager) != null);
             ...
+Sama ehkä paremmin ymmärrettävällä (mutta vanhanaikaisella) tavalla ilmaistuna.
+
+        private IEnumerator Start()
+        {
+            for (;;)
+            {
+                _ballManager = Context.BallManager;
+                if (_ballManager != null)
+                {
+                    break;
+                }
+                yield return null;
+            }
+            ...
+
 
 **_Vaihtoehto 2_**
 
