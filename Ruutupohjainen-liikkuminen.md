@@ -1,5 +1,16 @@
-Suunnitelma "Ruutupohjainen liikkuminen" toteuttamiskeksi.  
+Suunnitelma "Ruutupohjainen liikkuminen" toteuttamiseksi.  
 Koska liikkumisen ajoitukset lähetetään verkon yli niin tarvittaessa käytetään aikaa `PhotonNetwork.time` luokasta jotta kaikilla pelaajilla on sama tieto ajasta.
+
+### Toimintaperiaate
+
+"Ruutupohjainen liikkuminen" yksi tarkoitus on häivyttää verkkoviive ("lagi") siten että se näkyy kaikilla pelaajilla mahdollisimman samalla tavalla.
+
+Normaalisti kun Pelaaja A liikkuu niin pelaaja B näkee tämän liikkeen vasta verkkoviiveen X ms jälkeen. Tyypillisesti X on muutama kymmenen milliseksuntia ja pahimmillaan muutama sata millisekuntia.
+
+Toimintaperiaate yksikertaistettuna:
+1) Pelaaja A lähettää liikkumiskäskyn kaikille pelaajille (myös itselleen) jossa kerrotaan se kellon  aika jolloin liikkumisen pitää alkaa.
+2) Pelaaja B vastaanottaa liikkumiskäskyn verkkoviiven jälkeen ja alkaa odottamaan kunnes kellonaika on sovittu (tai enemmän jos verkkoviive on erityisen pitkä).
+3) Pelaaja B aloittaa pelaajan A pelihahmon liikkuttamisen sovitulla kelloajalla.
 
 ### Pelaajan liikkuminen
 
