@@ -30,7 +30,7 @@ Kun Master Client päättää että liiikuminen on sallittua, se lähettää vie
 
 Uusi metodi `void SendMoveRequest(GridPos gridPos)` joka vastaa ruutupohjaisen liikkumiskäskyn vastaanottamisesta (IPlayerInputHandler toteutukselta) ja lähettää RPC-liikkumispyynnön Master Clientille.
 
-Uudet metodit void `SetSpaceFree(GridPos gridPos)` ja `void SetSpaceTaken(GridPos gridPos)` jotka vastaavat paikan varaamisesta ja vapautuksesta Grid Managerilta.
+Uudet metodit `void SetSpaceFree(GridPos gridPos)` ja `void SetSpaceTaken(GridPos gridPos)` jotka vastaavat paikan varaamisesta ja vapautuksesta Grid Managerilta.
 
 ### PlayerDriverPhoton
 
