@@ -36,11 +36,11 @@ Uudet metodit `void SetSpaceFree(GridPos gridPos)` ja `void SetSpaceTaken(GridPo
 
 Uusi metodi `ProcessMoveRequestRpc(int row, int col, PhotonMessageInfo info)`, joka tarkistaa Grid Managerilta onko ruutu vapaana. Mikäli ruutu on vapaa, se varataan ja lähetetään kaikille clienteille RPC-liikkumiskäsky `MoveDelayedRpc(int row, int col, double movementStartTime)`-metodille, jolle kerrotaan myös mihin aikaan liikkumisen pitäisi alkaa.
 
-Uusi metodi `MoveDelayedRpc(int row, int col, double movementStartTime)`, laskee jokaisella clientilla paikallisesti kuinka paljon viivettä liikkumisen suoritusajankohtaan on jäljellä ja kutsuu IPlayerDriverState.DelayedMove(int row, int col, float moveExecuteDelay)-metodin.
+Uusi metodi `MoveDelayedRpc(int row, int col, double movementStartTime)`, laskee jokaisella clientilla paikallisesti kuinka paljon viivettä liikkumisen suoritusajankohtaan on jäljellä ja kutsuu `IPlayerDriverState.DelayedMove(int row, int col, float moveExecuteDelay)`-metodin.
 
 ### IPlayerActor
 
-Uusi boolean IsMoving, jolta voidaan kysyä onko actor liikkeessä.
+Uusi `bool IsMoving`, jolta voidaan kysyä onko actor liikkeessä.
 
 ### IPlayerDriverState
 
