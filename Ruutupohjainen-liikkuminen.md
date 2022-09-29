@@ -40,17 +40,17 @@ Uusi metodi `MoveDelayedRpc(int row, int col, double movementStartTime)`, laskee
 
 ### IPlayerActor
 
-Uusi `bool IsMoving`, jolta voidaan kysyä onko actor liikkeessä.
+Uusi boolen `IsMoving`, jolta voidaan kysyä onko actor liikkeessä.
 
 ### IPlayerDriverState
 
-Uudet metodit `void DelayedMove(int row, int col, float moveExecuteDelay)` ja `void DelayedMove(GridPos gridPos, float moveExecuteDelay)` jotka vastaavat siitä että liikkumiselle annettu viive tapahtuu. Se tehdään käyttämällä DelayTime(GridPos gridPos, float waitTime)-coroutinea.
+Uudet metodit `void DelayedMove(int row, int col, float moveExecuteDelay)` ja `void DelayedMove(GridPos gridPos, float moveExecuteDelay)` jotka vastaavat siitä että liikkumiselle annettu viive tapahtuu. Se tehdään käyttämällä `DelayTime(GridPos gridPos, float waitTime)`-coroutinea.
 
 Uusi metodi `void SetIsWaitingForAnswer(bool isWaitingForAnswer)` jolle kerrotaan odotetaanko vastausta liikkumispyynnölle.
 
 Uusi `bool CanRequestMove` jolta voidaan tarkistaa saako pelaaja tehdä liikkumispyynnön. Liikkumispyyntö voidaan tehdä, mikäli pelaaja ei ole liikkeessä eikä odota vastausta aiemmin tehtyyn liikkumispyyntöön.
 
-PlayerDriverState tallentaa ruudun, johon pelaaja on viimeksi liikkunut muuttujaan `GridPos _savedGridPosition`, ja kutsuu IPlayerDriver.SetSpaceFree(GridPos gridPos) vapauttaakseen ruudun kun uuteen ruutuun liikkuminen alkaa.
+PlayerDriverState tallentaa ruudun, johon pelaaja on viimeksi liikkunut muuttujaan `GridPos _savedGridPosition`, ja kutsuu `IPlayerDriver.SetSpaceFree(GridPos gridPos)` vapauttaakseen ruudun kun uuteen ruutuun liikkuminen alkaa.
 
 Lisätään ResetState metodiin uusi parametri `IPlayerActor playerActor` jotta PlayerDriverState voi antaa liikkumiskäskyn IPlayerActorille. ResetState vastaa myös myös pelaajan liikuttamisesta ruutuihinsa pelin alkaessa.
 
