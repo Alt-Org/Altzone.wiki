@@ -59,7 +59,8 @@ Verkon yli instantiointi tapahtuu kolmen prefabin "ketjussa" koska vaatimuksena 
 Koska instantiointi tapahtuu `PhotonNetwork.Instantiate` API kutsulla niin tähän tarvitaan sen prefabin nimi joka instantioidaan jokaiselle pelaajalle verkon yli. Tämä prefab sijaitsee `Resources` kansiossa jotta Photon voi instantioida sen jokaiselle pelaajalle erikseen.
 
 **(2)** Photon prefab (`IPlayerDriver`) vastaa kaikesta verkkoliikenteestä ja sen ohjaamisesta käsittelyyn paikallisesti ja tarvittaessa verkon yli.  
-Tämä on myös vastuussa siitä että paikallinen pelaajan pelihahmo instantioidaan. Tämän hoitaa `PlayerActor` tai `PlayerActor2` luokka.  
+Tämä on myös vastuussa siitä että paikallinen pelaajan pelihahmo instantioidaan. Pelihahmoa hoitaa `PlayerActor` tai `PlayerActor2` luokka.  
+Koska `IPlayerDriver` on tilaton komentorajapinta _pelaamiseen_ niin sillä on tukena `IPlayerDriverState` joka on vastuussa pelihahmon tilasta ja sen muutoksista.
 
 **(3)** Paikallinen prefab (`IPlayerActor`) vastaa paikallisen pelaajan pelihahmon toiminnasta.
 
