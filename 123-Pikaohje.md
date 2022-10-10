@@ -85,6 +85,8 @@ Koitetaan pääsääntöisesti suosia [coding without comments](https://www.goog
 
 [Kuvaruutusuunnitelma](https://docs.google.com/presentation/d/19do1K6SviYVTXB6ZBtLc_scAx4OiWbWdViIK3nbK3W4/edit?usp=sharing).
 
+[ART Bibble](https://docs.google.com/presentation/d/1TC-Fi72R6XOchGXx--6ttHFvUbLEGfzT32yPXpDdwtc/edit?usp=sharing).
+
 
 #### Ohjeita grafiikan tekemisestä yleensä
 
