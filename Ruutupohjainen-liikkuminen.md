@@ -58,7 +58,7 @@ Lisätään ResetState metodiin uusi parametri `IPlayerActor playerActor` jotta 
 
 ### GridManager
 
-Uusi rajapinta ja toteutus IGridManager voisi vastata tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta onko ruutu vapaa vai varattu.
+Uusi rajapinta ja toteutus IGridManager vastaa tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta onko ruutu vapaa vai varattu.
 
 Metodi `Vector2 GridPositionToWorldPoint(GridPos gridPos, bool isRotated)` laskee annetun ruudun sijainnin world-koordinaatistossa. Tarvitsee laskeakseen tiedon, onko kamera käännetty.
 
