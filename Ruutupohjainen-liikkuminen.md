@@ -30,7 +30,9 @@ Kun Master Client päättää että liiikuminen on sallittua, se lähettää vie
 
 Uusi metodi `void SendMoveRequest(GridPos gridPos)` joka vastaa ruutupohjaisen liikkumiskäskyn vastaanottamisesta (IPlayerInputHandler toteutukselta) ja lähettää RPC-liikkumispyynnön Master Clientille.
 
-Uudet metodit `void SetSpaceFree(GridPos gridPos)` ja `void SetSpaceTaken(GridPos gridPos)` jotka vastaavat paikan varaamisesta ja vapautuksesta Grid Managerilta.
+### GridPos
+
+Uusi tietotyyppi `GridPos(int row, int col)` jota käytetään ruudukon koordinaattien antamiseen. Ruudukon ensimmäinen ruutu (0, 0) sijaitsee vasemmassa alakulmassa. Kun pelaajan kamera on käännetty, (0, 0) sijaitsee oikeassa yläkulmassa.
 
 ### PlayerDriverPhoton
 
@@ -40,17 +42,17 @@ Uusi metodi `MoveDelayedRpc(int row, int col, double movementStartTime)`, laskee
 
 ### IPlayerActor
 
-Uusi boolen `IsMoving`, jolta voidaan kysyä onko actor liikkeessä.
+Uusi boolean `IsBusy`, jota käytetään tarkistuksessa voiko pelaaja lähettää liikkumispyynnön.
 
 ### IPlayerDriverState
 
 Uudet metodit `void DelayedMove(int row, int col, float moveExecuteDelay)` ja `void DelayedMove(GridPos gridPos, float moveExecuteDelay)` jotka vastaavat siitä että liikkumiselle annettu viive tapahtuu. Se tehdään käyttämällä `DelayTime(GridPos gridPos, float waitTime)`-coroutinea.
 
-Uusi metodi `void SetIsWaitingForAnswer(bool isWaitingForAnswer)` jolle kerrotaan odotetaanko vastausta liikkumispyynnölle.
+Uusi metodi `void IsWaitingToMove(bool isWaitingToMove)` jolle kerrotaan odotetaanko vastausta liikkumispyynnölle.
 
 Uusi `bool CanRequestMove` jolta voidaan tarkistaa saako pelaaja tehdä liikkumispyynnön. Liikkumispyyntö voidaan tehdä, mikäli pelaaja ei ole liikkeessä eikä odota vastausta aiemmin tehtyyn liikkumispyyntöön.
 
-PlayerDriverState tallentaa ruudun, johon pelaaja on viimeksi liikkunut muuttujaan `GridPos _savedGridPosition`, ja kutsuu `IPlayerDriver.SetSpaceFree(GridPos gridPos)` vapauttaakseen ruudun kun uuteen ruutuun liikkuminen alkaa.
+PlayerDriverState tallentaa ruudun, johon pelaaja on viimeksi liikkunut muuttujaan `GridPos _savedGridPosition`, ja kutsuu `IGridManager.SetSpaceFree(GridPos gridPos)` vapauttaakseen ruudun kun uuteen ruutuun liikkuminen alkaa.
 
 Lisätään ResetState metodiin uusi parametri `IPlayerActor playerActor` jotta PlayerDriverState voi antaa liikkumiskäskyn IPlayerActorille. ResetState vastaa myös myös pelaajan liikuttamisesta ruutuihinsa pelin alkaessa.
 
@@ -58,9 +60,19 @@ Lisätään ResetState metodiin uusi parametri `IPlayerActor playerActor` jotta 
 
 Uusi rajapinta ja toteutus IGridManager voisi vastata tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta onko ruutu vapaa vai varattu.
 
+Metodi `Vector2 GridPositionToWorldPoint(GridPos gridPos, bool isRotated)` laskee annetun ruudun sijainnin world-koordinaatistossa. Tarvitsee laskeakseen tiedon, onko kamera käännetty.
+
+Metodi `GridPos WorldPointToGridPosition(Vector2 targetPosition, bool isRotated)` laskee annetun world-koordinaattipisteen sijainnin ruudukolla. Tarvitsee myös tiedon, onko kamera käännetty.
+
+Metodit `void SetSpaceFree(GridPos gridPos)` ja `void SetSpaceFree(int row, int col)` kutsutaan kun halutaan vapauttaa paikka ruudukosta.
+
+Metodit `void SetSpaceTaken(GridPos gridPos)` ja `void SetSpaceTaken(int row, int col)` kutsutaan kun halutaan varata paikka ruudukosta.
+
+Metodi `bool GridFreeState(int row, int col)` kertoo onko annettu paikka ruudukossa vapaana.
+
 ### Näppäimistötuki
 
-Näppäimistöllä voi liikkua vain yhden ruudun kerrallaan koska näppäimillä ei voi osoittaa "kauemmaksi" ja mahdollisen viiveen takia on aina odotettava lupa siirtyä. Jos näppäintä pitää pohjassa niin liikkuminen tapahtuu aina ruutu kerrallaam jolloin liikkumisesta tullee vähän nykivää.
+Näppäimistötuki on otettu pois päältä silloin, kun ruudukkopohjainen liikkuminen on käytössä.
 
 ### Testaaminen
 
