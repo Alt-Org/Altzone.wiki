@@ -80,4 +80,4 @@ PlayerDriverTest luokkaan "**Test Settings**" osioon lisätään uudet muuttujat
 - public bool `_isGridMovement`
 - public double `_gridMovementDelay` = 100
 
-jotta voidaan testata uusi _IPlayerDriver.MoveTo(row, col, movementStartTime)_ kutsu.
+jotta voidaan testata uusi `IPlayerDriverState.DelayedMove(GridPos gridPos, float moveExecuteDelay)` kutsu.
