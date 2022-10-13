@@ -27,8 +27,8 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Poistunut (3)         | - | -- | -- | --- | Tahallinen tai tahaton pelaajan poistuminen, verkkovirhe tms. |
 
 Poissa Käytöstä
-|:--------------------- | - |:-----------:|:-----------:|:-------------:|:------- |
 | Jäätynyt (frozen)     | F | -- | on | (2) | Pelaaja on jäätynyt kun pallo saapuu pelaajan pelialueelle. Voi laittaa päälle Persistent Game Settingseistä. |
+|:--------------------- | - |:-----------:|:-----------:|:-------------:|:------- |
 
 L = Tilan lyhenne  
 (1) Super Ghosted tila estää Frozen tilaan menemisen. Tämä siksi että pallo (haluaa) pakottaa pelaajat aina Frozen tilaan kun pallo tulee pelaajan joukkueen pelialueelle.  
