@@ -22,7 +22,7 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Haamu (super ghosted) | S | Kyllä | -- | -- | Pelaajan alkutila silloin kun pallo laitetaan peliin (1) |
 | Haamu (ghosted)       | g | Kyllä | -- | -- | Pelaajan tila jos pallo osuu kilpeen |
 | Normaali (normal)     | n | Kyllä | on | (2) | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
-| Jäätynyt (frozen)     | F | Ruutupohjaisessa Kyllä| on | (2) | Pelaaja on jäätynyt kun pallo saapuu pelaajan pelialueelle, kun ruutupohjainen liikkuminen ei ole käytössä. |
+| (Poissa käytöstä) Jäätynyt (frozen)     | F | -- | on | (2) | Pelaaja on jäätynyt kun pallo saapuu pelaajan pelialueelle. |
 | Ryöstö (raid ghosted) | R | -- | -- | --- | Pelaaja on aloittanut ryöstön. |
 | Ryöstö (raid return)  | o | -- | -- | --- | Pelaaja on lopettanut ryöstön. |
 | Poistunut (3)         | - | -- | -- | --- | Tahallinen tai tahaton pelaajan poistuminen, verkkovirhe tms. |
