@@ -25,8 +25,9 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Ryöstö (raid ghosted) | R | -- | -- | --- | Pelaaja on aloittanut ryöstön. |
 | Ryöstö (raid return)  | o | -- | -- | --- | Pelaaja on lopettanut ryöstön. |
 | Poistunut (3)         | - | -- | -- | --- | Tahallinen tai tahaton pelaajan poistuminen, verkkovirhe tms. |
-| |
-| Poissa käytöstä |
+
+| Poissa käytöstä       | L | Liikkuminen | Pääcollider | Kilpicollider | Selitys |
+|:--------------------- | - |:-----------:|:-----------:|:-------------:|:------- |
 | Jäätynyt (frozen)     | F | -- | on | (2) | Pelaaja on jäätynyt kun pallo saapuu pelaajan pelialueelle. Voi laittaa päälle Persistent Game Settingseistä. |
 
 L = Tilan lyhenne  
