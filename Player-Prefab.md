@@ -20,7 +20,7 @@ Pelaaja voi olla joistakin näistä eri tiloista pelin aikana.
 | Päätila               | L | Liikkuminen | Pääcollider | Kilpicollider | Selitys |
 |:--------------------- | - |:-----------:|:-----------:|:-------------:|:------- |
 | Haamu (super ghosted) | S | Kyllä | -- | -- | Pelaajan alkutila silloin kun pallo laitetaan peliin (1) |
-| Haamu (ghosted)       | g | Kyllä | -- | -- | Pelaajan tila jos pallo osuu kilpeen |
+| Haamu (ghosted)       | g | Kyllä | -- | -- | Pelaajan tila jos pallo osuu päähän tai kilpeen |
 | Normaali (normal)     | n | Kyllä | on | (2) | Pelaajan normaali pelitila aina kun pallo  poistuu pelaajan pelialueelta |
 | Ryöstö (raid ghosted) | R | -- | -- | --- | Pelaaja on aloittanut ryöstön. |
 | Ryöstö (raid return)  | o | -- | -- | --- | Pelaaja on lopettanut ryöstön. |
