@@ -42,20 +42,7 @@ Field_Scriptissä on lisäksi ohjeet Hexa struct-rakenteen muokkaamisesta vastaa
 Field_Script on liitettynä Tilemap-peliobjektiin, mikä puolestaan on Grid-peliobjektin child.
 Field_Script:ssä on myös määritetty piirrettävät ikonit, joita tulee käyttää. Tämä voidaan tehdä manuaalisesti Unity editorissa asettamalla halutut TilePalette palat niille varattuhin ja nimettyihin objekteihin (Tile unrevealed > Hexa_Unrevealed, Tile Number 1 > Hexa_Number_1TilePalette_Piece).
 Kun Tilepalette palat ovat vakioituneet voidaan niiden asettaminen edellä mainittuihin referenssiruutuihin (assign reference) tehdä RaidManagerScript:ssa, jolloin manuaalista asettelua (DragNDrop) ei vaadita. Lähtökohtaisesti kuitenkin on varmempaa suorittaa tämä manuaalisesti!
-Pommien numerot on värikoodattu miinaharavasta tutuilla väreillä helpottamaan pelaamista ja selkeyttämään pommien määrää. Näin myös säästetään hexojen rajallista pinta-alaa, kun muita merkintöjä ei tarvitse sisällyttää niihin.
 
-Värikoodit menevät näin:
-1 pommia = sininen
-2 pommia = vihreä
-3 pommia = punainen
-4 pommia = turkoosi
-5 pommia = tummanpunainen
-6 pommia = violetti
-7 pommia = tummanpunainen
-8 pommia = violetti
-
-Lootin määrä on merkitty keltaisella numerolla, joten sitä on hyvin hankala sekoittaa pommeja ilmoittaviin numeroihin. Tämän lisäksi Lootin ilmaisevat keltaiset numerot ovat aina hexojen oikealla puoliskolla ja pommien numerot vasemmalla.
-Mikäli viereisissä hexoissa ei ole Lootia, mutta vähintään yksi pommi, merkitään hexa vain pommin numerolla, eli pelaaja näkee heti jos paljastettu hexa ei ole keltainen (loot värikoodi). Sama toisin päin eli mikäli pommeja ei ole läsnä ja vähintään yksi loot, on paljastettu numero erehtymättömästi keltainen.
 Kaikki pommien numerot ovat mustia ja loottien numerot keltaisia, ja ne erotetaan tosistaan jakavalla viivalla! Myös 0 numerot! Tämä saattaa vaihtua kun graafikot ovat tehneet lopulliset tilepiecet.
 Tuotantovaiheessa (build) siitä vastaava taho voi tarkastaa, että tilepiece referenssit vastaavat alla mainittua:
 
