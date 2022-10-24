@@ -16,25 +16,40 @@ Kaikki Raid:iin liityvät scriptit ja cs.tiedostot löytyvät kansiosta Raid>Scr
 RaidManagerista löytyvät toiminnallisuudet:
 -Hiiren/kosketuksen lokaation suhde Minefieldiin, ja Player InputSystem. Hiiren sijainti täytyy muuttaa koodissa vastaamaan worldPositionia. Lisäksi on huomattava, että UNITY:n editorissa kameran komponentiesta tulee huolehtia siitä, että projektointi on ortograafinen. (2D Grid 3D projektissa). Tästä löytyy hyvä tutoriaali netistä: https://youtu.be/5NTmxDSKj-Q
 -Variables Unityn editorissa, joilla saadaan Bombs, Loot, ja Hexat näkyviin (show Bombs, Loot, Hexas). HUOM! Tämä tarkoitettu käytettäväksi vain kehitysvaiheessa, eikä näitä tule soveltaa ja integroida lopulliseen tuotteeseen tai pelitestaukseen.
+
 -Säädettävyys Gridin kokoon (hexagonien määrä), Minefield height, Minefield width
+
 -Säädettävyys Pommien määrään (number of bombs)
+
 -Säädettävyys Lootin määrään (number of test loot)
 
 Kaikki sijoittelu tapahtuu Start-metodissa, ja näin ollen rajatut testaukset toiminnallisuuksille voi olla helpointa muuttaa tässä metodissa. Update on tarkoitettu pysyvän kevyenä ja siksi siitä löytyvät oikeastaan vain hiireen/kosketukseen liittyvät toiminnallisuudet.
+
 -Minefield:n generointiin, eli tyhjien hexagonien luomiseen (GenerateHexas)
+
 -Pommien sattumanvaraiseen sijoitteluun luotuihin hexagoneihin (GenerateBombs)
+
 -Lootin sattumanvaraiseen sijoitteluun luotuihin hexagoneihin (GenerateTestLoot), joissa ei ole vielä pommia
+
 -Neutraalien hexagonien sijoitteluun
+
 -Laskentatoiminnallisuus (CalculateBombs), mikä laskee hexagonin ympärillä olevien pommien määrän, ja luo sen mukaan hexagonille sen mukaisen numeroikonin.(GenerateNumbers)
+
 -Paljastus (Reveal), mikä kääntää ja paljastaa piilotetun hexan tyypin (Bomb, Neutral, Number, Loot)
+
 -Räjähdys (Detonate), mikä huolehtii siitä, että mikäli pelaaja avaa pommin sisältävän hexan, Raid päättyy, ja pelaaja siirtyy takaisin Battleen.
+
 -Myös alustettu pommien sijoittelu loottien ympärille löytyy Esim. GenerateBombsNextToLootTop. (40% todennäköisyydellä viereisiin soluihin tulee pommi).
+
 -Flag-toiminnallisuus alustettu, eli mahdollisuus merkata solu paljastamatta sen sisältöä ja räjäyttämättä mahdollista pommia sen alla.
+
 -Flood-toiminnallisuus, mikä huolehtii siitä, että pelaajan avatessa neutraalin solun, paljastuu myös tietyn alueen sisällä muut neutraalit solut ja numerosolut. Alue on säädettävissä myös inspectorissa, mutta 2 on ollut järkevin radius tähän mennessä.
+
 Käytännössä RaidManager toimii yhden booleanini alla (raidIsOver), mikä muuttuu räjähdyksessä tai pelaajan saavuttaessa maksimaalisen Lootin. Tähän lisäyksenä vielä, että peli päättyy myös jos säkki tulee liian täyteen.
 Grid-peliobjektissa on UNITY:n oma Grid-komponentti, josta voidaan muuttaa solujen muotoa ja kokoa. Nämä on kuitenkin hyvä pitää asetuksissa 1x1x1, ja Cell Layout (muoto) Hexagon.
 
 RaidManager saa ohjeet Hexojen luomiseen Hexa_Struct.cs:stä, jossa määritellään Hexojen rakennusohjeet:
+
 -Hexat ovat jotakin näistä tyypeistä (enum Type): Neutral, Bomb, Number, tai Loot
 
 Field_Script huolehtii hexojen piirtämisestä ja niiden muuttamisesta paljastetuksi ja paljastamattomaksi.
