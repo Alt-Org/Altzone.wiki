@@ -6,6 +6,12 @@ Pelikenttä on yksi prefab joka pitää sisällään Battle pelin pelikentän st
 
 Tällä on myös riippuvuuksia pelihahmoihin ja muihin dynaamisiin prefabeihin jotka liikkuvat pelikentällä. Erityisestä alla mainittujen "listojen" osalta.
 
+#### Master Client asiat
+
+#### Pallo asiat
+
+#### Pelihahmo asiat
+
 #### Collider asiat
 
 #### Layer lista
