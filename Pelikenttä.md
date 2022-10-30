@@ -4,7 +4,7 @@ Koitetaan kerätätä tähän tietoa miten "Pelikenttä" rakennetaan.
 
 Pelikenttä on yksi prefab joka pitää sisällään Battle pelin pelikentän staattisen osan.
 
-Tällä on myös riippuvuuksia pelihahmoihin ja muihin dynaamisiin prefabeihin jotka liikkuvat pelikentällä. Erityisestä alla mainittujen "listojen" osalta.
+Tällä on myös riippuvuuksia pelihahmoihin ja muihin dynaamisiin prefabeihin jotka liikkuvat pelikentällä. Erityisesti layereiden ja tagien osalta.
 
 #### Master Client asiat
 
