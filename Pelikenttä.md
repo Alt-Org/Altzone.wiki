@@ -8,9 +8,19 @@ Tällä on myös riippuvuuksia pelihahmoihin ja muihin dynaamisiin prefabeihin j
 
 #### Master Client asiat
 
-#### Pallo asiat
+### Pelikentällä liikkuvat asiat
 
-#### Pelihahmo asiat
+#### Pallo
+
+#### Pelihahmo(t)
+
+### Pelikentälle sijoitetut asiat
+
+#### Takamuuri
+
+##### Defenssitimantit
+
+### UNITY asetuksia
 
 #### Collider asiat
 
