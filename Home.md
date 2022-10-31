@@ -19,7 +19,7 @@ _Taulukko:_ [HAHMOT ja niiden kuvaukset (+ värit)](https://docs.google.com/spre
 | Max | &nbsp; | 9 | 9 | 9 | 9 |
 | Delta | &nbsp; | 6 | 7 | 7 | 6 |
 
-Koodin on suositeltavaa laittaa linkki sille WIKI sivulle, johon asiat liittyvät (jollain tavalla) toisiinsa. Esimerkiksi `doc comments` osioon:
+Koodiin on suositeltavaa laittaa linkki sille WIKI sivulle, johon asiat liittyvät (jollain tavalla) toisiinsa. Esimerkiksi `doc comments` osioon:
 ```
 /// <remarks>
 /// WIKI: https://github.com/Alt-Org/Altzone/wiki/Player-Prefab
