@@ -1,4 +1,4 @@
-Koitetaan kerätätä tähän tietoa miten "Pelikenttä" rakennetaan.
+Koitetaan kerätätä tähän tietoa miten "Pelikenttä" rakennetaan. Huomasin että meillä on jo olemassa tähän sivu [[Battle scene]].
 
 ### Pelikenttä
 
