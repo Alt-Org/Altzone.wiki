@@ -20,6 +20,8 @@ Tällä on myös riippuvuuksia pelihahmoihin ja muihin dynaamisiin prefabeihin j
 
 #### Takamuuri
 
+#### Takaseinä (näkymätön?)
+
 ##### Defenssitimantit
 
 ### UNITY asetuksia
