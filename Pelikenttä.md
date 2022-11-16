@@ -16,6 +16,8 @@ Tällä on myös riippuvuuksia pelihahmoihin ja muihin dynaamisiin prefabeihin j
 
 ### Pelikentälle sijoitetut asiat
 
+#### Välitila
+
 #### Takamuuri
 
 ##### Defenssitimantit
