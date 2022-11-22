@@ -19,4 +19,12 @@ Sen voi noutaa
 
 #### CustomCharacterModel
 
+`CustomCharacterModel` luokka on olemassa pelihahmon kustomointia varten.
+
 #### CharacterModel
+
+`CharacterModel` luokka on olemassa pelihahmon varsinaisia tietoja varten.
+Näitä voi hakea
+
+    var models = _store.GetAllCharacterModels();
+    var model = _store.GetCharacterModel(modelId);
