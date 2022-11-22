@@ -14,6 +14,7 @@ Sen voi noutaa
 `IBattleCharacter` on varsinainen Battle pelissä käytettävä olio (rajapinta) josta on luettavissa pelihahmon ominaisuudet peliä varten.
 Sen voi noutaa
 
+    var characterModelId = _<tieto tulee jostain>_;
     var character = Storefront.Get().GetBattleCharacter(characterModelId);
 
 #### CustomCharacterModel
