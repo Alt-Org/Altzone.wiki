@@ -20,6 +20,14 @@ Sen voi noutaa
 #### CustomCharacterModel
 
 `CustomCharacterModel` luokka on olemassa pelihahmon kustomointia varten.
+Näitä voi hakea ja tallettaa
+
+    var customModels = _store.GetAllCustomCharacterModels();
+    ...
+    var customModelId = _<tieto tulee jostain>_;
+    var customModel = _store.GetCustomCharacterModel(modelId);
+    ...
+    _store.Save(customModel);
 
 #### CharacterModel
 
