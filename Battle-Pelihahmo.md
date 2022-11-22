@@ -15,7 +15,7 @@ Sen voi noutaa
 Sen voi noutaa
 
     var characterModelId = _<tieto tulee jostain>_;
-    var character = Storefront.Get().GetBattleCharacter(characterModelId);
+    var character = _store.GetBattleCharacter(characterModelId);
 
 #### CustomCharacterModel
 
@@ -27,4 +27,12 @@ Sen voi noutaa
 Näitä voi hakea
 
     var models = _store.GetAllCharacterModels();
+    ...
+    var modelId = _<tieto tulee jostain>_;
     var model = _store.GetCharacterModel(modelId);
+
+#### Koodiesimerkit
+
+    private IStorefront _store;
+    ...
+    _store = Storefront.Get();
