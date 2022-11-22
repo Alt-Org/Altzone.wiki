@@ -1,6 +1,7 @@
-Tättä kuvataan Battle pelihahmo ja sen toteutus ja riippuvuudet pelihahmon malleista (model).
+Tästä kuvataan Battle pelihahmoa ja sen toteutusta sekä riippuvuudet pelihahmon malleista (model).  
+Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikka jä säännöt on kuvattu toisaalla.
 
-### IPlayerDataCache
+#### IPlayerDataCache
 
 Pelaajan valitsema pelihahmo on tallessa `IPlayerDataCache` oliossa (rajapinta).
 Sen voi noutaa
