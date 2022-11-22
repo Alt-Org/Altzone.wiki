@@ -4,10 +4,13 @@ Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikk
 #### IPlayerDataCache
 
 Pelaajan valitsema pelihahmo on tallessa `IPlayerDataCache` oliossa (rajapinta).
-Sen voi noutaa
+Sen voi noutaa ja tallettaa
 
     var playerDataCache = RuntimeGameConfig.Get().PlayerDataCache;
     var characterModelId = playerDataCache.CharacterModelId;
+    ...
+    characterModelId = _<uusi tieto tulee jostain>_;
+    playerDataCache.CharacterModelId = characterModelId;
 
 
 #### IBattleCharacter
