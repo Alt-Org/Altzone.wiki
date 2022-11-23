@@ -49,3 +49,7 @@ Näitä voi hakea
     private IStorefront _store;
     ...
     _store = Storefront.Get();
+
+#### Testaus
+
+Tähän liittyviä UNITY EditMode testejä löytyy: `StorefrontTest` ja `CustomCharacterModelsTest`.
