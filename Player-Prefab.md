@@ -1,3 +1,5 @@
+`Huom! Tämä sivu koskee vanhentunutta versiota vuodelta 2022`
+
 Pelaajan prefabi(t)
 
 Pelaajan prefabeille on useita vaatimuksia sekä toiminnallisuuden että testattavuuden näkökulmista.  
