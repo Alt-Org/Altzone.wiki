@@ -1,3 +1,5 @@
+`Huom! Tämä sivu koskee vanhentunutta versiota vuodelta 2022`
+
 Tässä kuvataan lyhyesti Photon verkkoarkkitehtuuri.
 
 ### Lobby
