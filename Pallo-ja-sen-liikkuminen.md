@@ -1,3 +1,5 @@
+`Huom! Tämä sivu koskee vanhentunutta versiota vuodelta 2022`
+
 Pallo ja pallon liikkumisen synkronointi verkon yli ovat tämän pelin haastavin osuus!
 
 ### Asetukset
