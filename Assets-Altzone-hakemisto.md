@@ -6,3 +6,5 @@ Esimerkkejä:
 * pelin yleinen toiminnallisuus
   1. Bootloader
   2. Config
+  3. Models
+  3. Store
