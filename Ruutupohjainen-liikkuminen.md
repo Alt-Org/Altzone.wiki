@@ -1,3 +1,5 @@
+`Huom! Tämä sivu koskee vanhentunutta versiota vuodelta 2022`
+
 Suunnitelma "Ruutupohjainen liikkuminen" toteuttamiseksi.  
 Koska liikkumisen ajoitukset lähetetään verkon yli niin tarvittaessa käytetään aikaa `PhotonNetwork.time` luokasta jotta kaikilla pelaajilla on sama tieto ajasta.
 
