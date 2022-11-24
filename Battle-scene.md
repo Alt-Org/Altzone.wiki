@@ -1,3 +1,5 @@
+`Huom! Tämä sivu koskee vanhentunutta versiota vuodelta 2022`
+
 # Battle scene guide
 
 *Currently under the scene name "74-Battle-Game"*
