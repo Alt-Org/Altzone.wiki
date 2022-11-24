@@ -1,3 +1,5 @@
+`Huom! Tämä sivu koskee vanhentunutta versiota vuodelta 2022`
+
 UNITY komponentttien (`MonoBehaviour`) näkökulmasta koitamme pitää arkkitehtuurin mahdollisimman yksinkertaisena jotta koodin ymmärrettävyys ja ylläpidettävyys pysyy korkealla tasolla.
 
 ### IPlayerDriver
