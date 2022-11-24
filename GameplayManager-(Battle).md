@@ -1,3 +1,5 @@
+`Huom! Tämä sivu koskee vanhentunutta versiota vuodelta 2022`
+
 `IGameplayManager` rajapinnan takana oleva toteutus on vastuussa seuraavista viesteistä kun ollaan huoneessa.
 
 Viestien semantiikkaa ei ole määritelty kunnolla koska näillä ei ole vielä vaatimuksia. Alla oleva ei ole kovin hyvin tehty tai välttämättä palvele pelin tuntemattomia vaatimuksia.  
