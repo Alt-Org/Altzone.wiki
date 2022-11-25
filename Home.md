@@ -3,6 +3,8 @@
 **Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden, graafikoiden ja kenttäsuunnittelijoiden näkökulmasta**.  
 Koodi, graafiset assetit, prefabit ja levelit sekä niiden yhteistoiminta. Miten niitä säädetään, mitä ne tekee ja miksi ne on olemassa jne.
 
+HUOM! öö alkuiset sivut kuvaavat vanhentuneita tai käytöstä poistettuja ominaisuuksia mutta ne on jätetty toistaiseksi tukemaan dokumentaatioa historiallisista syistä.
+
 [Altzone-Examples wiki](https://github.com/Alt-Org/Altzone-Examples/wiki) pitää sisällään enemmän yleistä tietoa tästä projektista ja sen prosesseista yms.
 
 Koodiin on suositeltavaa laittaa linkki sille WIKI sivulle, johon asiat liittyvät (jollain tavalla) toisiinsa. Esimerkiksi `doc comments` osioon:
