@@ -3,6 +3,13 @@ Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikk
 
 ![](https://github.com/Alt-Org/Altzone/blob/main/Doc/pelihahmo.gif)
 
+| Luokan nimi | Pelisuunnitelman nimi |
+|:----------- |:------- |
+| CharacterClassModel | Defenssiluokka |
+| ICustomCharacterModel | ??? |
+| IBattleCharacter | Pelihahmo |
+
+
 #### PlayerDataCache
 
 Pelaajan `valittu pelihahmo` on tallessa `IPlayerDataCache` oliossa (rajapinta).
