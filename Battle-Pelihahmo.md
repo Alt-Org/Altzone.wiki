@@ -12,7 +12,6 @@ Sen voi noutaa ja tallettaa
     characterModelId = _<uusi tieto tulee jostain>_;
     playerDataCache.CharacterModelId = characterModelId;
 
-
 #### IBattleCharacter
 
 `IBattleCharacter` on varsinainen Battle pelissä käytettävä olio (rajapinta) josta on luettavissa pelihahmon ominaisuudet peliä varten.
@@ -20,6 +19,8 @@ Sen voi noutaa
 
     var characterModelId = _<tieto tulee jostain>_;
     var character = _store.GetBattleCharacter(characterModelId);
+
+Pelin ja sen määrittelyjen kontekstissa tätä kutsutaan käsittääkseni nimellä `pelihahmo`.
 
 #### CustomCharacterModel
 
@@ -43,6 +44,8 @@ Näitä voi hakea
     ...
     var modelId = _<tieto tulee jostain>_;
     var model = _store.GetCharacterModel(modelId);
+
+Pelisäännöissä tätä kutsutaan nimellä `defenssiluokka`.
 
 #### Koodiesimerkit
 
