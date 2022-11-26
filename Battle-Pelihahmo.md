@@ -19,10 +19,10 @@ Sen voi noutaa ja tallettaa
 `IBattleCharacter` on varsinainen Battle pelissä käytettävä olio (rajapinta) josta on luettavissa pelihahmon ominaisuudet peliä varten.
 Sen voi noutaa
 
-    var characterId = _<tieto tulee jostain>_;
-    var character = _store.GetBattleCharacter(characterId);
+    var battleCharacterId = _<tieto tulee jostain>_;
+    var battleCharacter = _store.GetBattleCharacter(battleCharacterId);
 
-Pelin ja sen määrittelyjen kontekstissa tätä kutsutaan käsittääkseni nimellä `pelihahmo`.
+Pelin ja sen määrittelyjen kontekstissa tätä kutsutaan nimellä `pelihahmo`.
 
 #### CustomCharacterModel
 
@@ -32,20 +32,20 @@ Näitä voi hakea ja tallettaa
     var customModels = _store.GetAllCustomCharacterModels();
     ...
     var customModelId = _<tieto tulee jostain>_;
-    var customModel = _store.GetCustomCharacterModel(modelId);
+    var customModel = _store.GetCustomCharacterModel(customModelId);
     ...
     var newCustomModel = new CustomCharacterModel(...);
     _store.Save(newCustomModel);
 
-#### CharacterModel
+#### CharacterClassModel
 
-`CharacterModel` luokka on olemassa pelihahmon varsinaisia tietoja varten.
+`CharacterClassModel` luokka on olemassa pelihahmoa edustavan '_luokan_' tietoja varten.
 Näitä voi hakea
 
-    var models = _store.GetAllCharacterModels();
+    var models = _store.GetAllCharacterClassModels();
     ...
     var modelId = _<tieto tulee jostain>_;
-    var model = _store.GetCharacterModel(modelId);
+    var model = _store.GetCharacterClassModel(modelId);
 
 Pelisäännöissä tätä kutsutaan nimellä `defenssiluokka`.
 
