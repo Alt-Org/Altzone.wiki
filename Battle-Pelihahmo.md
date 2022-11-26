@@ -3,7 +3,7 @@ Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikk
 
 #### IPlayerDataCache
 
-Pelaajan valitsema pelihahmo on tallessa `IPlayerDataCache` oliossa (rajapinta).
+Pelaajan `valittu pelihahmo` on tallessa `IPlayerDataCache` oliossa (rajapinta).
 Sen voi noutaa ja tallettaa
 
     var playerDataCache = RuntimeGameConfig.Get().PlayerDataCache;
