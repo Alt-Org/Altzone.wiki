@@ -1,7 +1,9 @@
 Tästä kuvataan Battle pelihahmoa ja sen toteutusta sekä riippuvuudet pelihahmon malleista (model).  
 Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikka jä säännöt on kuvattu toisaalla.
 
-#### IPlayerDataCache
+![](https://github.com/Alt-Org/Altzone/blob/main/Doc/pelihahmo.gif)
+
+#### PlayerDataCache
 
 Pelaajan `valittu pelihahmo` on tallessa `IPlayerDataCache` oliossa (rajapinta).
 Sen voi noutaa ja tallettaa
@@ -14,7 +16,7 @@ Sen voi noutaa ja tallettaa
     ...
     var battleCharacter = playerDataCache.CurrentBattleCharacter;
 
-#### IBattleCharacter
+#### BattleCharacter
 
 `IBattleCharacter` on varsinainen Battle pelissä käytettävä olio (rajapinta) josta on luettavissa pelihahmon ominaisuudet peliä varten.
 Sen voi noutaa
