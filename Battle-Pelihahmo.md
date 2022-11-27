@@ -1,5 +1,5 @@
 Tästä kuvataan Battle pelihahmoa ja sen toteutusta sekä riippuvuudet pelihahmon malleista (model).  
-Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikka jä säännöt on kuvattu toisaalla.
+Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikka ja säännöt on kuvattu toisaalla.
 
 ![](https://github.com/Alt-Org/Altzone/blob/main/Doc/pelihahmo.gif)
 
