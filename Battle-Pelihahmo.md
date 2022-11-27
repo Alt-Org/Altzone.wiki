@@ -6,7 +6,7 @@ Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikk
 | Luokan nimi | Pelisuunnitelman nimi |
 |:----------- |:------- |
 | CharacterClassModel | Defenssiluokka |
-| ICustomCharacterModel | ??? |
+| ICustomCharacterModel | "_defenssipiirakka ui_" |
 | IBattleCharacter | Pelihahmo |
 
 
