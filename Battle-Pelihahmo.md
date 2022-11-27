@@ -43,6 +43,8 @@ Näitä voi hakea ja tallettaa
     ...
     var customModelId = _<tieto tulee jostain>_;
     var customModel = _store.GetCustomCharacterModel(customModelId);
+    <muutetaan olion tietoja>
+    _store.Save(customModel);
     ...
     var newCustomModel = new CustomCharacterModel(...);
     _store.Save(newCustomModel);
