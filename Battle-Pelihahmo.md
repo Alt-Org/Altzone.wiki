@@ -31,7 +31,8 @@ Sen voi noutaa
     var battleCharacterId = _<tieto tulee jostain>_;
     var battleCharacter = _store.GetBattleCharacter(battleCharacterId);
 
-Pelin ja sen määrittelyjen kontekstissa tätä kutsutaan nimellä `pelihahmo`.
+Pelin ja sen määrittelyjen kontekstissa tätä kutsutaan nimellä `pelihahmo`.  
+_Pelihahmoa ei voi muuttaa suoraan vaan se tehdään pelihahmon kustomoinnin kautta ("defenssipiirakka ui")!_
 
 #### CustomCharacterModel
 
@@ -56,7 +57,8 @@ Näitä voi hakea
     var modelId = _<tieto tulee jostain>_;
     var model = _store.GetCharacterClassModel(modelId);
 
-Pelisäännöissä tätä kutsutaan nimellä `defenssiluokka`.
+Pelisäännöissä tätä kutsutaan nimellä `defenssiluokka`.  
+Defenssiluokka on ajonaikana vain luettavissa ja muutokset tähän tehdään ennen kuin peli buildataan.
 
 #### Koodiesimerkit
 
