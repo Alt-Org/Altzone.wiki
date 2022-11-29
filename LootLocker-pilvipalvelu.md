@@ -1,0 +1,1 @@
+Pelissä on käytössä LootLocker pilvipalvelu (Package Managerin kautta).
