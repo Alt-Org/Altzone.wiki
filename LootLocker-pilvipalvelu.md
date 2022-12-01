@@ -21,8 +21,10 @@ Pelajasta talletetaan hänen itse itselleen antama nimimerkki sekä mahdollisest
 
 #### PlayerDataCache
 
-`PlayerDataCache` luokassa on tallessa pelaaajan tunniste jolla pelaaja on kytketty LootLocker palveluun.  
-Jos pelaaja haluaa siirtää LootLocker tilinsä toiseen laitteeseen tämä on mahdollista UpdatePlayerGuid metodilla.
+`PlayerDataCache` luokassa on tallessa pelaaajan tunniste jolla pelaaja on kytketty LootLocker palveluun.
+
+Jos pelaaja haluaa siirtää LootLocker tilinsä toiseen laitteeseen tämä olisi mahdollista UpdatePlayerGuid metodilla.  
+_(tämä vaatii erillisen oman määrityksen ja toteutuksen.)_
 
 #### API Keys
 
