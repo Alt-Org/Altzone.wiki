@@ -1,5 +1,6 @@
 Tästä kuvataan Battle pelihahmoa ja sen toteutusta sekä riippuvuudet pelihahmon malleista (model).  
-Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikka ja säännöt on kuvattu toisaalla.
+Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikka ja säännöt on kuvattu toisaalla.  
+_Huomaa että luokan nimeä käytetään horjuvasti ilman isoa **I** kirjainta tai sen kanssa. Iso I viittaa sanaan **Interface**._
 
 ![](https://github.com/Alt-Org/Altzone/blob/main/Doc/pelihahmo.gif)
 
@@ -8,20 +9,17 @@ Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikk
 | CharacterClassModel | Defenssiluokka |
 | ICustomCharacterModel | "_defenssipiirakka ui_" |
 | IBattleCharacter | Pelihahmo |
+| IPlayerDataCache | Pelin paikalliset asetukset |
 
 
 #### PlayerDataCache
 
-Pelaajan `valittu pelihahmo` on tallessa `IPlayerDataCache` oliossa (rajapinta).
+Pelaajan `valittu pelihahmo` on tallessa `IPlayerDataCache` olion (rajapinta) takana jossain...
 Sen voi noutaa ja tallettaa
 
     var playerDataCache = RuntimeGameConfig.Get().PlayerDataCache;
-    var characterModelId = playerDataCache.CustomCharacterModelId;
+    var customCharacterModelId = playerDataCache.CustomCharacterModelId;
     ...
-    characterModelId = _<uusi tieto tulee jostain>_;
-    playerDataCache.CharacterModelId = characterModelId;
-    ...
-    var battleCharacter = playerDataCache.CurrentBattleCharacter;
 
 #### BattleCharacter
 
