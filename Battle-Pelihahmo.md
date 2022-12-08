@@ -71,4 +71,4 @@ Defenssiluokka on ajonaikana vain luettavissa ja muutokset tähän tehdään enn
 
 #### Testaus
 
-Tähän liittyviä UNITY EditMode testejä löytyy: `StorefrontTest` ja `CustomCharacterModelsTest`.
+Tähän liittyviä UNITY EditMode testejä löytyy: `StorefrontTest`, `CustomCharacterModelsTest` ja `PlayerDataCacheTest`.
