@@ -20,6 +20,9 @@ Sen voi noutaa ja tallettaa
     var playerDataCache = RuntimeGameConfig.Get().PlayerDataCache;
     var customCharacterModelId = playerDataCache.CustomCharacterModelId;
     ...
+    playerDataCache.SetCustomCharacterModelId(<uusi pelihahmon id>);
+    ...
+    playerDataCache.SetClanId(<uusi klaanin id>);
 
 #### BattleCharacter
 
