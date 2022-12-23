@@ -6,7 +6,7 @@ Liikkumisen toteutuksella yritetään häivyttää verkkoviive ("lagi") siten et
 
 Normaalisti kun Pelaaja A liikkuu niin pelaaja B näkee tämän liikkeen vasta verkkoviiveen X ms jälkeen. Tyypillisesti X on muutama kymmenen milliseksuntia ja pahimmillaan muutama sata millisekuntia.
 
-Liikkumisen toimintaperiaate yksinkertaistettuna:
+### Liikkumisen toimintaperiaate yksinkertaistettuna:
 1) Pelaaja A klikkaa ruutua, johon haluaa liikkua.
 2) Mikäli A:n hahmo ei ole vapaa liikkumaan, liikkumista ei suoriteta.
 3) GridManagerilta tarkastetaan voiko A:n hahmo liikkua kyseiseen ruutuun.
