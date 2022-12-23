@@ -2,7 +2,7 @@ Koska liikkumisen ajoitukset lähetetään verkon yli niin tarvittaessa käytet�
 
 ### Toimintaperiaate
 
-"Ruutupohjainen liikkuminen" yksi tarkoitus on häivyttää verkkoviive ("lagi") siten että se näkyy kaikilla pelaajilla mahdollisimman samalla tavalla.
+Liikkumisen toteutuksella yritetään häivyttää verkkoviive ("lagi") siten että se näkyy kaikilla pelaajilla mahdollisimman samalla tavalla.
 
 Normaalisti kun Pelaaja A liikkuu niin pelaaja B näkee tämän liikkeen vasta verkkoviiveen X ms jälkeen. Tyypillisesti X on muutama kymmenen milliseksuntia ja pahimmillaan muutama sata millisekuntia.
 
