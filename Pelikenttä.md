@@ -1,35 +1,27 @@
-Koitetaan kerätätä tähän tietoa miten "Pelikenttä" rakennetaan. Huomasin että meillä on jo olemassa tähän sivu [[Battle scene]].
+#### GameplayArea prefab
 
-### Pelikenttä
+### Areenan koko
+GameplayArea-prefabin inspectorissa määritellään pelikentän leveys ja korkeys world-koordinaatiston mittoja käyttäen.
 
-Pelikenttä on yksi prefab joka pitää sisällään Battle pelin pelikentän staattisen osan.
+### Kilvenkääntymisruudukko
+Kilvenkääntymisruudukon koko määritetään antamalla ruutujen määrä pysty- sekä vaakasuunnassa.
 
-Tällä on myös riippuvuuksia pelihahmoihin ja muihin dynaamisiin prefabeihin jotka liikkuvat pelikentällä. Erityisesti layereiden ja tagien osalta.
+### Liikkumisruudukko
+Liikkumisruudukon koko määritetään antamalla kerroin, joka kertoo kuinka monta liikkumisruutua yhden kilvenkääntymisruudun sisään mahtuu per sivu. Eli kertoimen neliö (kerroin potenssiin kaksi) antaa liikkumisruutujen määrän yhden kilvenkääntymisruudun sisällä.
 
-#### Master Client asiat
+### Keskialue
+Keskusalueen koko annetaan määrittämällä kuinka monta kilvenkääntymisruutua on sen korkeus.
 
-### Pelikentällä liikkuvat asiat
+### Seinäcolliderit
+GameplayArean inspektorissa annetaan viittaukset lapsiobjekteista löytyville seinäcollidereille, jotta niiden koko voidaan määrittää annettujen mittojen mukaan.
 
-#### Pallo
+Takaseinien colliderit voidaan asettaa toimimaan triggereinä `_isBackWallsTriggers` booleanin avulla.
 
-#### Pelihahmo(t)
+### Muurinpalat
+Muurinpalojen koko säädetään ohjelmallisesti vastaamaan yhtä kilvenkääntymisruudun korkeutta. Nykyisillä muurispriteillä niiden leveydeksi on kokeellisesti määritetty arvo `const float BrickSpriteWidth = 2.35f`
 
-### Pelikentälle sijoitetut asiat
+### Hahmojen aloituspaikat
+Pelaajien aloituspaikat määritetään GameplayArean inspektorissa. (Tällä hetkellä liikkumisruudukon koordinaateilla)
 
-#### Välitila
-
-#### Takamuuri
-
-#### Takaseinä (näkymätön?)
-
-##### Defenssitimantit
-
-### UNITY asetuksia
-
-#### Collider asiat
-
-#### Layer lista
-
-#### Tag lista
-
-#### Sorting layer and Order lista
+### Diamonds
+GameplayArean lapsiobjekteista löytyvien timanttien tarkoitus on estää ammuksen jäämistä pomppimaan keskelle kenttää niin, ettei kumpikaan joukkue yllä siihen.
