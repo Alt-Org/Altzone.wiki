@@ -1,7 +1,7 @@
 #### GameplayArea prefab
 
 ### Areenan koko
-GameplayArea-prefabin inspectorissa määritellään pelikentän leveys ja korkeys world-koordinaatiston mittoja käyttäen.
+GameplayArea-prefabin inspectorissa määritellään pelikentän leveys ja korkeus world-koordinaatiston mittoja käyttäen.
 
 
 ### Kilvenkääntymisruudukko
@@ -13,11 +13,11 @@ Liikkumisruudukon koko määritetään antamalla kerroin, joka kertoo kuinka mon
 
 
 ### Keskialue
-Keskusalueen koko annetaan määrittämällä kuinka monta kilvenkääntymisruutua on sen korkeus.
+Keskialueen koko annetaan määrittämällä kuinka monta kilvenkääntymisruutua on sen korkeus.
 
 
 ### Seinäcolliderit
-GameplayArean inspektorissa annetaan viittaukset lapsiobjekteista löytyville seinäcollidereille, jotta niiden koko voidaan määrittää annettujen mittojen mukaan.
+GameplayArean inspectorissa annetaan viittaukset lapsiobjekteista löytyville seinäcollidereille, jotta niiden koko voidaan määrittää annettujen mittojen mukaan.
 
 Takaseinien colliderit voidaan asettaa toimimaan triggereinä `_isBackWallsTriggers` booleanin avulla.
 
