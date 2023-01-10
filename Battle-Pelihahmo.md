@@ -66,9 +66,14 @@ Defenssiluokka on ajonaikana vain luettavissa ja muutokset tähän tehdään enn
 
 #### PlayerPrefab
 
-    var prefabId = _<tieto tulee jostain>_;
+    var playerDataCache = RuntimeGameConfig.Get().PlayerDataCache;
+    var customCharacterModelId = playerDataCache.CustomCharacterModelId;
+    var battleCharacter = _store.GetBattleCharacter(customCharacterModelId);
+
+    var prefabId = battleCharacter .PlayerPrefabId;
     var playerPrefabs = RuntimeGameConfig.Get().PlayerPrefabs;
     var playerPrefab = playerPrefabs.GetPlayerPrefab(prefabId);
+    
 
 PlayerPrefab pitää sisällään referenssin pelaajan pelihahmon prefabiin.
 
