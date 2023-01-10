@@ -66,6 +66,8 @@ Defenssiluokka on ajonaikana vain luettavissa ja muutokset tähän tehdään enn
 
 #### PlayerPrefab
 
+PlayerPrefab pitää sisällään referenssin pelaajan pelihahmon prefabiin.
+
     var playerDataCache = GameConfig.Get().PlayerDataCache;
     var customCharacterModelId = playerDataCache.CustomCharacterModelId;
     var battleCharacter = _store.GetBattleCharacter(customCharacterModelId);
@@ -73,9 +75,6 @@ Defenssiluokka on ajonaikana vain luettavissa ja muutokset tähän tehdään enn
     var prefabId = battleCharacter .PlayerPrefabId;
     var playerPrefabs = GameConfig.Get().PlayerPrefabs;
     var playerPrefab = playerPrefabs.GetPlayerPrefab(prefabId);
-    
-
-PlayerPrefab pitää sisällään referenssin pelaajan pelihahmon prefabiin.
 
 #### Koodiesimerkit
 
@@ -85,4 +84,4 @@ PlayerPrefab pitää sisällään referenssin pelaajan pelihahmon prefabiin.
 
 #### Testaus
 
-Tähän liittyviä UNITY EditMode testejä löytyy: `StorefrontTest`, `CustomCharacterModelsTest` ja `PlayerDataCacheTest`.
+Tähän liittyviä UNITY EditMode testejä löytyy: `ConfigTests` ja `ModelsTests` hakemistoista.
