@@ -18,7 +18,7 @@ _Huomaa että luokan nimeä käytetään horjuvasti ilman isoa **I** kirjainta t
 Pelaajan `valittu pelihahmo` on tallessa `IPlayerDataCache` olion (rajapinta) takana jossain...
 Sen voi noutaa ja tallettaa
 
-    var playerDataCache = RuntimeGameConfig.Get().PlayerDataCache;
+    var playerDataCache = GameConfig.Get().PlayerDataCache;
     var customCharacterModelId = playerDataCache.CustomCharacterModelId;
     ...
     playerDataCache.SetCustomCharacterModelId(<uusi pelihahmon id>);
@@ -66,12 +66,12 @@ Defenssiluokka on ajonaikana vain luettavissa ja muutokset tähän tehdään enn
 
 #### PlayerPrefab
 
-    var playerDataCache = RuntimeGameConfig.Get().PlayerDataCache;
+    var playerDataCache = GameConfig.Get().PlayerDataCache;
     var customCharacterModelId = playerDataCache.CustomCharacterModelId;
     var battleCharacter = _store.GetBattleCharacter(customCharacterModelId);
 
     var prefabId = battleCharacter .PlayerPrefabId;
-    var playerPrefabs = RuntimeGameConfig.Get().PlayerPrefabs;
+    var playerPrefabs = GameConfig.Get().PlayerPrefabs;
     var playerPrefab = playerPrefabs.GetPlayerPrefab(prefabId);
     
 
