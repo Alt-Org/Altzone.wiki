@@ -10,6 +10,7 @@ _Huomaa että luokan nimeä käytetään horjuvasti ilman isoa **I** kirjainta t
 | ICustomCharacterModel | "_defenssipiirakka ui_" |
 | IBattleCharacter | Pelihahmo |
 | IPlayerDataCache | Pelin paikalliset asetukset |
+| PlayerPrefab | Pelihahmon prefab |
 
 
 #### PlayerDataCache
@@ -62,6 +63,14 @@ Näitä voi hakea
 
 Pelisäännöissä tätä kutsutaan nimellä `defenssiluokka`.  
 Defenssiluokka on ajonaikana vain luettavissa ja muutokset tähän tehdään ennen kuin peli buildataan.
+
+#### PlayerPrefab
+
+    var prefabId = _<tieto tulee jostain>_;
+    var playerPrefabs = RuntimeGameConfig.Get().PlayerPrefabs;
+    var playerPrefab = playerPrefabs.GetPlayerPrefab(prefabId);
+
+PlayerPrefab pitää sisällään referenssin pelaajan pelihahmon prefabiin.
 
 #### Koodiesimerkit
 
