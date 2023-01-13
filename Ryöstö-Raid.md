@@ -1,5 +1,13 @@
 Tämä on Raid minipelin kuvaus tekijöitä varten.
 
+#### Pelikentän data
+
+Testidataa löytyy: [TestData\RaidGameRoomModels.json](https://github.com/Alt-Org/Altzone/blob/main/TestData/RaidGameRoomModels.json).
+
+Tuotantodatan hakemisto on `Application.persistentDataPath` hakemistossa nimellä `RaidGameRoomModels.json`.
+
+Testidatan voi kopioida tuotantoon UNITY->Window->ALT-Zone->Game Debug->Models->Copy Raid Game Room Models.
+
 #### Huonekalut
 
 Huom! Varsinaista paikkaa ja kirjanpitoa huonekaluille ei ole olemassa. Tällä hetkellä ladataan muutama kovakoodattu huonekalu ilman että niillä kaikilla olisi prefab olemassa.
