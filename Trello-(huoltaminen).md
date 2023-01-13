@@ -1,5 +1,11 @@
 **Hakuja ja kommentteja Trellon ylläpitäjille**
 
+### KoodariValvonta
+
+[Tällä](https://trello.com/search?q=label:KoodariValvonta%20is:open%20sort:edited%20board:61c0660a200fc018482b0282) haulla voi etsi kortit jotka on markitty KoodariValvonta labelilla jotta koodareiden odottavat ja työn alla olevat kortit löytyy helposti.
+
+label:KoodariValvonta is:open sort:edited board:61c0660a200fc018482b0282
+
 ### Uusimmat muutokset
 
 [Tällä](https://trello.com/search?q=is:open%20edited:14%20sort:edited%20board:61c0660a200fc018482b0282) haulla voi etsi kortit joita on editoitu viimeisen kahden viikon aikana.
