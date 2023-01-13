@@ -2,9 +2,9 @@
 
 ### Uusimmat muutokset
 
-[Tällä](https://trello.com/search?q=is:open%20edited:14%20sort:created%20board:61c0660a200fc018482b0282) haulla voi etsi kortit joita on editoitu viimeisen kahden viikon aikana.
+[Tällä](https://trello.com/search?q=is:open%20edited:14%20sort:edited%20board:61c0660a200fc018482b0282) haulla voi etsi kortit joita on editoitu viimeisen kahden viikon aikana.
 
-is:open edited:14 sort:created 
+is:open edited:14 sort:edited 
 
 ### Overdue
 
