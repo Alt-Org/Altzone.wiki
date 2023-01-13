@@ -4,6 +4,8 @@
 
 [Tällä](https://trello.com/search?q=is:open%20edited:14%20sort:created%20board:61c0660a200fc018482b0282) haulla voi etsi kortit joita on editoitu viimeisen kahden viikon aikana.
 
+is:open edited:14 sort:created 
+
 ### Overdue
 
 [Tällä](https://trello.com/search?q=-is%3Aarchived%20due%3Aoverdue%20board%3A61c0660a200fc018482b0282) haulla voit etsiä kaikki kortit joiden määräaika on ylittynyt.
