@@ -2,7 +2,7 @@ Tämä on Raid minipelin kuvaus tekijöitä varten.
 
 #### Huonekalut
 
-Huom! Varsinaista paikkaa ja kirjanpitoa huonekaluille ei ole olemassa. Tällä hetkellä ladataan muutama kovakoodattu huonekalu ilman että niillä kaikilla olsi prefab olemassa.
+Huom! Varsinaista paikkaa ja kirjanpitoa huonekaluille ei ole olemassa. Tällä hetkellä ladataan muutama kovakoodattu huonekalu ilman että niillä kaikilla olisi prefab olemassa.
 
 Pelissä käytettävät huonekalut voi lukea: Storefront.Get().GetAllFurnitureModels() jne.  
 Jokainen huonekalu tietää mikä on sen oman prefabin nimi: FurnitureModel.PrefabName.  
