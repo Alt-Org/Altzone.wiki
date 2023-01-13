@@ -58,3 +58,5 @@ Jos *työn alla* oleviin kortteihin ei kosketa esim. viikkoon (*meillä kuukaute
 Projektipäällikön vastuulla on huolehtia että nämä kortit "löydetään" ja käsitellään asianmukaisesti, esim. kerran viikossa projektipalaverissa.  
 
 Samoin jos kortilta puuttuu tekijä ja se on aktiivinen (siirretty pois Backlog:ilta) niin projektipäällikön vastuulla on huolehtia että kortti saa tekijän tai se deaktivoidaan ja palautetaan Backlog:ille kunnes uusi tekijä löytyy.
+
+[Trello ohjeesta](https://docs.google.com/document/d/1I5QThvtUemuIkocLRr855CxUQ0MZJXE7rlphOrT4Sf4/edit#heading=h.7mefhpghrcj) löytyy tämän uusin ja ajatasainen määritelmä.
