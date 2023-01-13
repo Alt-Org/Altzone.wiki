@@ -1,0 +1,1 @@
+piirakkadiagrammi on tällä hetkellä vaan visuaalinen piirakka. Sitä voi muokkaa kun menee PieChartBackground inspectoriin ja sieltä voi muokkaa values kohtaa joka muokkaa piirakkaa
