@@ -2,7 +2,7 @@
 
 ### KoodariValvonta
 
-[Tällä](https://trello.com/search?q=label:KoodariValvonta%20is:open%20sort:edited%20board:61c0660a200fc018482b0282) haulla voi etsi kortit jotka on markitty KoodariValvonta labelilla jotta koodareiden odottavat ja työn alla olevat kortit löytyy helposti.
+[Tällä](https://trello.com/search?q=label:KoodariValvonta%20is:open%20sort:edited%20board:61c0660a200fc018482b0282) haulla voi etsi kortit jotka on merkitty `KoodariValvonta` labelilla jotta koodareiden odottavat ja työn alla olevat kortit löytyy helposti.
 
 label:KoodariValvonta is:open sort:edited board:61c0660a200fc018482b0282
 
