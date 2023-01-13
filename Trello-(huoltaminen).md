@@ -1,5 +1,9 @@
 **Hakuja ja kommentteja Trellon ylläpitäjille**
 
+### Uusimmat muutokset
+
+[Tällä](https://trello.com/search?q=is:open%20edited:14%20sort:created%20board:61c0660a200fc018482b0282) haulla voi etsi kortit joita on editoitu viimeisen kahden viikon aikana.
+
 ### Overdue
 
 [Tällä](https://trello.com/search?q=-is%3Aarchived%20due%3Aoverdue%20board%3A61c0660a200fc018482b0282) haulla voit etsiä kaikki kortit joiden määräaika on ylittynyt.
@@ -51,4 +55,5 @@ Trellossa on kolmenlaisia kortteja sekä arkisto:
 * Archived - kortit arkistoidaan kun tehtävä on hyväksytty
 
 Jos *työn alla* oleviin kortteihin ei kosketa esim. viikkoon (*meillä kuukauteen*) voidaan ajatella että työ ei edisty tai kortti on unohtunut päivittää.  
-Projektipäällikön vastuulla on huolehtia että nämä kortit "löydetään" ja käsitellään asianmukaisesti, esim. kerran viikossa projektipalaverissa.
+Projektipäällikön vastuulla on huolehtia että nämä kortit "löydetään" ja käsitellään asianmukaisesti, esim. kerran viikossa projektipalaverissa.  
+Samoin jos kortilta puuttuu tekijä ja se on aktiivinen (siirretty pos Backlogilta) niin projektipäällikön vastuulla on huolehtia että kortti saa tekijän tai se de-aktivoidaan kunnes uusi tekijä löytyy.
