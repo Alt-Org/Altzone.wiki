@@ -56,4 +56,5 @@ Trellossa on kolmenlaisia kortteja sekä arkisto:
 
 Jos *työn alla* oleviin kortteihin ei kosketa esim. viikkoon (*meillä kuukauteen*) voidaan ajatella että työ ei edisty tai kortti on unohtunut päivittää.  
 Projektipäällikön vastuulla on huolehtia että nämä kortit "löydetään" ja käsitellään asianmukaisesti, esim. kerran viikossa projektipalaverissa.  
-Samoin jos kortilta puuttuu tekijä ja se on aktiivinen (siirretty pos Backlogilta) niin projektipäällikön vastuulla on huolehtia että kortti saa tekijän tai se de-aktivoidaan kunnes uusi tekijä löytyy.
+
+Samoin jos kortilta puuttuu tekijä ja se on aktiivinen (siirretty pois Backlog:ilta) niin projektipäällikön vastuulla on huolehtia että kortti saa tekijän tai se deaktivoidaan ja palautetaan Backlog:ille kunnes uusi tekijä löytyy.
