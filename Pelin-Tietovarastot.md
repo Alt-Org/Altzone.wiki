@@ -2,11 +2,11 @@ Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 
 | Sijainti | omistaja | Varasto | Käyttötarkoitus |
 | :------- | :------- | :------ | :-------------- |
-| peli | | CharacterModelLoader.**cs** | Tämä on defenssiluokka |
+| peli | | CharacterModelLoader.**cs** | Tämä on `defenssiluokka` |
 | pilvi | klaani | ClanModelLoader.**cs** | Tämä on klaanin perustiedot (ja ehkä jäsenet) |
-| peli | | FurnitureModelLoader.**cs** | Tämä on huonekalu |
-| pilvi | pelaaja | CustomCharacterModels.**json** | Tämä on pelihahmo (ja hahmogalleria) |
-| pilvi | klaani | RaidGameRoomModels.**json** | Tämä on huone tai pelikenttä |
+| peli | | FurnitureModelLoader.**cs** | Tämä on `huonekalu` |
+| pilvi | pelaaja | CustomCharacterModels.**json** | Tämä on `pelihahmo` (ja hahmogalleria) |
+| pilvi | klaani | RaidGameRoomModels.**json** | Tämä on huone tai `pelikenttä` |
 | pilvi | klaani | InventoryItems.**json** | Klaanin varastossa olevat huonekalut |
 | pelaaja | laite | [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) | Pelaajan paikalliset asetukset |
 
