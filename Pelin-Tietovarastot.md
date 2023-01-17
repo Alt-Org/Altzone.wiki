@@ -2,11 +2,9 @@ Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 
 | Nimi | Sijainti | Käyttötarkoitus |
 | :--- | :------- | :-------------- |
-
 | X | CharacterModelLoader.cs | X |
 | X | ClanModelLoader.cs | X |
 | X | FurnitureModelLoader.cs | X |
-
 | X | CustomCharacterModels.json | X |
 | X | RaidGameRoomModels.json | X |
 | X | InventoryItems.json | X |
