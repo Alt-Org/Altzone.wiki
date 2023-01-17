@@ -1,8 +1,8 @@
-Koitetaan kirjata tähän pelin käyttämät tietovarastot.
+Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 
 | Nimi | Sijainti | Käyttötarkoitus |
 | :--- | :------- | :-------------- |
-| X | X | X |
+| X | CustomCharacterModels.json | X |
 | X | X | X |
 | X | X | X |
 | X | X | X |
