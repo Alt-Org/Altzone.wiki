@@ -2,7 +2,7 @@ Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 
 | Käsite | Sijainti | omistaja | Varasto | Käyttötarkoitus | Koodiluokka |
 | :----- | :------- | :------- | :------ | :-------------- | :---------- |
-| Pelaaja | pilvi laite | pelaaja | --- | Pelaajan ominaisuudet ja omaisuus pelissä | --- |
+| Pelaaja | pilvi laite | pelaaja | --- | Pelaajan ominaisuudet, omaisuus jne. | --- |
 | Pelihahmo | pilvi laite | pelaaja | CustomCharacterModels .**json** | Pelaajan omistamat pelihahmot (hahmogalleria) | [ICustomCharacterModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICustomCharacterModel.cs) |
 | Klaani | pilvi | klaani | ClanModelLoader .**cs** | Klaanin perustiedot (ja jäsenet) | [ClanModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ClanModel.cs) |
 | Huone | pilvi | klaani | RaidGameRoomModels .**json** | Klaanin omistamat huoneet (pelikentät) | [RaidGameRoomModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/RaidGameRoomModel.cs) |
