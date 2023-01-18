@@ -2,6 +2,7 @@ Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 
 | Käsite | Sijainti | omistaja | Varasto | Käyttötarkoitus | Koodiluokka |
 | :----- | :------- | :------- | :------ | :-------------- | :---------- |
+| Pelaaja | x | x | x | x | x |
 | Defenssiluokka | peli | peli | CharacterModelLoader .**cs** | Pelissä olevat defenssiluokat | [CharacterClassModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/CharacterClassModel.cs) |
 | Klaani | pilvi | klaani | ClanModelLoader .**cs** | Klaanin perustiedot (ja jäsenet) | [ClanModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ClanModel.cs) |
 | Huonekalu | peli | peli | FurnitureModelLoader .**cs** | Pelissä olevat huonekalut | [FurnitureModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/FurnitureModel.cs) |
