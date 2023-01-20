@@ -6,9 +6,9 @@ Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 | Pelihahmo | pilvi laite | pelaaja | CustomCharacterModels .**json** | Pelaajan omistamat pelihahmot (hahmogalleria) | [ICustomCharacterModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICustomCharacterModel.cs) |
 | Klaani | pilvi | klaani | ClanModelLoader .**cs** | Klaanin perustiedot (ja jäsenet) | [IClanModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IClanModel.cs) |
 | Huone | pilvi | klaani | RaidGameRoomModels .**json** | Klaanin omistamat huoneet (pelikentät) | [RaidGameRoomModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/RaidGameRoomModel.cs) |
-| Varasto | pilvi | klaani | InventoryItems .**json** | Klaanin varastossa olevat huonekalut | [InventoryItem](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/InventoryItem.cs) |
-| Huonekalu | peli | peli | FurnitureModelLoader .**cs** | Pelissä olevat huonekalut | [FurnitureModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/FurnitureModel.cs) |
-| Defenssiluokka | peli | peli | CharacterModelLoader .**cs** | Pelissä olevat defenssiluokat | [CharacterClassModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/CharacterClassModel.cs) |
+| Varasto | pilvi | klaani | InventoryItems .**json** | Klaanin varastossa olevat huonekalut | [IInventoryItem](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IInventoryItem.cs) |
+| Huonekalu | peli | peli | FurnitureModelLoader .**cs** | Pelissä olevat huonekalut | [IFurnitureModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IFurnitureModel.cs) |
+| Defenssiluokka | peli | peli | CharacterModelLoader .**cs** | Pelissä olevat defenssiluokat | [ICharacterClassModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICharacterClassModel.cs) |
 | Asetukset | laite | pelaaja | [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) | Pelaajan paikalliset asetukset | [IPlayerSettings](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Config/IPlayerSettings.cs) |
 
 Jos Varasto on tiedoston nimi niin tiedosto on talletettu pelaajan laitteelle ko. nimellä [Application.persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) hakemistoon.  
