@@ -4,7 +4,7 @@ Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 | :----- | :------- | :------- | :------ | :-------------- | :---------- |
 | Pelaaja | pilvi laite | pelaaja | --- | Pelaajan ominaisuudet, omaisuus jne. | [IPlayerDataModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IPlayerDataModel.cs) |
 | Pelihahmo | pilvi laite | pelaaja | CustomCharacterModels .**json** | Pelaajan omistamat pelihahmot (hahmogalleria) | [ICustomCharacterModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICustomCharacterModel.cs) |
-| Klaani | pilvi | klaani | ClanModelLoader .**cs** | Klaanin perustiedot (ja jäsenet) | [ClanModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ClanModel.cs) |
+| Klaani | pilvi | klaani | ClanModelLoader .**cs** | Klaanin perustiedot (ja jäsenet) | [IClanModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IClanModel.cs) |
 | Huone | pilvi | klaani | RaidGameRoomModels .**json** | Klaanin omistamat huoneet (pelikentät) | [RaidGameRoomModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/RaidGameRoomModel.cs) |
 | Varasto | pilvi | klaani | InventoryItems .**json** | Klaanin varastossa olevat huonekalut | [InventoryItem](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/InventoryItem.cs) |
 | Huonekalu | peli | peli | FurnitureModelLoader .**cs** | Pelissä olevat huonekalut | [FurnitureModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/FurnitureModel.cs) |
