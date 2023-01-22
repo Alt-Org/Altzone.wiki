@@ -1,5 +1,13 @@
 ### Avoimia Asioita
 
+Meillä on tälle hetkellä kaksi `TestData` hakemistoa! Olisi selkeämpää jos niitä olisi vain yksi jolloin tietää missä on ajantasalla olevat tiedot.
+
+Pelin varsinaista ensimmäistä käynnistystä varten tarvitaan osa `TestData` hakemiston tiedostoista omassa "_ProductionData_" hakemistossa.  
+Näihin kuuluu 
+* kaikki pelin staattiset `model` määrittelyt jos ne on laitettu esim. JSON tiedostoihin
+* pelin aloituksessa tarvittavat muut tiedostot esim. pelaajan paikallisen tilan osalta jos tiedostoja ei luoda lennossa (tyhjänä/kovakoodattuna)
+
+Suunnitelma/määrittely miten peli käynistyy ja miten pelin käynistyminen näkyy itse pelaajalle puuttuu.
 
 ### Pelin Käynnistäminen Ensimmäisellä Kerralla
 Peli tarvitsee toimiakseen **[[Pelin Tietovarastot]]**, joista osa luodaan pelaajan laitteelle ensimmäisellä käynnistyskerralla:
