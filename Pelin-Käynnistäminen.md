@@ -1,3 +1,6 @@
+### Avoimia Asioita
+
+
 ### Pelin Käynnistäminen Ensimmäisellä Kerralla
 Peli tarvitsee toimiakseen **[[Pelin Tietovarastot]]**, joista osa luodaan pelaajan laitteelle ensimmäisellä käynnistyskerralla:
 1) `CustomCharacterModels.json`
@@ -5,3 +8,15 @@ Peli tarvitsee toimiakseen **[[Pelin Tietovarastot]]**, joista osa luodaan pelaa
 3) `RaidGameRoomModels.json`
 
 Nämä tiedostot sijaitsevat meillä [TestData](https://github.com/Alt-Org/Altzone/tree/main/TestData) hakemistossa ja ne kopioidaan pelaajan laitteelle [Application.persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) hakemistoon. Kopioinnin hoitaa **[[BootLoader]]**.
+
+### Pelin Käynnistäminen Normaalisti
+
+Pelin normaali käynnistäminen voidaan tehdä kun kaikki edellytykset (pelin ajonaikaiselle ympäristölle) on olemassa.
+
+#### Vaatimukset Pelin Ajonaikaiselle Ympäristölle 
+
+Peli voidaan suunnitella [KISS-periaatteen](https://fi.wikipedia.org/wiki/KISS-periaate) mukaan jolloin peli ei suotu käynnistymään jos kaikki vaatumkset pelin ajonaikaiselle ympäristölle eivät täyty.  
+Tämähän on helppo toteuttaa mutta aika tylyä itse pelaajan näkökulmasta.
+
+Toinen vaihtoehto on että peli käynnistyy mutta ne toiminnot jotka eivät ole käytettävissä (esim. verkko- tms. muun ongelman takia) on estetty ja merkitty "ei käytettävissä".  
+Tämä on jo paljon haastavampaa koska käyttöliittymän täytyy osata adaptoitua toimintojen käytettävyyden mukaan. Tämä koskee lähinnä verkosta riippuvaisia palveluita.
