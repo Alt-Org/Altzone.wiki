@@ -30,7 +30,7 @@ Hienoa, nyt fontin pitäisi olla valmis käytettävissä! :)
 
 ### Kansion sisällön viimeistely
 
-Unity todennäköisesti luo uuden fontti assetin samaan kansioon, missä .tff/.otf sijaitsee. Suositeltavaa siirtää tämä Font Asset Assets=>TextMeshPro=>Resources=>Fonts&Materials alle oman nimiseen kansioon.
+Unity todennäköisesti luo uuden fontti assetin samaan kansioon, missä .tff/.otf sijaitsee. Suositeltavaa siirtää tämä fontti assetti Assets=>TextMeshPro=>Resources=>Fonts&Materials alle oman nimiseen kansioon.
 
 ![Fontti esimerkki 2](https://user-images.githubusercontent.com/103247122/214369986-5a194b99-fc0a-40b9-8f5c-af47e295464a.PNG)
 
