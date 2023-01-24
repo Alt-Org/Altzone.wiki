@@ -14,9 +14,9 @@ Unity -> Käytetään tekstin komponentina TextMesh Pro:ta, Huom. EI Legacy Text
 ### Fontin lisääminen hakemistoon
 Formaatti - Type True Font (.tff) tai Open Type Font (.otf)
 
-Jos kyseessä on netistä ladattu fontti niin ennen fontin lataamista tarkista sen käyttöehdot! Mieluiten CC0 lisenssi tai Free for Commercial Use.
+Jos kyseessä on netistä ladattu fontti niin ennen fontin lataamista tarkista sen käyttöehdot! **Ehdottomasti** CC0 lisenssi tai Free for Commercial Use.
 
-Uudet fontit lisätään Unity projektiin alustavasti kansioon Assets => TextMesh Pro => Fonts, johon fontille nimetään oman niminen kansio. Lisääminen tapahtuu raahaamalla fontti tiedoston kansioon. Jos ladatun fontin mukana tuli OFL-dokumentti lisääthän sen myös fontin kanssa kansioon.
+Uudet fontit lisätään Unity projektiin alustavasti kansioon Assets => TextMesh Pro => Fonts, johon fontille nimetään oman niminen kansio. Lisääminen tapahtuu raahaamalla fontti tiedoston kansioon. Jos ladatun fontin mukana tuli OFL-dokumentti lisääthän sen myös fontin kanssa kansioon. HUOM! Sama koskee lisenssitiedostoa!
 
 ### Fontin käyttöön otto
 
