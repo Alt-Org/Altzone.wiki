@@ -18,6 +18,13 @@ Jos Varasto on C# kooditiedoston nimi, niin tiedot luodaan (väliaikaisesti) ko.
 
 Testejä varten on olemassa [TestData](https://github.com/Alt-Org/Altzone/tree/main/TestData) hakemisto johon voi laittaa testauksessa tarvittavia tiedostoja.
 
+### Pelin assetit
+
+| Nimi | Selitys |
+| :--- | :------- |
+| Pelihahmo | Pelihahmon prefabit voivat sijaita missä tahansa ja ne kytketään pelin tietovarastoihin Assets/Altzone/Resources/GameSettings/PlayerPrefabs ScriptableObject assetin kautta |
+| Huonekalu | Huonekalujen prefabit talletetaan kansioon Assets/Altzone/Resources/Prefabs/Furniture halutulla nimellä |
+
 ### Tietovarastot ja pelin assetit
 
 Jotkin tietovarastojen tiedot kytketään pelissä mukana tuleviin assetteihin (tyypillisesti prefab) jotta käyttöliittymässä voidaan näyttää tietovarastojen tietoja eri tarkoituksiin.
