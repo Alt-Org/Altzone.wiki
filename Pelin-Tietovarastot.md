@@ -1,5 +1,7 @@
 Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 
+### Tietovarastot
+
 | Käsite | Sijainti | omistaja | Varasto | Käyttötarkoitus | Koodiluokka |
 | :----- | :------- | :------- | :------ | :-------------- | :---------- |
 | Pelaaja | pilvi laite | pelaaja | --- | Pelaajan ominaisuudet, omaisuus jne. | [IPlayerDataModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IPlayerDataModel.cs) |
@@ -15,3 +17,9 @@ Jos Varasto on tiedoston nimi niin tiedosto on talletettu pelaajan laitteelle ko
 Jos Varasto on C# kooditiedoston nimi, niin tiedot luodaan (väliaikaisesti) ko. luokassa.
 
 Testejä varten on olemassa [TestData](https://github.com/Alt-Org/Altzone/tree/main/TestData) hakemisto johon voi laittaa testauksessa tarvittavia tiedostoja.
+
+### Tietovarastot ja pelin assetit
+
+Jotkin tietovarastojen tiedot kytketään pelissä mukana tuleviin assetteihin (tyypillisesti prefab) jotta käyttöliittymässä voidaan näyttää tietovarastojen tietoja eri tarkoituksiin.
+
+Tällä hetkellä meillä on [GameSettings](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Config/GameConfig.cs) asetuksissa esimerkkinä kaksi vaihtoehtoista tapaa tehdä tämä kytkentä.
