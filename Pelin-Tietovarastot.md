@@ -23,3 +23,7 @@ Testejä varten on olemassa [TestData](https://github.com/Alt-Org/Altzone/tree/m
 Jotkin tietovarastojen tiedot kytketään pelissä mukana tuleviin assetteihin (tyypillisesti prefab) jotta käyttöliittymässä voidaan näyttää tietovarastojen tietoja eri tarkoituksiin.
 
 Tällä hetkellä meillä on [GameSettings](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Config/GameConfig.cs) asetuksissa esimerkkinä kaksi vaihtoehtoista tapaa tehdä tämä kytkentä.
+
+`PlayerPrefabs` luokassa on taulukko johon Editorissa raahataan halutut prefabit haluttuun paikkaan. Tällöin koodin tai muun konfiguraation pitää tietää oikea **taulukon indeksi** kun se pyytää halutun assetin, tässä tapauksessa pelihahmon prefabin Battle pelin pelaamista varten. Tämä tieto (indeksi) on laitettu `ICustomCharacterModel` rajapinnan PlayerPrefabId kenttään.
+
+`FurnitureModel` luokassa kytkentä model objektin ja halutun assetin välillä tehdään **prefabin nimellä**. FurnitureModel itse osaa ladata oman assettinsa, tässä tapauksessa huonekalun prefabin sen näyttämistä varten.
