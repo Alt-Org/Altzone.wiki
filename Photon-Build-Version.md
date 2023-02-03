@@ -7,5 +7,6 @@ Tällä hetkellä oletuksena käytetään pelin versiota ([Application.version](
 ### Paikallinen testaus
 
 Paikallista (tai rajoitettua) testausta varten peliin voi lisätä `Resources` kansioon LocalDevConfig assetin (ScriptableObject) jonka nimi on "_LocalDevConfig_".  
-Menu Assets->Create->ALT-Zone->LocalDevConfig tekee sen.  
+Menu Assets->Create->ALT-Zone->LocalDevConfig tekee sen.
+
 Täällä on kenttä `Photon Version Override` johon voi asettaa haluamansa versiotekstin jolla voi erottaa tämän testauksen muista pelaajista tai testaajista.
