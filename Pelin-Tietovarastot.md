@@ -15,7 +15,7 @@ Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 | Asetukset | laite | pelaaja | [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) | Pelaajan paikalliset asetukset | [IPlayerSettings](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Config/IPlayerSettings.cs) |
 
 Jos Varasto on tiedoston nimi niin tiedosto on talletettu pelaajan laitteelle ko. nimellä [Application.persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) hakemistoon.  
-Jos Varasto on C# kooditiedoston nimi, niin tiedot luodaan (väliaikaisesti) ko. luokassa.
+Jos Varasto on C# kooditiedoston nimi, niin tiedot on kovakoodattu ja luodaan (väliaikaisesti) ko. luokassa.
 
 Testejä varten on olemassa [TestData](https://github.com/Alt-Org/Altzone/tree/main/TestData) hakemisto johon voi laittaa testauksessa tarvittavia tiedostoja.
 
