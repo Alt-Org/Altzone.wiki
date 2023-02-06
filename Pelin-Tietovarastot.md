@@ -5,11 +5,11 @@ Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 | Käsite | Sijainti | omistaja | Varasto | Käyttötarkoitus | Koodiluokka |
 | :----- | :------- | :------- | :------ | :-------------- | :---------- |
 | Pelaaja | pilvi laite | pelaaja | --- | Pelaajan ominaisuudet, omaisuus jne. | [IPlayerDataModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IPlayerDataModel.cs) |
-| Pelihahmo | pilvi laite | pelaaja | CustomCharacterModels .**json** | Pelaajan omistamat pelihahmot (hahmogalleria) | [ICustomCharacterModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICustomCharacterModel.cs) |
+| Pelihahmo | pilvi laite | pelaaja | PlayerCustomCharacterModels .**json** | Pelaajan omistamat pelihahmot (hahmogalleria) | [ICustomCharacterModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICustomCharacterModel.cs) |
 | Huone | pilvi laite | pelaaja | PlayerGameRoomModels .**json** | Pelaajan luomat huoneet (pelikentät) | [IRaidGameRoomModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IRaidGameRoomModel.cs) |
 | Klaani | pilvi | klaani | ClanModelLoader .**cs** | Klaanin perustiedot (jäsenet, äänestykset, jne.) | [IClanModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IClanModel.cs) |
-| Huone | pilvi | klaani | ClanGameRoomModels .**json** | Klaanin omistamat huoneet (pelikentät) | [IRaidGameRoomModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IRaidGameRoomModel.cs) |
-| Varasto | pilvi | klaani | InventoryItems .**json** | Klaanin varastossa olevat huonekalut | [IInventoryItem](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IInventoryItem.cs) |
+| Huone | pilvi | klaani | GameClanGameRoomModels .**json** | Klaanin omistamat huoneet (pelikentät) | [IRaidGameRoomModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IRaidGameRoomModel.cs) |
+| Varasto | pilvi | klaani | GameInventoryItems .**json** | Klaanin varastossa olevat huonekalut | [IInventoryItem](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IInventoryItem.cs) |
 | Huonekalu | peli | peli | FurnitureModelLoader .**cs** | Pelissä olevat huonekalut | [IFurnitureModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IFurnitureModel.cs) |
 | Defenssiluokka | peli | peli | CharacterModelLoader .**cs** | Pelissä olevat defenssiluokat | [ICharacterClassModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICharacterClassModel.cs) |
 | Asetukset | laite | pelaaja | [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) | Pelaajan paikalliset asetukset | [IPlayerSettings](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Config/IPlayerSettings.cs) |
