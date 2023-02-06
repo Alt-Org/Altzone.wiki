@@ -1,0 +1,1 @@
+Tälle sivulle yleiset ohjeet Pelin Buildaamiseksi.
