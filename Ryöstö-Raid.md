@@ -15,8 +15,10 @@ Pelissä käytettävät huonekalut voi lukea: Storefront.Get().GetAllFurnitureMo
 Jokainen huonekalu tietää mikä on sen oman prefabin nimi: FurnitureModel.PrefabName.  
 Huonekalun voi instantioida peliin:
 
-            var model = _store.GetFurnitureModel(1);
-            var gameObject = model.Instantiate(null);
+            var id = 1;
+            var model = await Store.GetClanGameRoomModel(id);
+            var position = new Vector3(1f, 1f, 0);
+            var gameObject = FurnitureModel.Instantiate(model, position, Quaternion.identity);
 
 Huonekalujen prefabit talletetaan `Resources/Prefabs/Furniture` kansioon jotta ne voidaan ladata ohjelmallisesti ajan aikana.  
 Tämän kansion nimi on vaihdettavissa `GameSettings/Constants/Furniture Prefab Folder` asetuksesta.
