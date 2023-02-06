@@ -23,8 +23,8 @@ Testejä varten on olemassa [TestData](https://github.com/Alt-Org/Altzone/tree/m
 
 | Nimi | Selitys |
 | :--- | :------- |
-| Pelihahmo | Pelihahmon prefabit voivat sijaita missä tahansa ja ne kytketään pelin tietovarastoihin Assets/Altzone/Resources/GameSettings/PlayerPrefabs ScriptableObject assetin kautta |
-| Huonekalu | Huonekalujen prefabit talletetaan kansioon Assets/Altzone/Resources/Prefabs/Furniture halutulla nimellä |
+| Pelihahmo | Pelihahmon prefabit voivat sijaita missä tahansa ja ne kytketään pelin tietovarastoihin Assets/Altzone/Resources/[GameSettings](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Config/ScriptableObjects/GameSettings.cs)/PlayerPrefabs luokan kautta |
+| Huonekalu | Huonekalujen prefabit talletetaan kansioon Assets/Altzone/Resources/Prefabs/[Furniture](https://github.com/Alt-Org/Altzone/tree/main/Assets/Altzone/Resources/Prefabs/Furniture) halutulla nimellä |
 
 ### Tietovarastot ja pelin assetit
 
