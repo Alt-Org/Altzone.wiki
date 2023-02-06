@@ -6,11 +6,10 @@ Testidataa löytyy: [TestData\ClanGameRoomModels.json](https://github.com/Alt-Or
 
 Tuotantodatan hakemisto on `Application.persistentDataPath` hakemistossa nimellä `ClanGameRoomModels.json`.
 
-Testidatan voi kopioida tuotantoon UNITY->Window->ALT-Zone->Game Debug->Models->Copy Raid Game Room Models.
-
 #### Huonekalut
 
-Huom! Varsinaista paikkaa ja kirjanpitoa huonekaluille ei ole olemassa. Tällä hetkellä ladataan muutama kovakoodattu huonekalu ilman että niillä kaikilla olisi prefab olemassa.
+Huom! Varsinaista paikkaa ja kirjanpitoa huonekaluille ei ole olemassa. Tällä hetkellä ladataan muutama kovakoodattu huonekalu ilman että niillä kaikilla olisi prefab olemassa.  
+[Pelin Tietovarastot](https://github.com/Alt-Org/Altzone/wiki/Pelin-Tietovarastot) sivulla on lisätietoja tästä aiheesta.
 
 Pelissä käytettävät huonekalut voi lukea: Storefront.Get().GetAllFurnitureModels() jne.  
 Jokainen huonekalu tietää mikä on sen oman prefabin nimi: FurnitureModel.PrefabName.  
