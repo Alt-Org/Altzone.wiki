@@ -2,9 +2,9 @@ Tämä on Raid minipelin kuvaus tekijöitä varten.
 
 #### Pelikentän data
 
-Testidataa löytyy: [TestData\RaidGameRoomModels.json](https://github.com/Alt-Org/Altzone/blob/main/TestData/RaidGameRoomModels.json).
+Testidataa löytyy: [TestData\ClanGameRoomModels.json](https://github.com/Alt-Org/Altzone/blob/main/TestData/ClanGameRoomModels.json).
 
-Tuotantodatan hakemisto on `Application.persistentDataPath` hakemistossa nimellä `RaidGameRoomModels.json`.
+Tuotantodatan hakemisto on `Application.persistentDataPath` hakemistossa nimellä `ClanGameRoomModels.json`.
 
 Testidatan voi kopioida tuotantoon UNITY->Window->ALT-Zone->Game Debug->Models->Copy Raid Game Room Models.
 
