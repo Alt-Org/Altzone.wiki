@@ -1,0 +1,1 @@
+Tähän tulee miten Battle peli käynnistetään eli pelaajat pääsevät pelaaman sitä tavalla tai toisella.
