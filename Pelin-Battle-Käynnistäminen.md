@@ -25,7 +25,7 @@ Vanhassa Battle0:ssa oli seuraavat managerit:
 
 Tämän lisäksi pelin käynnistämistä ja testaamista varten oli `StartTheBallTest`, `TeamDriverTest` ja `UiEventListenerTest` jotka osasivat laittaa lingon ja pallon peliin haluttaessa.
 
-Sanoisin että BallManager oli nimenä vähän liioitteleva, ehkä handler olisi paremmin kuvannut roolia pelissä.
+Sanoisin että BallManager oli nimenä vähän liioitteleva, ehkä handler olisi paremmin kuvannut tätä roolia toteutuksessa.
 
 Asioita jotka voisivat olla riittävän isoja vaatiakseen oman managerin voisi olla:
 
