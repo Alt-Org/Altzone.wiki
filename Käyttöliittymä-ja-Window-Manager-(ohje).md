@@ -28,7 +28,7 @@ Jokaisessa levelissä on hyvä olla `DefaultWindow` komponentti jotta levelin en
 
 ### NaviButton
 
-`NaviButton` komponentin avulla voidaan määrittää minkä ikkunan nappula avaan kun sitä painetaan.  
+`NaviButton` komponentin avulla voidaan määrittää minkä ikkunan nappula avaa kun sitä painetaan.  
 NaviButton vaatii UNITY `Button` komponentin toimiakseen.
 
 ### BackButton
