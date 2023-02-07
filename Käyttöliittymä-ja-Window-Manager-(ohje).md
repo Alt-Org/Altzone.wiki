@@ -33,7 +33,7 @@ NaviButton vaatii UNITY `Button` komponentin toimiakseen.
 
 ### BackButton
 
-`BackButton` komponentin avulla siirrytään takaisin edelliseen ikkunaan (tarvitsematta tietää mikjä se on).  
+`BackButton` komponentin avulla siirrytään takaisin edelliseen ikkunaan (tarvitsematta tietää mikä se on).  
 NaviButton vaatii UNITY `Button` komponentin toimiakseen.
 
 ### MenuUi
