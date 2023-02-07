@@ -22,6 +22,9 @@ Vanhassa Battle0:ssa oli seuraavat managerit:
   PlayerManager : MonoBehaviour, IPlayerManager
   BallManager : MonoBehaviourPunCallbacks, IBallManager, IBallCollision, IPunObservable
 ~~~~
+
+Tämän lisäksi pelin käynnistämistä ja testaamista varten oli `StartTheBallTest`, `TeamDriverTest` ja `UiEventListenerTest` jotka osasivat laittaa lingon ja pallon peliin haluttaessa.
+
 Sanoisin että BallManager oli nimenä vähän liioitteleva, ehkä handler olisi paremmin kuvannut roolia pelissä.
 
 Asioita jotka voisivat olla riittävän isoja vaatiakseen oman managerin voisi olla:
