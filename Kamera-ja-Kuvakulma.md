@@ -1,8 +1,8 @@
 Tähän sivulle voi koota tietoja ja asioita jotka vaikuttavat kuinka jokainen _pelaaja_ näkee pelin omasta _näkökulmastaan_.  
 Tämä on kuvattu PELISUUNNITELMAsssa tarkemmin.  
-Tähän kerätään ne tiedot joita pelisuunnitelijat ja koodarit tarvitsevat.
+Tähän kerätään ne tiedot joita pelisuunnittelijat ja koodarit tarvitsevat.
 
-UI koostuu kahdenlaisista ruuduista, niissä joissa kuvasuhde on vapaa ja niissä joissa kuvasuhde on pakotettu 9:16 jotta kaikki pelajjat näkevät pelin asiat samalla tavalla riippumatta laitteen kuvasuhteesta.
+UI koostuu kahdenlaisista ruuduista, niissä joissa kuvasuhde on vapaa ja niissä joissa kuvasuhde on pakotettu 9:16 jotta kaikki pelaajat näkevät pelin asiat samalla tavalla riippumatta laitteen kuvasuhteesta.
 
 ### Vapaa kuvasuhde
 
