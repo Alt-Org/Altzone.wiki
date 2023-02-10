@@ -15,3 +15,9 @@ Battle ja Raid pelit käyttävät 9:16 kuvasuhdetta ja tämä alueen ulkopuolell
 ### Pelaajan kuvakulma
 
 Battle ja Raid pelit näyttävät jokaiselle pelaajalle pelin siten että hän ja hänen joukkue ovat aina alareunassa ja kaikki pelin asiat on käännetty siten että jokainen pelaaja kokee pelin samalla tavalla pelipaikasta tai joukkueesta riippumatta.
+
+#### Yhteinen toiminnallisuus ja prefabit
+
+#### Battle erityispiirteet
+
+#### Raid erityispiirteet
