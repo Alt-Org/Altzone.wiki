@@ -10,7 +10,7 @@ Kaikki muut paitsi Battle ja Raid pelit käyttävät vapaata kuvasuhdetta.
 
 ### Pakotettu kuvasuhde
 
-Battle ja Raid pelit käyttävät 9:16 kuvasuhdetta ja tämä alueen ulkopuiolelle piirretään mustat palkit.
+Battle ja Raid pelit käyttävät 9:16 kuvasuhdetta ja tämä alueen ulkopuolelle piirretään mustat palkit.
 
 ### Pelaajan kuvakulma
 
