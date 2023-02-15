@@ -10,7 +10,7 @@ Kaikki muut paitsi Battle ja Raid pelit käyttävät vapaata kuvasuhdetta.
 
 ### Pakotettu kuvasuhde
 
-Battle ja Raid pelit käyttävät 9:16 kuvasuhdetta ja tämä alueen ulkopuolelle piirretään mustat palkit.
+Battle ja Raid pelit käyttävät 9:16 kuvasuhdetta ja tämän alueen ulkopuolelle piirretään mustat palkit ([letter box tai pillar box](https://hdontap.com/index.php/%20knowledge_base/detail/letterboxing-and-pillarboxing#:~:text=Letterboxing%20occurs%20when%20the%20width,to%20avoid%20any%20black%20bars.)).
 
 ### Pelaajan kuvakulma
 
