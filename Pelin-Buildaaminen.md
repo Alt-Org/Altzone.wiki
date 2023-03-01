@@ -16,6 +16,8 @@ Pelin versionuemro laitetaan normaalisti UNITY Editorista käsin.
 
 Build scriptit lisäävät pelin "_Photon_" versionumeroon Android "_Bundle Version Code_" arvon jotta buildatut pelit pysyvät keskenään yhteensopivina jos koodiin tai pelin logiikkaan on tehty muutoksia. Muutokset talletetaan `BundleVersionCode.cs` tiedostoon joka on hyvä pitää versionhallinnassa.
 
+Tämä käytäntö voidaan muuttaa siinä vaiheessa kun tulee tarvetta hallita versionumerointia paremmin.
+
 ### Erityiset ohjeet
 
 * [Android-Build](https://github.com/Alt-Org/Altzone/wiki/Android-Build)
