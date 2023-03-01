@@ -10,6 +10,12 @@ Tuetut PLATFORM arvot ovat: **Android** (Google Play, aab), **Win64** (Windows, 
 
 Huomio! UNITY versiopäivityksen jälkeeen build skripti on luotava uudestaan jotta se osaa käyttää oikeata UNITY versiota.
 
+### Pelin versionumerointi
+
+Pelin versionuemro laitetaan normaalisti UNITY Editorista käsin.
+
+Build scriptit lisäävät pelin "_Photon_" versionumeroon Android "_Bundle Version Code_" arvon jotta buildatut pelit pysyvät keskenään yhteensopivina jos koodiin tai pelin logiikkaan on tehty muutoksia. Muutokset talletetaan `BundleVersionCode.cs` tiedostoon joka on hyvä pitää versionhallinnassa.
+
 ### Erityiset ohjeet
 
 * [Android-Build](https://github.com/Alt-Org/Altzone/wiki/Android-Build)
