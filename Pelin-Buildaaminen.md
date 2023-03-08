@@ -1,5 +1,11 @@
 Tälle sivulle yleiset ohjeet Pelin Buildaamiseksi.
 
+### Buildaaminen
+
+Buildin voi ajaa tarvittaessa niin monta kertaa kuin haluaa ilman että se vaikutttaa muuhun kuin buildin lopputulokseen.  
+Jos build epäonistuu niin m_Build_**PLATFORM**.log nimisessä tiedostossa on buildin 'raportti' josta voi koittaa katsoa miksi buildi ei onistunut.  
+Ensimmäinen edellytys on tietysti että peli voi käynistää UNITY Editorissa että se on mahdollista buildata.
+
 Peli buildataan komentoriviltä.  
 1. Komentorivi build skripti jolla build tehdään luodaan UNITY Editorista menukomennolla: `Window->ALT-Zone->Build->Create Build Script`.
 2. UNITY Editori pitää sulkea tämän jälkeen jotta buildin voi tehdä.
@@ -7,7 +13,7 @@ Peli buildataan komentoriviltä.
 
 Tuetut PLATFORM arvot ovat: **Android** (Google Play, aab), **Win64** (Windows, exe) ja **WebGL** (selain, vaatii web serverin).
 
-Buildin tulos luodaan projektin kotihakemistoon nimellä build**PLATFORM**.
+**Buildin lopputulos** luodaan projektin kotihakemistoon nimellä `build<PLATFORM>`.
 
 Huomio! UNITY versiopäivityksen jälkeeen build skripti on luotava uudestaan jotta se osaa käyttää oikeata UNITY versiota.
 
