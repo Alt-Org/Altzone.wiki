@@ -1,3 +1,7 @@
+**HUOMIO!**
+Tämä sivu on osittain vanhentunut WebGL yhteensopivuusmuutosten takia.  
+Käsitemalli on suunnilleen samanlainen, lähinnä jotain nimiöä on saattanut vaihtua paremmin asiaa kuvaaviksi.
+
 Tästä kuvataan Battle pelihahmoa ja sen toteutusta sekä riippuvuudet pelihahmon malleista (model).  
 Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikka ja säännöt on kuvattu toisaalla.  
 _Huomaa että luokan nimeä käytetään horjuvasti ilman isoa **I** kirjainta tai sen kanssa. Iso I viittaa sanaan **Interface**._
