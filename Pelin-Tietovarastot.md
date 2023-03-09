@@ -1,5 +1,10 @@
 Koitetaan kirjata tähän pelin käyttämät fyysiset tietovarastot.
 
+### WebGL yhteensopivuus refaktorointi
+
+WebGL yhteensopivuus rajoittaa/tarkoittaa että  'rinnakkaiset' ja/tai 'asynkroniset' asiat on hoidettava joko [StartCoroutine](https://docs.unity3d.com/ScriptReference/MonoBehaviour.StartCoroutine.html) tai callback tyyliin.  
+Tällä hetkellä suurin osa tietovarastoista on tämän takia 'rikki'.
+
 ### Tietovarastot
 
 | Käsite | Sijainti | omistaja | Varasto | Käyttötarkoitus | Koodiluokka |
