@@ -1,6 +1,6 @@
 **HUOMIO!**
 Tämä sivu on osittain vanhentunut WebGL yhteensopivuusmuutosten takia.  
-Käsitemalli on suunnilleen samanlainen, lähinnä jotain nimiöä on saattanut vaihtua paremmin asiaa kuvaaviksi.
+Käsitemalli on suunnilleen samanlainen, lähinnä jotain nimiä/tietotyyppejä on saattanut vaihtua paremmin asiaa kuvaaviksi.
 
 Tästä kuvataan Battle pelihahmoa ja sen toteutusta sekä riippuvuudet pelihahmon malleista (model).  
 Nämä ovat puhtaasti tiedon talletusta varten joten näiden käsittelyn logiikka ja säännöt on kuvattu toisaalla.  
