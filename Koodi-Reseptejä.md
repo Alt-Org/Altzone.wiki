@@ -41,8 +41,8 @@ private void OnEnable()
 }
 ````
 
-Huomaa että kaikissa tapauksissa koodin suoriruts ei ole trivaalista ylhäältä alas rivi riviltä sillä callback kutsuissa/vastauksissa osa koodista suoritetaan myöhemmin tyypillisesti kokonaan eri framella jonkin ajan päästä.  
-Samoin testi- ja tuotantoympäristöissä sekä eri alustoilla (desktop, puhelin ja selain) voi olla eroja jotka vaikuttavat koodin ajoitukseen jolloin ei voi luottaa että ajoitukset ovat aina samanlaiset kuin omassa testissä.
+Huomaa että kaikissa tapauksissa koodin suoritus ei ole trivaalia ylhäältä alas 'rivi riviltä' sillä callback vastauksissa osa koodista suoritetaan _myöhemmin_ - tyypillisesti kokonaan eri framella jonkin ajan päästä.  
+Samoin testi- ja tuotantoympäristöissä sekä eri alustoilla (desktop, puhelin ja selain) voi olla eroja jotka vaikuttavat koodin ajoitukseen jolloin ei voi luottaa että ajoitukset olisivat aina samanlaiset kuin omassa testissä.
 
 ### Photon
 
