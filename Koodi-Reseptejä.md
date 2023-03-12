@@ -1,1 +1,34 @@
-Kerätään tälle sivulle reseptejä miten tehdään kätevästi tioettyjä pieniä asioita joita tarvitaan siellä täällä mutta joiden toteutus ei ole välttämättä itsestään selvää.
+Kerätään tälle sivulle reseptejä miten tehdään kätevästi tiettyjä pieniä asioita joita tarvitaan siellä täällä mutta joiden toteutus ei ole välttämättä itsestään selvää.  
+On myös hyvä olla selvillä miten [Order of execution for event functions](https://docs.unity3d.com/Manual/ExecutionOrder.html) toimii.  
+Varsinkin OnEnable ja Start menee helposti sekaisin ja/tai niiden semantiikka unohtuu.
+
+### Photon
+
+#### PhotonNetwork.InRoom
+
+Missään levelissä ei ole 100% taattua että ollaan huoneessa kun skripti käynnistyy.
+
+### Huoneeseen liittyminen
+
+Huoneeseen liittymisen logiikka ja tarkistukset voi olla mm. tässä käänteisessä järjestyksessä:
+
+* if (PhotonNetwork.**InRoom**) -> valmista tuli, nyt ollaan huoneessa
+
+* if (PhotonNetwork.**OfflineMode**) -> tämän voi ottaa huomioon tarvittaessa
+> * PhotonNetwork.JoinRandomRoom on nopeampi ja kätevämpi testauksessa
+
+* if (ClientState.**PeerCreated** || ClientState.**Disconnected**) -> Photon on valmis luomaan yhteyden
+> * PhotonNetwork.NickName <- tarkista että annettu
+> * PhotonNetwork.ConnectUsingSettings <- yhdistä serverille
+
+* if (ClientState.**ConnectedToMasterServer**) -> Photon on valmis liittymään Lobbyyn
+> * PhotonNetwork.JoinLobby <- yhdistä Lobbyyn
+
+Kun päästään Lobbyyn saadaan viesti:
+
+* OnJoinedLobby (testauksessa)
+> * PhotonNetwork.JoinOrCreateRoom <- testauksessa kätevää
+
+* OnJoinedLobby (tuotannossa)
+> * PhotonNetwork.AutomaticallySyncScene <- tämä pitää ottaa huomioon arkkitehtuurin suunnittelussa
+> * PhotonNetwork.CreateRoom <- luodaan halutunlainen huone
