@@ -2,6 +2,13 @@ Kerätään tälle sivulle reseptejä miten tehdään kätevästi tiettyjä pien
 On myös hyvä olla selvillä miten [Order of execution for event functions](https://docs.unity3d.com/Manual/ExecutionOrder.html) toimii.  
 Varsinkin OnEnable ja Start menee helposti sekaisin ja/tai niiden semantiikka unohtuu.
 
+### Rinnakkaisuus eli (näennäisesti) asynkroninen koodi
+
+UNITYssä voi käyttää kolme eri tapaa hoitaa rinnakkaisuus:
+* [MonoBehaviour.StartCoroutine](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
+* [Action<T> Delegate](https://learn.microsoft.com/en-us/dotnet/api/system.action-1?view=net-7.0) eli callback 'funktio'
+* [Asynchronous programming](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-scenarios) ja erityisesti [async/await pattern](https://en.wikipedia.org/wiki/Async/await) joka valitettavasti ei toimi WebGl alustalla/buildeissa.
+
 ### Photon
 
 #### PhotonNetwork.InRoom
