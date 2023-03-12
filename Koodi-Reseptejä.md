@@ -9,6 +9,38 @@ UNITYssä voi käyttää kolme eri tapaa hoitaa rinnakkaisuus:
 * [Action<T> Delegate](https://learn.microsoft.com/en-us/dotnet/api/system.action-1?view=net-7.0) eli callback 'funktio'
 * [Asynchronous programming](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-scenarios) ja erityisesti [async/await pattern](https://en.wikipedia.org/wiki/Async/await) joka valitettavasti ei toimi WebGl alustalla/buildeissa.
 
+#### Odottaminen (Coroutine)
+
+Tyypillinen tapa odottaa coroutinessa on:  
+> yield return new **WaitUntil**(() => EHTO_ON_TOSI);
+
+Esimerkiksi:  
+yield return new **WaitUntil**(() => PhotonNetwork.InRoom);
+
+#### Odottaminen (callback)
+
+Jos ollaan coroutinessa niin pattern on esim. näin:
+> PlayerData playerData = null;  
+> store.GetPlayerData(playerGuid, p => playerData = p);  
+> yield return new **WaitUntil**(() => playerData != null);
+
+Normaali esimerkki:
+````
+private void OnEnable()
+{
+    _view.Reset();
+    var gameConfig = GameConfig.Get();
+    var playerSettings = gameConfig.PlayerSettings;
+    var playerGuid = playerSettings.PlayerGuid;
+    var store = Storefront.Get();
+    store.GetPlayerData(playerGuid, playerData =>
+    {
+        _view.PlayerName = playerData?.Name ?? "Player?";
+        _view.ClanName = "Clan?";
+    });
+}
+````
+
 ### Photon
 
 #### PhotonNetwork.InRoom
