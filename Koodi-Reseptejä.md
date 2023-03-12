@@ -15,20 +15,21 @@ Huoneeseen liittymisen logiikka ja tarkistukset voi olla mm. tässä käänteise
 * if (PhotonNetwork.**InRoom**) -> valmista tuli, nyt ollaan huoneessa
 
 * if (PhotonNetwork.**OfflineMode**) -> tämän voi ottaa huomioon tarvittaessa
-> * PhotonNetwork.JoinRandomRoom on nopeampi ja kätevämpi testauksessa
+> * PhotonNetwork.`JoinRandomRoom` on nopeampi ja kätevämpi testauksessa
 
 * if (ClientState.**PeerCreated** || ClientState.**Disconnected**) -> Photon on valmis luomaan yhteyden
-> * PhotonNetwork.NickName <- tarkista että annettu
-> * PhotonNetwork.ConnectUsingSettings <- yhdistä serverille
+> * PhotonNetwork.`NickName` <- tarkista että annettu
+> * PhotonNetwork.`ConnectUsingSettings` <- yhdistä serverille
 
 * if (ClientState.**ConnectedToMasterServer**) -> Photon on valmis liittymään Lobbyyn
-> * PhotonNetwork.JoinLobby <- yhdistä Lobbyyn
+> * PhotonNetwork.`JoinLobby` <- yhdistä Lobbyyn
 
 Kun päästään Lobbyyn saadaan viesti:
 
-* OnJoinedLobby (testauksessa)
-> * PhotonNetwork.JoinOrCreateRoom <- testauksessa kätevää
+* **OnJoinedLobby** (testauksessa)
+> * PhotonNetwork.`JoinOrCreateRoom` <- testauksessa kätevää
 
-* OnJoinedLobby (tuotannossa)
-> * PhotonNetwork.AutomaticallySyncScene <- tämä pitää ottaa huomioon arkkitehtuurin suunnittelussa
-> * PhotonNetwork.CreateRoom <- luodaan halutunlainen huone
+* **OnJoinedLobby** (tuotannossa)
+> * PhotonNetwork.`AutomaticallySyncScene` <- tämä pitää ottaa huomioon arkkitehtuurin suunnittelussa
+> * PhotonNetwork.`SerializationRate` <- tällä voi mahdollisesti vaikuttaa lagiin
+> * PhotonNetwork.`CreateRoom` <- luodaan halutunlainen huone
