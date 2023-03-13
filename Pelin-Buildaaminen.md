@@ -17,6 +17,12 @@ Tuetut PLATFORM arvot ovat: **Android** (Google Play, aab), **Win64** (Windows, 
 
 Huomio! UNITY versiopäivityksen jälkeeen build skripti on luotava uudestaan jotta se osaa käyttää oikeata UNITY versiota.
 
+#### Buildin automaattinen kopinti
+
+Buildin jälkeen sen tulos voidaan automaatisesti kopioida toisen hakemistoon tarpeen mukaan.
+
+_tbd_
+
 ### Platform ja peliin mukaan otettavat levelit (scenet)
 
 Katso UNITY Editorissa menukomennolla `File->Build Settings...` että **Platform** ja **Scenes in Build** ovat oikein.
