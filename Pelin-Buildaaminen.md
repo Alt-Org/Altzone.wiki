@@ -19,7 +19,13 @@ Huomio! UNITY versiopäivityksen jälkeeen build skripti on luotava uudestaan jo
 
 #### Buildin automaattinen kopinti
 
-Buildin jälkeen sen tulos voidaan automaatisesti kopioida toisen hakemistoon tarpeen mukaan.
+Buildin jälkeen sen tulos voidaan automaatisesti kopioida toisen hakemistoon tarpeen mukaan.  
+`m_BuildScript_CopyOutput.bat` luodaan automaattisesti ainakin WebGL buildin mukana samalla kun build skripti jolla tehdään.  
+Tähän liittyy kopioinnin tuloshakemiston määrittely `m_BuildScript_CopyOutput.env` tiedoston perusteella.
+
+##### m_BuildScript_CopyOutput.env
+
+Tämä tiedosto on standardi .properties/.env tiedosto jossa on yksi määrittely mihin hakemistoon build output hakemisto kopioidaan sellaisenaan robocopy apuohjelmalla käyttäen /PURGE optiota joka poistaa tuksohakemnistosta kaikki ylimäärääiset tiedostot joita buildissa ei ole mukana.
 
 _tbd_
 
