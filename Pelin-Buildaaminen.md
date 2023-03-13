@@ -7,7 +7,8 @@ Jos build epäonistuu niin m_Build_**PLATFORM**.log nimisessä tiedostossa on bu
 Ensimmäinen edellytys on tietysti että peli voi käynistää UNITY Editorissa että se on mahdollista buildata.
 
 Peli buildataan komentoriviltä.  
-1. Komentorivi build skripti jolla build tehdään luodaan UNITY Editorista menukomennolla: `Window->ALT-Zone->Build->Create Build Script`.
+1. Komentorivi build skripti jolla build tehdään luodaan UNITY Editorista menukomennolla:  
+`Window->ALT-Zone->Build->Create Build Script`.
 2. UNITY Editori pitää sulkea tämän jälkeen jotta buildin voi tehdä.
 3. Build skripti on Windows bat tiedosto jonka nimi on muotoa `m_BuildScript_<PLATFORM>.bat` ja joka talletetaan UNITY projektin kotihakemistoon.
 
@@ -19,13 +20,13 @@ Huomio! UNITY versiopäivityksen jälkeeen build skripti on luotava uudestaan jo
 
 #### Buildin automaattinen kopinti
 
-Buildin jälkeen sen tulos voidaan automaatisesti kopioida toisen hakemistoon tarpeen mukaan.  
+Buildin jälkeen sen tulos (hakemisto) voidaan automaatisesti kopioida toisen hakemistoon alihakemistoksi tarpeen mukaan.  
 `m_BuildScript_CopyOutput.bat` luodaan automaattisesti ainakin WebGL buildin mukana samalla kun build skripti jolla tehdään.  
 Tähän liittyy kopioinnin tuloshakemiston määrittely `m_BuildScript_CopyOutput.env` tiedoston perusteella.
 
 ##### m_BuildScript_CopyOutput.env
 
-Tämä tiedosto on standardi .properties/.env tiedosto jossa on yksi määrittely mihin hakemistoon build output hakemisto kopioidaan sellaisenaan robocopy apuohjelmalla käyttäen /PURGE optiota joka poistaa tuksohakemnistosta kaikki ylimäärääiset tiedostot joita buildissa ei ole mukana.
+Tämä tiedosto on normaali [.env](https://smartmob-rfc.readthedocs.io/en/latest/2-dotenv.html) tiedosto jossa on yksi määrittely mihin hakemistoon build output hakemisto kopioidaan sellaisenaan [robocopy](https://ss64.com/nt/robocopy.html) apuohjelmalla käyttäen /PURGE optiota joka poistaa tuloshakemistosta kaikki ylimäärääräiset tiedostot joita buildin hakemistossa ei ole mukana.
 
 _tbd_
 
