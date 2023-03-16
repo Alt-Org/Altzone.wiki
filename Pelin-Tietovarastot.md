@@ -9,14 +9,14 @@ Tällä hetkellä suurin osa tietovarastoista on tämän takia 'rikki'.
 
 | Käsite | Sijainti | omistaja | Varasto | Käyttötarkoitus | Koodiluokka | Serveriluokka |
 | :----- | :------- | :------- | :------ | :-------------- | :---------- | :---------- |
-| Pelaaja | pilvi laite | pelaaja | --- | Pelaajan ominaisuudet, omaisuus jne. | [IPlayerDataModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IPlayerDataModel.cs) | --- |
+| Pelaaja | pilvi laite | pelaaja | --- | Pelaajan ominaisuudet, omaisuus jne. | [PlayerData](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/Poco/Player/PlayerData.cs) | --- |
 | Pelihahmo | pilvi laite | pelaaja | PlayerCustomCharacterModels .**json** | Pelaajan omistamat pelihahmot (hahmogalleria) | [ICustomCharacterModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICustomCharacterModel.cs) | --- |
 | Huone | pilvi laite | pelaaja | PlayerGameRoomModels .**json** | Pelaajan luomat huoneet (pelikentät) | [IRaidGameRoomModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IRaidGameRoomModel.cs) | --- |
-| Klaani | pilvi | klaani | ClanModelLoader .**cs** | Klaanin perustiedot (jäsenet, äänestykset, jne.) | [IClanModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IClanModel.cs) | IClan |
+| Klaani | pilvi | klaani | ClanModelLoader .**cs** | Klaanin perustiedot (jäsenet, äänestykset, jne.) | [ClanData](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/Poco/Clan/ClanData.cs) | IClan |
 | Huone | pilvi | klaani | GameClanGameRoomModels .**json** | Klaanin omistamat huoneet (pelikentät) | [IRaidGameRoomModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IRaidGameRoomModel.cs) | --- |
 | Varasto | pilvi | klaani | GameInventoryItems .**json** | Klaanin varastossa olevat huonekalut | [IInventoryItem](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IInventoryItem.cs) | --- |
 | Huonekalu | peli | peli | FurnitureModelLoader .**cs** | Pelissä olevat huonekalut | [IFurnitureModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/IFurnitureModel.cs) | --- |
-| Defenssiluokka | peli | peli | CharacterModelLoader .**cs** | Pelissä olevat defenssiluokat | [ICharacterClassModel](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/ICharacterClassModel.cs) | ICharacterClass |
+| Defenssiluokka | peli | peli | CharacterModelLoader .**cs** | Pelissä olevat defenssiluokat | [CharacterClass](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Model/Poco/Game/CharacterClass.cs) | ICharacterClass |
 | Asetukset | laite | pelaaja | [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) | Pelaajan paikalliset asetukset | [IPlayerSettings](https://github.com/Alt-Org/Altzone/blob/main/Assets/Altzone/Scripts/Config/IPlayerSettings.cs) | --- |
 
 Jos Varasto on tiedoston nimi niin tiedosto on talletettu pelaajan laitteelle ko. nimellä [Application.persistentDataPath](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html) hakemistoon.  
