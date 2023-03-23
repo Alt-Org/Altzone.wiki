@@ -8,7 +8,7 @@ label:KoodariValvonta is:open sort:edited board:61c0660a200fc018482b0282
 
 ### Uusimmat muutokset
 
-[Tällä](https://trello.com/search?q=is:open%20edited:14%20sort:edited%20board:61c0660a200fc018482b0282) haulla voi etsi kortit joita on editoitu viimeisen kahden viikon aikana.
+[Tällä](https://trello.com/search?q=is:open%20edited:14%20sort:edited%20board:61c0660a200fc018482b0282) haulla voi etsiä kortit joita on editoitu viimeisen kahden viikon aikana.
 
 is:open edited:14 sort:edited 
 
