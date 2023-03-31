@@ -3,8 +3,13 @@ Nykyinen Battle scene on nimeltään `30-Battle`, joka löytyy `Battle\Scenes`-h
 Monia pelin asetuksia voi säätää `Altzone\Resources`-kansiosta löytyvällä `GameSettings` -työkalulla. `GameplayArea` -prefabissa on lisää asetuksia, mm. peliruudukon koko ja pelaajien aloituspaikat.
 
 **[[Ammus ja sen liikkuminen]]**
+
 **[[Battle Pelihahmo]]**
+
 **[[Hahmon liikkuminen]]**
+
 **[[Pelikenttä]]**
+
 **[[Pelin Battle Käynnistäminen]]**
+
 **[[Player Prefab]]**
