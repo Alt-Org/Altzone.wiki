@@ -1,4 +1,4 @@
-Ammuksen prefab `SyncedBall` löytyy `Prefabs/Test`-kansiosta, ja sen toiminnallisuudesta vastaa tällä hetkellä `BallHandlerTest` ja `PickupDiamondsBall` -luokat. Ammuksen liike ja koko on rajoitettu ruudukon mukaan.
+Ammuksen prefab `SyncedBall` löytyy `Prefabs\Test`-kansiosta, ja sen toiminnallisuudesta vastaa tällä hetkellä `BallHandlerTest` ja `PickupDiamondsBall` -luokat. Ammuksen liike ja koko on rajoitettu ruudukon mukaan.
 
 `BallHandlerTest` on väliaikainen luokka, joka vastaa siitä, että ammus lähtee liikkeelle pienen viiveen jälkeen pelin alettua.
 Lisäksi luokka vastaa ammuksen törmäyksistä seiniin ja muuriin. Törmäyksen tapahduttua, törmäykselle lasketaan kulma, joka rajoitetaan `GameSettings` asetuksista löytyvään kulmaan. Ammus asetetaan ruudun keskipisteeseen ja sille annetaan uusi suunta samalla nopeudella kuin sillä oli ennen törmäystä.
