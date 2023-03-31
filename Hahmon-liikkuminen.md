@@ -38,6 +38,8 @@ Metodi `void IsWaitingToMove(bool isWaitingToMove)` jolle kerrotaan odotetaanko 
 
 Boolean `bool CanRequestMove` jolta voidaan tarkistaa saako pelaaja tehdä liikkumispyynnön. Liikkumispyyntö voidaan tehdä, mikäli pelaaja ei ole liikkeessä eikä odota vastausta aiemmin tehtyyn liikkumispyyntöön.
 
+`Update`-metodissa seurataan `PlayerActorin` etäisyyttä muihin hahmoihin ja lähetetään kääntymiskäsky `PlayerActor.SetRotation(float angle)` mikäli toinen hahmo on oman vaikutusalueen sisällä.
+
 ### GridManager
 
 Uusi rajapinta ja toteutus IGridManager vastaa tarvittavista koordinaatistomuunnoksista sekä kirjanpidosta onko ruutu vapaa vai varattu.
