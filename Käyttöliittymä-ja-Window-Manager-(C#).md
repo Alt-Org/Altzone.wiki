@@ -2,8 +2,8 @@ Käyttöliittymä ja Window Manager on tehty itse ja löytyy [MenuUi.Scripts.Win
 
 ## Käyttöliittymän protokolla ikkunan avaamiseen ja sulkemiseen
 
-Ikkuna _avataan_ sanomalla [GameObject.SetActive](https://docs.unity3d.com/ScriptReference/GameObject.html)(true).  
-Ja vastaavasti suljetaan sanomalla [GameObject.SetActive](https://docs.unity3d.com/ScriptReference/GameObject.html)(false).
+Ikkuna _avataan_ sanomalla [GameObject.SetActive](https://docs.unity3d.com/ScriptReference/GameObject.html)(`true`).  
+Ja vastaavasti _suljetaan_ sanomalla [GameObject.SetActive](https://docs.unity3d.com/ScriptReference/GameObject.html)(`false`).
 
 ## Käyttöliittymän alustus
 
