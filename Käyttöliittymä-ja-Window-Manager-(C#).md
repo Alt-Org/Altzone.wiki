@@ -1,4 +1,4 @@
-Käyttöliittymä ja Window Manager on tehty itse ja löytyy [Prg.Scripts.Common.Unity.Window](https://github.com/Alt-Org/Altzone/tree/main/Assets/Prg/Scripts/Common/Unity/Window) `namespace`n alta.
+Käyttöliittymä ja Window Manager on tehty itse ja löytyy [MenuUi.Scripts.Window](https://github.com/Alt-Org/Altzone/tree/main/Assets/MenuUi/Scripts/Window) `namespace`n alta.
 
 ## Käyttöliittymän alustus
 
