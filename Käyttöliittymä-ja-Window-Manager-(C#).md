@@ -1,5 +1,10 @@
 Käyttöliittymä ja Window Manager on tehty itse ja löytyy [MenuUi.Scripts.Window](https://github.com/Alt-Org/Altzone/tree/main/Assets/MenuUi/Scripts/Window) `namespace`n alta.
 
+## Käyttöliittymän protokolla ikkunan avaamiseen ja sulkemiseen
+
+Ikkuna _avataan_ sanomalla [GameObject.SetActive](https://docs.unity3d.com/ScriptReference/GameObject.html)(true).  
+Ja vastaavasti suljetaan sanomalla [GameObject.SetActive](https://docs.unity3d.com/ScriptReference/GameObject.html)(false).
+
 ## Käyttöliittymän alustus
 
 Käyttöliittymän alustus on tällä hetkellä määrittelemätön ja voi aiheuttaa hankaluuksia sen osalta missä järjestyksessä eri asiat alustetaan tai käynnistetään tai ovat käytettävissä.  
