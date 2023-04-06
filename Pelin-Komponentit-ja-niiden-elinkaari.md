@@ -6,8 +6,8 @@ Huomaa että `FixedUpdate`, `Update` ja `LateUpdate` ovat ehdottomasti vääriä
 | ------------- | -------------
 | "normaali"    | Jos ei ole mitään erityistä niin `Awake`, `OnEnable` ja `Start` ovat kaikki lähes samanarvoisia ja se on makuasia mitä haluaa käyttää
 | "battle/photon" | Jos komponetti joutuu synkronoimaan tilansa muiden kanssa niin `IEnumerator` `Start` lienee helpoin tapa _odottaa_ muita
-| "sub-battle" | Jos komponenti elinkaari on sellainen että se kytketään päälle ja sammutetaan usein niin `Awake`, `OnEnable` ja `OnDisable` lienee selkein
-| "ikkuna"    | Ikkunan sisällä olevalle komponentille `Awake`, `OnEnable` ja `OnDisable` on ainoa mahdollinen tapa jos komponentin täytyy olla tietoinen se ulkoisista asioista jotka saattavat muuttua ajoaikana
+| "sub-battle" | Jos komponenti elinkaari on sellainen että se kytketään päälle ja sammutetaan usein niin `Awake`, `OnEnable` + `OnDisable` lienee selkein tapa toteuttaa päällä/pois tilan hallinta
+| "ikkuna"    | Ikkunan sisällä olevalle komponentille `Awake`, `OnEnable` (+ `OnDisable`) lienee järkevin tapa jos komponentin täytyy olla tietoinen sen ulkopuolisista asioista jotka saattavat muuttua ajoaikana ikkunan sulkemisen ja uudelleen avaamisen välissä
 
 ### Update & Co.
 
