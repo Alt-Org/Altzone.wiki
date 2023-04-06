@@ -8,3 +8,31 @@ Huomaa että `FixedUpdate`, `Update` ja `LateUpdate` ovat ehdottomasti vääriä
 | "battle/photon" | Jos komponetti joutuu synkronoimaan tilansa muiden kanssa niin `IEnumerator` `Start` lienee helpoin tapa _odottaa_ muita
 | "sub-battle" | Jos komponenti elinkaari on sellainen että se kytketään päälle ja sammutetaan usein niin `Awake`, `OnEnable` ja `OnDisable` lienee selkein
 | "ikkuna"    | Ikkunan sisällä olevalle komponentille `Awake`, `OnEnable` ja `OnDisable` on ainoa mahdollinen tapa jos komponentin täytyy olla tietoinen se ulkoisista asioista jotka saattavat muuttua ajoaikana
+
+### Update & Co.
+
+Jos Update callback metodissa esiintyy **tilan** tarkistus jonka perusteella Update keskeytetään niin kyseessä on anti-pattern joka on hyvä esimerkki huonosta suunnitelusta.
+
+```
+private void Update()
+{
+    if (!isStateAllowed)
+    {
+        return;
+    }
+}
+```
+
+Jos Update callback metodissa esiintyy [UnityEngine.Object](https://docs.unity3d.com/Manual/class-Object.html) **null** tarkistus jonka perusteella Update keskeytetään niin kyseessä on anti-pattern joka on hyvä esimerkki huonosta suunnitelusta.
+
+```
+private void Update()
+{
+    if (_transform == null)
+    {
+        return;
+    }
+}
+```
+
+Samoin jos Update callback metodissa esiintyy [Object](https://docs.unity3d.com/ScriptReference/Object.html).Find tai [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html).Find alkuisia metodeita kyseessä on hyvä esimerkki huonosta suunnitelusta jos asioita ei voi etsiä tai hakea etukäteen eikä ole paikkaa mihin dynaamiset asiat rekisteröidään ja josta ne ovat haettavissa ajonaikana.
