@@ -35,4 +35,4 @@ private void Update()
 }
 ```
 
-Samoin jos Update callback metodissa esiintyy [Object](https://docs.unity3d.com/ScriptReference/Object.html).Find tai [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html).Find alkuisia metodeita kyseessä on hyvä esimerkki huonosta suunnitelusta jos asioita ei voi etsiä tai hakea etukäteen eikä ole paikkaa mihin dynaamiset asiat rekisteröidään ja josta ne ovat haettavissa ajonaikana.
+Samoin jos Update callback metodissa esiintyy [Object](https://docs.unity3d.com/ScriptReference/Object.html).Find tai [GameObject](https://docs.unity3d.com/ScriptReference/GameObject.html).Find alkuisia metodeita kyseessä on hyvä esimerkki huonosta suunnitelusta jos asioita ei voi etsiä tai hakea etukäteen eikä ole paikkaa mihin dynaamiset asiat rekisteröidään ja josta ne ovat haettavissa ajonaikana ilman kallista hakua.
