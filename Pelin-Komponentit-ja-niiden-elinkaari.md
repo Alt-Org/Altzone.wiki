@@ -1,0 +1,2 @@
+Pelin Komponenttien ([MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)) käyttö vaatii ymmärrystä niiden [elinkaaresta ajonaikana](https://docs.unity3d.com/Manual/ExecutionOrder.html).  
+Varsinkin silloin kun komponenteilla on riippuvuuksia keskenään niin on pystyttävä synkronoimaan asiat siten että riippuvuudet saadaan täytettyä _oikeassa järjestyksessä_.
