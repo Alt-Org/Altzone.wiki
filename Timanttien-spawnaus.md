@@ -1,8 +1,5 @@
-using UnityEngine;
-using System.Collections;
-using System.Collections.Generic;
-using Photon.Pun;
- 
+![Altzone - 30-Battle - Windows, Mac, Linux - Unity 2021 3 16f1 Personal _DX11_ 4 5 2023 13 27 53](https://user-images.githubusercontent.com/104754157/236179320-46da9895-f702-45da-b97a-b8ece4671eec.png)
+
 public class SpawnDiamondBounds : MonoBehaviour 
 {
     [SerializeField] GameObject DiamondObject;
