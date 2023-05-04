@@ -1,4 +1,12 @@
+Scenessä on 4 timanttispawneria, joissa on photonview komponentti ja SpawnDiamondBounds scripti, joka hoitaa spawnaamisen:
+
 ![Altzone - 30-Battle - Windows, Mac, Linux - Unity 2021 3 16f1 Personal _DX11_ 4 5 2023 13 27 53](https://user-images.githubusercontent.com/104754157/236179320-46da9895-f702-45da-b97a-b8ece4671eec.png)
+
+# Muuttujat
+![Näyttökuva 2023-05-04 135000](https://user-images.githubusercontent.com/104754157/236183783-ed901dab-b74f-4ddd-a78c-98aebeb381ba.jpg)
+
+DiamondObject ja DiamondObject2 ovat timanttilajit jota halutaan spawnata. Diamond on spawnattava timantti. SpawnPoints objektin childobjectit on paikat joihin voi spawnata. SpawnPoint on korkein spawni paikka. SpawnSpace on väli, joka koodissa laitetaan spawni paikkojen väliin Y-akselilla.
+
 
 public class SpawnDiamondBounds : MonoBehaviour 
 {
