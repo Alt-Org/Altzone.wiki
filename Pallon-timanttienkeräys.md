@@ -8,4 +8,9 @@ Kun MasterClientillä pallo osuu kilpeen, jos pallossa olevassa PickupDiamondsBa
 ![Näyttökuva 2023-05-08 144540](https://user-images.githubusercontent.com/104754157/236815682-2811e62d-308a-4f48-9b6c-5ac1523c78c6.jpg)
 
 AlphaDiamondsText ja AlphaDiamondsText2 on Alpha-tiimin timanttilaskurit, ja BetaDiamondsText ja BetaDiamondsText2 on Beta-tiimin timanttilaskurit.
-View on pallon PhotonView-komponentti.
+View on pallon PhotonView-komponentti. TeamDiamonds ja TeamDiamonds2 on pallon TeamNumber-muuttujaa vastaavat timanttilaskurit. 
+TeamDiamondCount ja TeamDiamondCount2 on pallon TeamNumber-muuttujaa vastaavat timanttilaskuri-koodit. TeamNumber on pallon sen hetkinen tiiminumero. 
+Private muuttujat DiamondText ja DiamondText2 ovat TeamNumber-muuttujaa vastaavat timanttilaskurien teksti-komponentit.
+
+### TeamNumberChange
+![Näyttökuva 2023-05-09 114430](https://user-images.githubusercontent.com/104754157/237043788-8badba5a-56c6-45b2-b6e6-f57943e5112b.jpg)
