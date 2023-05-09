@@ -12,5 +12,15 @@ View on pallon PhotonView-komponentti. TeamDiamonds ja TeamDiamonds2 on pallon T
 TeamDiamondCount ja TeamDiamondCount2 on pallon TeamNumber-muuttujaa vastaavat timanttilaskuri-koodit. TeamNumber on pallon sen hetkinen tiiminumero. 
 Private muuttujat DiamondText ja DiamondText2 ovat TeamNumber-muuttujaa vastaavat timanttilaskurien teksti-komponentit.
 
-### TeamNumberChange
+### TeamNumberChange ja TeamNumberChangeRPC
 ![Näyttökuva 2023-05-09 114430](https://user-images.githubusercontent.com/104754157/237043788-8badba5a-56c6-45b2-b6e6-f57943e5112b.jpg)
+
+Kun pallo osuu pelaajaan(kilven etu-osaan), jonka TeamNumber on eri, kuin pallon, suoritetaan TeamNumberChange funktio. Funktiossa kutsutaan TeamNumberChangeRPC funktiota ja lähetetään sille TeamNumberParam, jonka arvo on palloon osuneen pelaajan TeamNumber. 
+TeamNumberChangeRPC funktiossa pallon TeamNumber saa TeamNumberParam:in arvon. Sitten kutsutaan DiamondCounterChange funktiota, jossa pallo saa oikeat timanttilaskuri komponentit uuden TeamNumber:in perusteella.
+
+### OnTriggerEnter2D
+![Näyttökuva 2023-05-09 120530](https://user-images.githubusercontent.com/104754157/237049058-157dc5a9-124c-42d1-822c-3e18e3223079.jpg)
+
+Kun pallo osuu timanttiin, jos pallo on osunut jo pelaajaan(eli TeamNumber > 0) suoritetaan oikea koodi-lohko timantin tagin perusteella. 
+Lohkossa MasterClient kutsuu DiamondForBallRPC funktiota ja kertoo sille kerätyn timantin timanttilajin, lähettämällä sille DiamondType:n.
+DiamondForBallRPC lisää kerätyn timantin oikeaan laskuriin DiamondTypen perusteella. Tämän jälkeen timantti tuhotaan.
