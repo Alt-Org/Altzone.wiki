@@ -3,7 +3,7 @@
 
 TeamDiamonds ja TeamDiamonds2 on tiimin timanttilaskurit(Alpha/BetaDiamondsText). TeamDiamondCount ja TeamDiamondCount2 on tiimin timanttilaskurien koodit. PlayerDriverPhotons on lista playerdriverphotoneista scenessä, ja se on vain niin pitkä, kuin sen pitää olla, jotta PlayerActor löytää sitä vastaavan PlayerDriverPhoton-objektin, jonka PlayerDriverPhoton-koodi tulee arvoksi PlayerDriverPhoton muuttujaan. 
 PlayerActor on pelaajan(PlayerActor-objektin) PlayerActor-koodi. View on PlayerDriverPhoton-objektin PhotonView-komponentti. 
-TeamNumber on pelaajan tiiminumero. EventSender on RaiseEventin kutsuja, jonka arvo on PlayerActor-koodin SeePlayerName-muuttuja. Private muuttujat DiamondText ja DiamondText2 on tiimin timanttilaskurien teksti-komponentit. Private muuttuja PickupEvent on timantin keräystä varten tehdyn RaiseEventin "koodi".
+TeamNumber on pelaajan tiiminumero. EventSender on RaiseEventin kutsuja, jonka arvo on PlayerActor-koodin SeePlayerName-muuttuja. Private muuttujat DiamondText ja DiamondText2 on tiimin timanttilaskurien teksti-komponentit. Private muuttuja PickupEvent on timantin keräystä varten tehdyn RaiseEventin event-koodi.
 
 ### Start
 ![Näyttökuva 2023-05-10 110339](https://github.com/Alt-Org/Altzone/assets/104754157/88d33c6c-ac7d-455a-b118-2d7ba7dce0f4)
@@ -18,3 +18,5 @@ Kun pelaaja osuu timanttiin suoritetaan oikea koodi-lohko timantin tagin peruste
 ### OnEvent
 ![Näyttökuva 2023-05-10 130744](https://github.com/Alt-Org/Altzone/assets/104754157/b5e109cb-07dd-4729-8945-ea21b0107848)
 
+Alussa katsotaan onko OnEvent:tiin saapunut event-koodi sama, kuin PickupEvent. Sitten otetaan EventSender ja DiamondType pois content-listasta.
+Varmistetaan, että koodia suorittaa vain EventSender ja suoritetaan oikea koodi lohko DiamondType:n perusteella. Lohkossa lisätään kerätty timantti oikeaan timanttilaskuriin.
