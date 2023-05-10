@@ -15,8 +15,10 @@ PlayerDriverPhotons listaan lisätään sillä hetkellä scenessä olevat Player
 
 Kun pelaaja osuu timanttiin suoritetaan oikea koodi-lohko timantin tagin perusteella. Lohkossa MasterClient lähettää RaiseEventissä tiedon lähettäjästä ja kerätyn timantin DiamondType:n. Tämän jälkeen timantti tuhotaan.
 
-### OnEvent
+### OnEvent(RaiseEvent)
 ![Näyttökuva 2023-05-10 130744](https://github.com/Alt-Org/Altzone/assets/104754157/b5e109cb-07dd-4729-8945-ea21b0107848)
 
 Alussa katsotaan onko OnEvent:tiin saapunut event-koodi sama, kuin PickupEvent. Sitten otetaan EventSender ja DiamondType pois content-listasta.
-Varmistetaan, että koodia suorittaa vain EventSender ja suoritetaan oikea koodi lohko DiamondType:n perusteella. Lohkossa lisätään kerätty timantti oikeaan timanttilaskuriin.
+Varmistetaan, että koodia suorittaa vain EventSender ja suoritetaan oikea koodi lohko DiamondType:n perusteella. Lohkossa lisätään kerätty timantti oikeaan timanttilaskuriin. 
+
+Vinkkinä vielä RaiseEventin opetteluun: RaiseEventTest-koodista löytyy kaikki, mitä ymmärtääkseni tarvitaan RaiseEventin tekoon, eli jos siitä poistaa jotain, se ei todennäköisesti toimi.
