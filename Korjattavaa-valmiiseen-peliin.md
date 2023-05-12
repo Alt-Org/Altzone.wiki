@@ -2,3 +2,6 @@
 
 InChooseModel-prefabbiin pitää laittaa nuo: 'playerNameText' ja 'playerNameInput' takaisin päälle (testausajan pois päältä)
 
+Jos pallo voi kerätä timantteja: kun battle alkaa, ja siinä on linko alussa, pallon pitäisi varmaan saada tiiminumero sen linkoamalta tiimiltä, jolloinka pallon tiiminumero ei olisi alussa 0. Tällöin pallon voi tähdätä timantteja päin alussa, ja se voi kerätä timantit mihin se osuu.
+
+
