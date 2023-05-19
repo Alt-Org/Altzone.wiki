@@ -10,7 +10,7 @@ Attack on pelaajan Attack statsi, joka olisi tarkoitus ottaa jostain tallesta. N
 
 Koodi pitää ottaa pois kommenteista, jos sitä haluaa jatkaa. NewBallSpeed saa arvokseen Attack-statsin + 30.osa pelaajan keräämistä vihreistä timanteista (pallolla kerättyjä timantteja ei lasketa tähän). Sitten kutsutaan BallHandlerTest-koodin NewSpeed funktio, ja lähetetään sille NewBallSpeed.
 
-### NewSpeed (BallHandlerTest)
+## NewSpeed (BallHandlerTest)
 ![Näyttökuva 2023-05-19 122203](https://github.com/Alt-Org/Altzone/assets/104754157/06faf296-9ac1-46cd-b703-f5212a62f8cc)
 
 Koodi pitää ottaa pois kommenteista, jos sitä haluaa jatkaa. Pallon rigidbodyn nopeus muutetaan kertomalla Pallon alkuperäinen nopeus NewBallSpeed:illä. StartBallSpeed saa arvonsa, kun pallo laukaistaan.
