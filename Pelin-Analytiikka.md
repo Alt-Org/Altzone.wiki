@@ -24,3 +24,21 @@ Itselläni on se käytäntö että jokaista testattavaa alustaa (platform) varte
 
 Tuotanto buildeja varten on joko manuaalisesti (omin käsin) tai automaattisesti laitettava (salassapidettävät) GameAnalytics tuotantoavaimet UNITYn GameAnalytics asetuksiin.  
 Ja pidettävä huolta että näitä ei vahingossakaan laiteta versionhallintaan.
+
+Nykyisessä build systeemissä kaikki tuotantobuildien avaimet säilytetään oletuksena näin:  
+`SecretKeys=.\etc\secretKeys`  
+SecretKeys hakemiston polku kertoo mistä tarvittavat tiedostot löytyvät. Suhteellinen polku viittaa projektin hakemistoon.
+
+Tässä hakemistossa on kaikki ne avaimet joita tarvitaan tietyn paltfomin buildin tekemiseen.
+GameAnalytics asetuksen `GameAnalyticsOptions.txt` nimisessä tiedostossa.
+
+Esimerkki tiedoston sisällöstä (ilman avaimia):
+````
+# prefix is UnityEditor.BuildTarget enum, password are found in GameAnalytics dashboard
+Android_gameKey=e1********cf
+Android_secretKey=e1********0d
+WebGL_gameKey=04********76
+WebGL_secretKey=39********5f
+StandaloneWindows64_gameKey=9e********0b
+StandaloneWindows64_secretKey=fa********a1
+````
