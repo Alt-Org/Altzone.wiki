@@ -9,7 +9,8 @@ Uudemmat versiot voivat olla joka suhteessa parempia?
 ***
 ## GameAnalytics huomioita
 
-GameAnalytics avaimet on hallittava siten että tuotantoavaimia ei viedä versionhallintaan ja ne avaimet jotka viedään versionhallintaan eivät aiheuta ongelmia vaikka joku alkaa käyttää niitä omiin tarkoituksiinsa.
+GameAnalytics avaimet (Game key, Secret key) on hallittava siten että tuotantoavaimia ei viedä versionhallintaan ja ne avaimet jotka viedään versionhallintaan eivät aiheuta ongelmia vaikka joku alkaa käyttää niitä omiin tarkoituksiinsa.  
+![Clipboard_06-19-2024_01](https://github.com/Alt-Org/Altzone/assets/44498878/be28bace-4fec-4e80-9161-a7cc1e7b22a0)
 
 Esimerkki avaimista joita käytetään vain testaamiseen.  
 Varsinaiset tuontantoavaimet kannattaa nmimetä siten että niiden käyttötarkoitus käy selvästi ilmi.  
