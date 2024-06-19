@@ -5,3 +5,21 @@ Tästä minulle ei ole moitteen sanaa sanottavana.
 
 Toinen varteenotettava vaihtoehto on [UNITY Analytics](https://unity.com/products/unity-analytics) ([hinnasto](https://gameanalytics.com/pricing/)) joka ainakin ennen vanhaan toimi kovin hitaasti ja tiedot päivittyivät aika verkkaisesti itse pelistä analytiika käyttöliitymään ja tietojen määrä oli jotenkin rajattua.  
 Uudemmat versiot voivat olla joka suhteessa parempia?
+
+***
+## GameAnalytics huomioita
+
+GameAnalytics avaimet on hallittava siten että tuotantoavaimia ei viedä versionhallintaan ja ne avaimet jotka viedään versionhallintaan eivät aiheuta ongelmia vaikka joku alkaa käyttää niitä omiin tarkoituksiinsa.
+
+Esimerkki avaimista joita käytetään vain testaamiseen.  
+Varsinaiset tuontantoavaimet kannattaa nmimetä siten että niiden käyttötarkoitus käy selvästi ilmi.  
+![2024-06-19_w_3125](https://github.com/Alt-Org/Altzone/assets/44498878/2ac3e341-6912-4948-a34a-de82505eda2f)
+
+Siis UNITYn GameAnalytics asetuksissa voi huoletta käyttää näitä avaimia koska niitä ei ole tarkoitettu käytettäväksi kun tehdään pelistä tuotantobuildi.
+
+Itselläni on se käytäntö että jokaista testattavaa alustaa (platform) varten on oma Demo peli (game) ja sitten on vielä erikseen testipenkki jossa voi testata muita (teknisempiä) asioita kuin varsinaista analytiikan keräämnistä.
+
+## GameAnalytics tuontanto buildit
+
+Tuotanto buildeja varten on joko manuaalisesti (omin käsin) tai automaattisesti laitettava (salassapidettävät) GameAnalytics tuotantoavaimet UNITYn GameAnalytics asetuksiin.  
+Ja pidettävä huolta että näitä ei vahingossakaan laiteta versionhallintaan.
