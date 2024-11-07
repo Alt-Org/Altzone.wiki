@@ -1,3 +1,5 @@
+**NÄMÄ SIVUT OVAT TODELLA VANHENTUNEET, JOS LUET SELVITÄ ENNEN KUIN TOIMIT MIKÄ PITÄÄ PAIKKAANSA JA MIKÄ EI**
+
 **Tervetuloa [Altzone](https://github.com/Alt-Org/Altzone) wikiin!** Huomasithan myös **[[123 Pikaohje]]** sivun?
 
 **Koitamme dokumentoida tähän wikiin tietoja itse pelistä - lähinnä koodareiden, graafikoiden ja kenttäsuunnittelijoiden näkökulmasta**.  
