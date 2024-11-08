@@ -1,20 +1,20 @@
-# 🏠 Home
+# 🏠 [**Home**](https://github.com/Alt-Org/Altzone/wiki)
 
 Welcome to the Altzone Project Documentation! This guide will walk you through setting up and configuring various components of the project to get you started with development smoothly. Below are the primary sections to help you get set up:
 
-### 1. 📋 **Prerequisites**
+### 1. 📋 [**Prerequisites**](https://github.com/Alt-Org/Altzone/wiki/1.-Prerequisites)
    - Essential requirements and dependencies you’ll need to install before beginning the setup process. Make sure to review this section to prepare your environment.
 
-### 2. 🖥️ **Local Cloning Guide**
+### 2. 🖥️ [**Local Cloning Guide**](https://github.com/Alt-Org/Altzone/wiki/2.-Local-Cloning-Guide)
    - This guide shows how to clone the Altzone Project repository from GitHub and set it up locally on your machine. Follow the steps to get the project ready for development and ensure you've completed any prerequisites first.
 
-### 3. ⚔️ **Working With Battle Team**
+### 3. ⚔️ [**Working With Battle Team**](https://github.com/Alt-Org/Altzone/wiki/4.-Working-With-Battle-Team)
    - Details on configuring the Battle repository. Follow this guide to ensure it’s set up correctly for development.
 
-### 4. 🎨 **UI Team**
+### 4. 🎨 [**UI Team**](https://github.com/Alt-Org/Altzone/wiki/5.-UI-Team)
    - Details on configuring the UI repository. Follow this guide to ensure it’s set up correctly for development.
 
-### 5. 📄 **`.gitignore` & `.gitattributes`**
+### 5. 📄 [**gitignore‐ja‐gitattributes**](https://github.com/Alt-Org/Altzone/wiki/gitignore%E2%80%90ja%E2%80%90gitattributes)
    - Guidance on managing Git settings for your local environment. Learn what files and attributes to ignore or include to keep your repository clean and organized.
 
 ---
