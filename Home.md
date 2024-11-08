@@ -8,10 +8,10 @@ Welcome to the Altzone Project Documentation! This guide will walk you through s
 ### 2. 🖥️ **Local Cloning Guide**
    - Step-by-step instructions on cloning the Altzone project repository to your local machine. This will enable you to set up a development environment for coding and testing.
 
-### 3. ⚔️ **Configure Battle Repo**
+### 3. ⚔️ **Set Up Battle Depencies**
    - Details on configuring the Battle repository, an essential component of the Altzone project. Follow this guide to ensure it’s set up correctly for development.
 
-### 4. 🎨 **Configure User Interface Repo**
+### 4. 🎨 **Set Up UI Depencies**
    - Instructions for setting up the User Interface (UI) repository. This section will help you configure the UI components that are critical for interacting with the project.
 
 ### 5. 📄 **`.gitignore` & `.gitattributes`**
