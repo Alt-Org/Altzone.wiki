@@ -8,10 +8,10 @@ Welcome to the Altzone Project Documentation! This guide will walk you through s
 ### 2. 🖥️ **Local Cloning Guide**
    - This guide shows how to clone the Altzone Project repository from GitHub and set it up locally on your machine. Follow the steps to get the project ready for development and ensure you've completed any prerequisites first.
 
-### 3. ⚔️ **Set Up Battle Depencies**
+### 3. ⚔️ **Working With Battle Teams**
    - Details on configuring the Battle repository. Follow this guide to ensure it’s set up correctly for development.
 
-### 4. 🎨 **Set Up UI Depencies**
+### 4. 🎨 **UI Team**
    - Details on configuring the UI repository. Follow this guide to ensure it’s set up correctly for development.
 
 ### 5. 📄 **`.gitignore` & `.gitattributes`**
