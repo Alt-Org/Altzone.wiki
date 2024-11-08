@@ -1,14 +1,15 @@
-`.gitignore` ja `.gitattributes` tiedostot ovat versionahllinan asetuksia varten
+`.gitignore` and `.gitattributes` files are used to configure version control settings.
 
 ### .gitignore
 
-.gitignore jakaantuu kolmeen osaan:
-1. alku kopioitu jostain yleisesti käytetystä [esimerkkiprojektista](https://github.com/github/gitignore/blob/main/Unity.gitignore)
-2. keskiosaan laitetaan käytettyjen kolmansien osapuolten vaatimat asetukset
-3. loppuun laitetaan projektin omat asetukset
+The `.gitignore` file is divided into three sections:
+
+1. **General Settings**: The beginning section is copied from a commonly used [example project](https://github.com/github/gitignore/blob/main/Unity.gitignore).
+2. **Third-Party Requirements**: The middle section includes settings required by any third-party tools or libraries in use.
+3. **Project-Specific Settings**: The end of the file is reserved for settings unique to this project.
 
 ### .gitattributes
 
-.gitattributes käytetään [Git LFS](https://git-lfs.github.com/):n ja vaikkapa rivin loppujen CR-LF merkkien konversion konfigurointiin.
+The `.gitattributes` file is used to configure settings like [Git LFS](https://git-lfs.github.com/) and line-ending conversions between CR-LF and LF.
 
-Tähän ei ole olemassa valmista pohjaa joten uudet asiat voi listä loppuun ellei parempaa paikaa löydy.
+There’s no standard template for this file, so new entries can be added to the end unless a more suitable section is evident.
