@@ -1,1 +1,0 @@
-Daily Quest ajastin joka kertoo milloin on seuraava keskiyö. Ajastin alkaa kello 00.00 ja loppuu seuraavana päivänä kello 00.00. ajastimeen ei ole lisätty mitään muuta se on vaan vielä visuaalinen ajastin.
