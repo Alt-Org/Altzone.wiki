@@ -6,7 +6,7 @@ Welcome to the Altzone Project Documentation! This guide will walk you through s
    - Essential requirements and dependencies you’ll need to install before beginning the setup process. Make sure to review this section to prepare your environment.
 
 ### 2. 🖥️ **Local Cloning Guide**
-   - Step-by-step instructions on cloning the Altzone project repository to your local machine. This will enable you to set up a development environment for coding and testing.
+   - This guide shows how to clone the Altzone Project repository from GitHub and set it up locally on your machine. Follow the steps to get the project ready for development and ensure you've completed any prerequisites first.
 
 ### 3. ⚔️ **Set Up Battle Depencies**
    - Details on configuring the Battle repository. Follow this guide to ensure it’s set up correctly for development.
