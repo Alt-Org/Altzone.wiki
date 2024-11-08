@@ -1,4 +1,4 @@
-# 🏠 [**Home**](https://github.com/Alt-Org/Altzone/wiki)
+# 🏠 [**Home**]
 
 Welcome to the Altzone Project Documentation! This guide will walk you through setting up and configuring various components of the project to get you started with development smoothly. Below are the primary sections to help you get set up:
 
