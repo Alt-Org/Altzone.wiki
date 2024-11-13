@@ -6,7 +6,7 @@ One way a circumvent this issue is to rebase the incoming changes from the remot
 
 To enable _pull with rebase_ you will need to tell your .gitconfig file to use rebase specifically.
 
-1. Your global .gitconfig file is found at **C:\\Users\{Account_name}\.gitconfig**
+1. Your global .gitconfig file is found at **C:\\\\Users\\{Account_name}\\.gitconfig**
 2. Add:
 **[pull]
     rebase=true**
