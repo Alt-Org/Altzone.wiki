@@ -11,7 +11,7 @@ Welcome to the Altzone Project Documentation! This guide will walk you through s
 ### 3. ⚔️ [**Working With Battle Team**](https://github.com/Alt-Org/Altzone/wiki/4.-Working-With-Battle-Team)
   - Details on configuring the Battle repository. Follow this guide to ensure it’s set up correctly for development.
 
-### 4. 🎨 [**UI Team**](https://github.com/Alt-Org/Altzone/wiki/5.-UI-Team)
+### 4. 🎨 [**Working with UI Team**](https://github.com/Alt-Org/Altzone/wiki/5.-UI-Team)
   - Details on configuring the UI repository. Follow this guide to ensure it’s set up correctly for development.
 
 ### 5. 📄 [**gitignore‐ja‐gitattributes**](https://github.com/Alt-Org/Altzone/wiki/gitignore%E2%80%90ja%E2%80%90gitattributes)
