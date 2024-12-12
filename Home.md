@@ -1,5 +1,7 @@
 # 🏠 **Home**
 
+[Calendar](https://calendar.google.com/calendar/u/0/embed?src=r2uevc9e6bgb2i23p32buf3448@group.calendar.google.com&ctz=Europe/Helsinki)
+
 Welcome to the Altzone Project Documentation! This guide will walk you through setting up and configuring various components of the project to get you started with development smoothly. Below are the primary sections to help you get set up:
 
 ### 1. 📋 [**Prerequisites**](https://github.com/Alt-Org/Altzone/wiki/1.-Prerequisites)
