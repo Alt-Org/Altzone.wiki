@@ -16,11 +16,15 @@ Welcome to the Altzone Project Documentation! This guide will walk you through s
 ### 4. 🎨 [**Working with UI Team**](https://github.com/Alt-Org/Altzone/wiki/4.-Working-With-UI-Team)
   - Details on configuring the UI repository. Follow this guide to ensure it’s set up correctly for development.
 
-### 5. [**Using Git**](https://github.com/Alt-Org/Altzone/wiki/5.-Using-Git-(luonnospohja))
+### 5. 📄 [**Using Git**](https://github.com/Alt-Org/Altzone/wiki/5.-Using-Git-(luonnospohja))
 
-### 6. [**How to end working on PRG, ALT Zone**](https://github.com/Alt-Org/Altzone/wiki/6.-How-to-end-working-on-PRG,-ALT-Zone)
+## [**Enabling Pull with Rebase for GitHub Desktop**](https://github.com/Alt-Org/Altzone/wiki/Enabling-Pull-with-Rebase-for-GitHub-Desktop)
 
-### 📄 [**gitignore‐ja‐gitattributes**](https://github.com/Alt-Org/Altzone/wiki/gitignore%E2%80%90ja%E2%80%90gitattributes)
+## [**gitignore‐ja‐gitattributes**](https://github.com/Alt-Org/Altzone/wiki/gitignore%E2%80%90ja%E2%80%90gitattributes)
   - Guidance on managing Git settings for your local environment. Learn what files and attributes to ignore or include to keep your repository clean and organized.
+
+### 6. 📋 [**How to end working on PRG, ALT Zone**](https://github.com/Alt-Org/Altzone/wiki/6.-How-to-end-working-on-PRG,-ALT-Zone)
+
+
 
 ---
