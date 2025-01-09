@@ -23,9 +23,9 @@ Welcome to the Altzone Project Documentation! This guide will walk you through s
 #### [**gitignore‐ja‐gitattributes**](https://github.com/Alt-Org/Altzone/wiki/gitignore%E2%80%90ja%E2%80%90gitattributes)
   - Guidance on managing Git settings for your local environment. Learn what files and attributes to ignore or include to keep your repository clean and organized.
 
-### 06. [**Using Unity**]()
+### 07. [**Using Unity**]()
 
-### 11.📋 [**How to end working on PRG, ALT Zone**](https://github.com/Alt-Org/Altzone/wiki/06.-How-to-end-working-on-PRG,-ALT-Zone)
+### 11.📋 [**How to end working on PRG, ALT Zone**](https://github.com/Alt-Org/Altzone/wiki/11.-How-to-end-working-on-PRG,-ALT-Zone)
 
 
 
