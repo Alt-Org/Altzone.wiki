@@ -25,7 +25,7 @@ Welcome to the Altzone Project Documentation! This guide will walk you through s
 
 ### 06. [**Using Unity**]()
 
-### 12.📋 [**How to end working on PRG, ALT Zone**](https://github.com/Alt-Org/Altzone/wiki/06.-How-to-end-working-on-PRG,-ALT-Zone)
+### 11.📋 [**How to end working on PRG, ALT Zone**](https://github.com/Alt-Org/Altzone/wiki/06.-How-to-end-working-on-PRG,-ALT-Zone)
 
 
 
