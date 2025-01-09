@@ -16,7 +16,7 @@ Welcome to the Altzone Project Documentation! This guide will walk you through s
 ### 04. 🎨 [**Working with UI Team**](https://github.com/Alt-Org/Altzone/wiki/04.-Working-With-UI-Team)
   - Details on configuring the UI repository. Follow this guide to ensure it’s set up correctly for development.
 
-### 05. 📄 [**Using Git**](https://github.com/Alt-Org/Altzone/wiki/05.-Using-Git-(luonnospohja))
+### 05. 📄 [**Using Git**](https://github.com/Alt-Org/Altzone/wiki/05.-Using-Git)
 
 #### [**Enabling Pull with Rebase for GitHub Desktop**](https://github.com/Alt-Org/Altzone/wiki/Enabling-Pull-with-Rebase-for-GitHub-Desktop)
 
