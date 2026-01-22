@@ -27,6 +27,7 @@ Tässä ohjeessa käydään vaihe vaiheelta tärkeimmät asiat mitä tulisi tiet
 * Totuudenmukainen keskustelu työstä on sallittua sosiaalisessa mediassa.
 * LinkedIn postaukset englanniksi ja Facebook postaukset suomeksi.
 * Tekoälyllä luotuun grafiikkaan on sisällytettävä [AI-merkki](https://drive.google.com/file/d/1t5E2TlQHtKMUaYGW3XSSKLAMx-nuYDyF/view?usp=drive_link).
+* Kaikkiin luotuihin juttuihin oma nimi ja/tai logo.
 * Yhteisötoimintaan osallistuminen lasketaan työajaksi.
 * Yksityisviesteihin PRG/ALT yhteisö-Discord palvelimen jäseniltä EI tule vastata.
 * Drive-tiedostojen käyttöoikeudet tulee siirtää Helenalle viimeistään projektista lähtiessä.
