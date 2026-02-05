@@ -32,3 +32,9 @@ Tässä ohjeessa käydään vaihe vaiheelta tärkeimmät asiat mitä tulisi tiet
 * Yksityisviesteihin PRG/ALT yhteisö-Discord palvelimen jäseniltä EI tule vastata.
 * Drive-tiedostojen käyttöoikeudet tulee siirtää Helenalle viimeistään projektista lähtiessä.
 * Työntekijöiden käyttöön jaettujen tunnusten jakaminen on ehdottomasti kiellettyä ja työntekijät ovat velvoitettuja pitämään huoli kohtuullisesta tietoturvan tasosta työhön liittyvien käyttäjätunnusten suhteen.
+
+
+# asdasdd
+## asdasda
+### asdfasd
+asdasdd
