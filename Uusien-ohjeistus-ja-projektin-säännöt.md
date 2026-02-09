@@ -5,7 +5,7 @@ Tässä ohjeessa käydään vaihe vaiheelta tärkeimmät asiat mitä tulisi tiet
 1. Luo GitHub tunnukset: https://github.com/ 
 2. Lähetä GitHub-tunnuksesi Helenalle.
 3. Luo tunnukset Clockify-palveluun: https://clockify.me/ 
-4. Täytä sähköpostiosoitteesi tähän kaavakkeeseen: https://forms.gle/f6RZAcJdxKM7fSKH8 
+4. Täytä sähköpostiosoitteesi tähän kaavakkeeseen: https://docs.google.com/forms/d/e/1FAIpQLSfisY7Tlr-i5xTXVv_qoejKrODv8WiPOHzqg1wi8T6qm-eMcQ/viewform
 5. Avaa kalenteri ja selvitä mihin palavereihin liittyä: https://calendar.google.com/calendar/embed?src=r2uevc9e6bgb2i23p32buf3448%40group.calendar.google.com&ctz=Europe%2FHelsinki 
 6. (Vapaaehtoinen) Luo tunnukset LinkedIn-palveluun ja laita itsesi PRG:n kokoaikaiseksi työntekijäksi: https://drive.google.com/file/d/1NT4HwK4yOvac2E5HcL3krqXZr2EGZgBM/view?usp=drive_link 
 7. Lisää itsesi työryhmä-Exceliin. Selaa oikeaan tiimiin ja luo uusi rivi tai käytä tyhjää ja maalaa rivi punaiseksi. Jos Excel ei ole tuttu, ota yhteyttä esihenkilöösi. https://docs.google.com/spreadsheets/d/1Zsk_jUQDOz5YMPlPoTJaSXaI9tg6lxFKiiYCeP8Lc7M/edit?gid=0#gid=0 
