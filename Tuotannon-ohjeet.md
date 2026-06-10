@@ -1,3 +1,33 @@
+## Tuotannon perusperiaate
+
+Tuotanto etenee yhteisesti sovittujen tehtävien kautta. Jokaisella tehtävällä tulee olla selkeä tavoite, vastuuhenkilö ja tieto siitä, milloin tehtävä on valmis.
+
+Työtä ei tehdä pelkän yleisen keskustelun perusteella. Jos keskustelussa syntyy uusi tehtävä, päätös tai muutos, se kirjataan näkyviin tuotannon seurantaan. Näin varmistetaan, että tieto ei katoa viestivirtaan ja että kaikki voivat tarkistaa tehtävän tilanteen myöhemmin.
+
+## Tuotannon tavoite
+
+Tuotannon tavoitteena on tehdä työstä ennakoitavaa, läpinäkyvää ja hallittavaa. Jokaisen osallistujan tulee pystyä hahmottamaan oma roolinsa osana kokonaisuutta.
+
+Hyvä tuotanto ei perustu siihen, että yksittäiset ihmiset muistavat kaiken, vaan siihen, että tieto, tehtävät ja päätökset ovat yhteisesti nähtävissä ja ymmärrettävissä.
+
+## Vastuut
+
+Tuottaja vastaa tuotannon kokonaiskuvasta, aikataulun seurannasta, priorisoinnista ja siitä, että tehtävät muodostavat järkevän kokonaisuuden.
+
+Tiiminvetäjä vastaa oman osa-alueensa tehtävien selkeydestä, etenemisestä ja tarkistamisesta.
+
+Tekijä vastaa siitä, että oma työ tehdään sovitun tehtävän mukaisesti ja että työn tila pidetään ajan tasalla.
+
+Tarkistaja tai arvioija vastaa siitä, että valmis työ käydään läpi ennen hyväksymistä.
+
+Jos tehtävä on epäselvä, tekijän tulee pyytää tarkennusta ennen työn jatkamista. Kun tehtävää tarkennetaan, olennainen tieto kirjataan takaisin tehtävän yhteyteen.
+
+## Palaverit
+
+Palavereissa käsitellään tuotannon etenemistä, avoimia kysymyksiä, työn esteitä ja seuraavia tehtäviä. Palaverin jälkeen olennaiset päätökset kirjataan tuotannon seurantaan.
+
+Palaverissa sovitut asiat eivät jää pelkästään muistin tai keskustelun varaan. Jos päätös vaikuttaa tehtäviin, aikatauluun, vastuisiin tai sisältöön, se kirjataan näkyviin.
+
 ## Keskeiset tuotantodokumentit
 
 | Dokumentti | Linkki |
@@ -11,11 +41,6 @@
 | Tuottajan kehityskeskustelu |  [Drive linkki](https://docs.google.com/document/d/1N_NjZtOWYXXlQSHD4U2bHUYuoBSeC2iFwcITEEutW00/edit?tab=t.0) |
 | Somemarkkinoijan työtehtäväkuvaus | [Drive linkki](https://docs.google.com/document/d/1lYanjLywTSkUx30Ib9R1bBJynhHAEpUdSDDS0bIdqoE/edit?tab=t.0#heading=h.clypvkeck9zb)  |
 
-## Tuotannon perusperiaate
-
-Tuotanto etenee yhteisesti sovittujen tehtävien kautta. Jokaisella tehtävällä tulee olla selkeä tavoite, vastuuhenkilö ja tieto siitä, milloin tehtävä on valmis.
-
-Työtä ei tehdä pelkän yleisen keskustelun perusteella. Jos keskustelussa syntyy uusi tehtävä, päätös tai muutos, se kirjataan näkyviin tuotannon seurantaan. Näin varmistetaan, että tieto ei katoa viestivirtaan ja että kaikki voivat tarkistaa tehtävän tilanteen myöhemmin.
 
 ## Tehtävän sisältö
 
@@ -33,34 +58,8 @@ Jokaisessa tuotantotehtävässä tulee olla riittävästi tietoa, jotta tekijä 
 
 Hyvä tehtävä on sellainen, jossa tekijä ymmärtää mitä tehdään, miksi se tehdään ja millä perusteella lopputulos hyväksytään.
 
-## Vastuut
-
-Tuottaja vastaa tuotannon kokonaiskuvasta, aikataulun seurannasta, priorisoinnista ja siitä, että tehtävät muodostavat järkevän kokonaisuuden.
-
-Tiiminvetäjä vastaa oman osa-alueensa tehtävien selkeydestä, etenemisestä ja tarkistamisesta.
-
-Tekijä vastaa siitä, että oma työ tehdään sovitun tehtävän mukaisesti ja että työn tila pidetään ajan tasalla.
-
-Tarkistaja tai arvioija vastaa siitä, että valmis työ käydään läpi ennen hyväksymistä.
-
-Jos tehtävä on epäselvä, tekijän tulee pyytää tarkennusta ennen työn jatkamista. Kun tehtävää tarkennetaan, olennainen tieto kirjataan takaisin tehtävän yhteyteen.
-
-
-## Palaverit
-
-Palavereissa käsitellään tuotannon etenemistä, avoimia kysymyksiä, työn esteitä ja seuraavia tehtäviä. Palaverin jälkeen olennaiset päätökset kirjataan tuotannon seurantaan.
-
-Palaverissa sovitut asiat eivät jää pelkästään muistin tai keskustelun varaan. Jos päätös vaikuttaa tehtäviin, aikatauluun, vastuisiin tai sisältöön, se kirjataan näkyviin.
-
-
 ## Muutosten hallinta
 
 Jos työn aikana huomataan, että tehtävä on liian suuri, epäselvä tai muuttunut alkuperäisestä, se jaetaan pienempiin osiin tai rajataan uudelleen.
 
 Muutokset kirjataan tehtävän yhteyteen. Näin säilyy tieto siitä, miksi tehtävä muuttui ja mitä seuraavaksi tehdään.
-
-## Tuotannon tavoite
-
-Tuotannon tavoitteena on tehdä työstä ennakoitavaa, läpinäkyvää ja hallittavaa. Jokaisen osallistujan tulee pystyä hahmottamaan oma roolinsa osana kokonaisuutta.
-
-Hyvä tuotanto ei perustu siihen, että yksittäiset ihmiset muistavat kaiken, vaan siihen, että tieto, tehtävät ja päätökset ovat yhteisesti nähtävissä ja ymmärrettävissä.
