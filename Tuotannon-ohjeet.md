@@ -41,9 +41,9 @@ Palaverissa sovitut asiat eivät jää pelkästään muistin tai keskustelun var
 | Tuottajan kehityskeskustelu |  [Drive linkki](https://docs.google.com/document/d/1N_NjZtOWYXXlQSHD4U2bHUYuoBSeC2iFwcITEEutW00/edit?tab=t.0) |
 | Somemarkkinoijan työtehtäväkuvaus | [Drive linkki](https://docs.google.com/document/d/1lYanjLywTSkUx30Ib9R1bBJynhHAEpUdSDDS0bIdqoE/edit?tab=t.0#heading=h.clypvkeck9zb)  |
 
-
 ## Tehtävän sisältö
 
+[Linkki uimakaistaan](https://github.com/orgs/Alt-Org/projects/25/views/1)
 Jokaisessa tuotantotehtävässä tulee olla riittävästi tietoa, jotta tekijä voi aloittaa työn ilman erillistä selvittelyä.
 
 | Kohta | Sisältö |
