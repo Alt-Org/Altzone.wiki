@@ -43,7 +43,8 @@ Palaverissa sovitut asiat eivät jää pelkästään muistin tai keskustelun var
 
 ## Tehtävän sisältö
 
-[Linkki uimakaistaan](https://github.com/orgs/Alt-Org/projects/25/views/1) 
+[Linkki uimakaistaan](https://github.com/orgs/Alt-Org/projects/25/views/1)
+
 [Tuottajan Github-Ohjeet](https://docs.google.com/presentation/d/1GGTkIghvRsqGdngjizfqU7m8PIWri5El/edit?slide=id.p8#slide=id.p8)
 
 Jokaisessa tuotantotehtävässä tulee olla riittävästi tietoa, jotta tekijä voi aloittaa työn ilman erillistä selvittelyä.
