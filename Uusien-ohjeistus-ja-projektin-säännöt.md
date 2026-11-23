@@ -7,8 +7,7 @@ Tässä ohjeessa käydään vaihe vaiheelta tärkeimmät asiat mitä tulisi tiet
 3. Avaa kalenteri ja selvitä mihin palavereihin liittyä: https://calendar.google.com/calendar/embed?src=r2uevc9e6bgb2i23p32buf3448%40group.calendar.google.com&ctz=Europe%2FHelsinki 
 4. (Vapaaehtoinen) Luo tunnukset LinkedIn-palveluun ja laita itsesi PRG:n kokoaikaiseksi työntekijäksi: https://drive.google.com/file/d/1NT4HwK4yOvac2E5HcL3krqXZr2EGZgBM/view?usp=drive_link 
 5. Lisää itsesi työryhmä-Exceliin. Selaa oikeaan tiimiin ja luo uusi rivi tai käytä tyhjää ja maalaa rivi punaiseksi. Jos Excel ei ole tuttu, ota yhteyttä esihenkilöösi. https://docs.google.com/spreadsheets/d/1Zsk_jUQDOz5YMPlPoTJaSXaI9tg6lxFKiiYCeP8Lc7M/edit?gid=0#gid=0 
-6. Projektin Google Drive kansio löytyy täältä: https://drive.google.com/drive/folders/1c5yskP-B3RViAnK26rqDkzEhgDkcySuz
-7. Lue työsäännöt.
+6. Lue työsäännöt.
 
 # Työsäännöt
 
